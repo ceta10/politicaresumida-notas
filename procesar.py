@@ -19,6 +19,7 @@ PAISES = {  # nombre en mayúsculas sin tildes -> nombre del sitio
     'URUGUAY': 'Uruguay', 'VENEZUELA': 'Venezuela', 'ESTADOS UNIDOS': 'Estados Unidos',
     'EE.UU.': 'Estados Unidos', 'EEUU': 'Estados Unidos', 'ESPANA': 'España', 'ALEMANIA': 'Alemania',
     'ISRAEL': 'Israel', 'REINO UNIDO': 'Reino Unido', 'INGLATERRA': 'Reino Unido',
+    'FRANCIA': 'Francia', 'IRAN': 'Irán', 'LIBANO': 'Líbano', 'SIRIA': 'Siria', 'ARABIA SAUDITA': 'Arabia Saudita',
 }
 
 
