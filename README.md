@@ -1,6 +1,6 @@
 # Notas de Política Resumida
 
-Acá viven las notas propias que se publican en [politicaresumida.com.ar](https://politicaresumida.com.ar).
+Acá viven las notas propias que se publican en [politicaresumida.com](https://politicaresumida.com).
 
 ## Cómo publicar una nota
 

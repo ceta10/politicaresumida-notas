@@ -114,7 +114,7 @@ def procesar(docx, previas):
             if not cred and re.search(r'\b(foto|wikimedia|licencia|CC BY)\b', epi, re.I) and re.match(r'(foto|imagen)', epi, re.I):
                 epi, cred = '', epi
             if re.match(r'https?://', src):
-                req = urllib.request.Request(src, headers={'User-Agent': 'PoliticaResumida/1.0 (https://politicaresumida.com.ar)'})
+                req = urllib.request.Request(src, headers={'User-Agent': 'PoliticaResumida/1.0 (https://politicaresumida.com)'})
                 archivo = os.path.join(tmp, f'web-{len(fotos)}')
                 with urllib.request.urlopen(req, timeout=60) as r, open(archivo, 'wb') as out:
                     out.write(r.read())
