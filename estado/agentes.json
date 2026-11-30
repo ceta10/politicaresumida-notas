@@ -1,0 +1,15 @@
+{
+  "_nota": "Configuración del tablero editorial. Cada agente es dueño de las secciones (países) de su lista; las notas de esos países se le atribuyen. 'meta' = notas objetivo de la etapa actual.",
+  "agentes": [
+    {"id": 1, "nombre": "Agente 1", "secciones": ["Argentina"], "meta": 16},
+    {"id": 2, "nombre": "Agente 2 · Tom", "secciones": ["Estados Unidos"], "meta": 16},
+    {"id": 3, "nombre": "Agente 3", "secciones": ["España", "Alemania"], "meta": 17},
+    {"id": 4, "nombre": "Agente 4", "secciones": ["Israel"], "meta": 16},
+    {"id": 5, "nombre": "Agente 5", "secciones": ["Irán", "Líbano", "Siria", "Arabia Saudita"], "meta": 16},
+    {"id": 6, "nombre": "Agente 6", "secciones": ["Chile", "Uruguay"], "meta": 32}
+  ],
+  "metas_por_seccion": 16,
+  "notas_por_dia_por_agente": 2,
+  "alertas": {"horas_revision": 6, "horas_redaccion": 3, "notas_abiertas_sobrecarga": 3, "horas_sin_actividad": 24},
+  "manual": {"palabras_min": 800, "palabras_max": 1800}
+}

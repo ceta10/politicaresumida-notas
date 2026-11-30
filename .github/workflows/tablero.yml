@@ -1,0 +1,31 @@
+name: Actualizar tablero
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['datos/**', 'tablero/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: tablero
+  cancel-in-progress: false
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Generar datos del tablero
+        run: python3 herramientas/generar_tablero.py
+      - name: Guardar si cambió
+        run: |
+          git config user.name "tablero-bot"
+          git config user.email "tablero-bot@users.noreply.github.com"
+          git add datos/tablero.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Tablero: actualizar datos"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 5; done
+          exit 1
