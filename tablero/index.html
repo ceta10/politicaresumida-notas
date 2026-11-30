@@ -67,6 +67,21 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 .md .ti{font:700 24px/1.2 var(--se);margin-bottom:8px}.md .ba{font-style:italic;color:#444}
 .prev{width:100%;height:70vh;border:1px solid var(--li);border-radius:8px}
 .err{background:var(--rob);color:var(--ro);border-radius:8px;padding:12px 14px;margin-bottom:16px;font-weight:600}
+
+/* portada */
+.pt{display:grid;gap:10px}.pz{border:1px dashed #c9cfd8;border-radius:8px;padding:10px;position:relative;background:#fbfcfd;min-width:0}
+.pz .nu{position:absolute;top:-9px;left:-9px;width:26px;height:26px;border-radius:50%;background:var(--ro);color:#fff;font:800 13px/26px var(--sa);text-align:center;box-shadow:0 0 0 3px #fff}
+.pz .zn{font:700 10.5px var(--sa);color:var(--mu);text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px;display:flex;gap:6px;align-items:center}
+.pz .zn .og{font:700 10px var(--sa);padding:1px 5px;border-radius:3px;text-transform:none;letter-spacing:0}.og.pr{background:var(--az);color:#fff}.og.ti{background:#eef0f3;color:#344054}
+.pz h5{margin:0;font:600 14px/1.3 var(--se)}.pz h5 a{color:var(--tx);text-decoration:none}.pz h5 a:hover{text-decoration:underline}
+.pz .sb{font-size:12px;color:var(--mu);margin-top:4px}.pz .sb a{color:var(--mu)}
+.pz img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block;margin-bottom:6px;background:#e9ecf1}
+.pz .ph{width:100%;aspect-ratio:16/9;border-radius:4px;background:repeating-linear-gradient(45deg,#eef0f3,#eef0f3 6px,#f6f7f9 6px,#f6f7f9 12px);display:grid;place-items:center;font-size:11px;color:var(--mu);margin-bottom:6px}
+.pz ul{margin:0;padding-left:16px;font:600 13px/1.35 var(--se)}.pz ul li{margin:2px 0}
+.pz.big h5{font-size:19px}.pz .zn{padding-left:16px}.p5 .pz.big img{aspect-ratio:16/8}.p5 .lat .pz img,.p5 .lat .ph{aspect-ratio:16/8}
+.p1,.p2{grid-template-columns:1fr}.p3{grid-template-columns:repeat(3,1fr)}.p4{grid-template-columns:repeat(4,1fr)}.p5{grid-template-columns:2fr 1fr}.p5 .lat{display:grid;gap:10px}.p6{grid-template-columns:repeat(4,1fr)}
+.ptw{max-width:1100px}
+@media (max-width:900px){.p3,.p4,.p5,.p6{grid-template-columns:1fr 1fr}.p5 .lat{grid-column:1/-1;grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
  .top{padding:10px 14px;gap:10px}.brand small,.live .tx2{display:none}.wrap{padding:14px}
  .ttl{width:100%;font-size:22px}.fil select,.fil input{max-width:none;flex:1 1 40%}
@@ -111,6 +126,7 @@ async function cargar(){
   let j = null;
   try { const r = await fetch(FUENTE + (FUENTE.includes('?') ? '&' : '?') + 't=' + Date.now(), { headers: FUENTE.includes('api.github.com') ? { Accept: 'application/vnd.github.raw+json' } : {}, cache: 'no-store' }); if (!r.ok) throw 0; j = await r.json(); }
   catch (e) { try { const r = await fetch(RESPALDO + '?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) j = await r.json(); } catch (e2) {} }
+  await cargarPortada();
   if (j) { D = j; cargado = Date.now(); render(); }
   else if (!D) document.getElementById('app').innerHTML = '<p class="err">No se pudieron leer los datos de GitHub. Revisá la conexión y tocá ↻.</p>';
   estadoVivo(!!j);
@@ -231,6 +247,7 @@ function render(){
   <div class="flow">${flow}</div>
   <div class="grid g2"><div class="card"><h3>⚠ Alertas <span class="n">${AL.length} activas</span></h3>${alHTML}</div>
     <div class="card"><h3>Agentes <span class="n">meta: ${D.config.metas_por_seccion} notas por sección · ${D.config.notas_por_dia_por_agente} por día</span></h3><div class="tw"><table><tr><th>Agente</th><th>Ahora</th><th class="hm">Hoy</th><th>Meta</th><th class="hm">Carga</th><th class="hm">Manual</th><th class="hm">Última actividad</th></tr>${agRows}</table></div></div></div>
+  <p class="sec">Portada del sitio, lugar por lugar</p><div class="card" style="margin-bottom:18px">${portadaHTML()}</div>
   <p class="sec">Flujo editorial</p><div class="card" style="margin-bottom:18px"><div class="kb">${kb}</div>${sinEv ? '<p class="ayuda">“Planificada”, “En redacción”, “En corrección” y “Aprobada” se llenan cuando los agentes y Claude registran esas etapas en <code>estado/eventos.jsonl</code>. Hasta entonces se muestran sin registro, nunca con datos inventados.</p>' : ''}</div>
   <div class="grid g11"><div class="card"><h3>Cuellos de botella <span class="n">entrega → publicación · todas las notas</span></h3><div class="bn hd"><span>Agente</span><span>Tiempo promedio</span><span>Abiertas</span><span class="hm2">Meta</span></div>${bnRows}${prom ? `<p class="ayuda">Promedio general: ${dur(prom)}. Se marca en rojo a quien supera 1,5 veces el promedio o tiene más meta que el resto.</p>` : ''}</div>
     <div class="card"><h3>Estadísticas <span class="n"><span class="seg" id="sm">${[['dia', 'Día'], ['semana', 'Semana'], ['mes', 'Mes']].map(([k, v]) => `<button data-sm="${k}" class="${statsModo === k ? 'on' : ''}">${v}</button>`).join('')}</span></span></h3>
@@ -240,6 +257,64 @@ function render(){
     <div class="card"><h3><span class="dot"></span> Actividad de la redacción</h3><ul class="feed">${actHTML || '<li><span class="vacio">Sin actividad</span></li>'}</ul></div></div>
   <div class="grid g11"><div class="card"><h3>Investigaciones propias y artículos educativos</h3>${espHTML}</div><div class="card"><h3>Manual de estilo <span class="n">cumplimiento por regla</span></h3>${manHTML}</div></div>`;
   estadoVivo(true);
+}
+
+
+// ---- portada: misma lógica que la home del sitio ----
+const SITIO_RAW = 'https://raw.githubusercontent.com/ceta10/politicaresumida/main/index.html';
+const NOTAS_RAW = 'https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/';
+let PORTADA = null;
+async function cargarPortada(){
+  try {
+    const [html, propias] = await Promise.all([
+      fetch(SITIO_RAW + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject()),
+      fetch(NOTAS_RAW + 'propias.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject())]);
+    const DATA = JSON.parse(html.match(/const DATA = (\[.*?\]);\s*\n/s)[1]);
+    const PAISES = JSON.parse(html.match(/const PAISES = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
+    const PROPIAS = propias.filter(n => n && n.id && n.p && n.titulo).map(n => ({ ...n, fotos: (n.fotos || []).map(f => ({ ...f, src: /^https?:/.test(f.src) ? f.src : NOTAS_RAW + f.src })) }));
+    PROPIAS.forEach(n => { if (!PAISES.includes(n.p)) PAISES.push(n.p); });
+    PORTADA = armarPortada(DATA, PAISES, PROPIAS);
+  } catch (e) { PORTADA = PORTADA || { error: true }; }
+}
+function armarPortada(DATA, PAISES, PROPIAS){
+  const byDate = (a, b) => b.f.localeCompare(a.f);
+  const notas = (() => { const orden = [...PROPIAS].sort((a, b) => (b.f || '').localeCompare(a.f || '')); const grupos = {}; orden.forEach(n => (grupos[n.p] = grupos[n.p] || []).push(n));
+    const listas = Object.values(grupos), out = []; for (let k = 0; out.length < orden.length; k++) listas.forEach(l => { if (l[k]) out.push(l[k]); }); return out; })();
+  const rec = [...DATA].sort(byDate);
+  const foto = n => { const f = (n.fotos || []).find(x => !x.vertical) || (n.fotos || [])[0]; return f ? f.src : ''; };
+  const top = (p, o) => rec.find(r => r.p === p && r.o === o);
+  const P = n => n && { tipo: 'nota', p: n.p, titulo: n.titulo, foto: foto(n), id: n.id, link: 'https://politicaresumida.com/#nota/' + n.id, bajada: n.bajada };
+  const Ti = r => r && { tipo: 'titular', p: r.p, titulo: r.es || r.t, medio: r.m, link: r.u };
+  const d = top('Argentina', 'der'), i = top('Argentina', 'izq'); const usados = new Set([d, i]);
+  const fila = notas.slice(0, 3).map(n => { const r = rec.find(x => x.p === n.p && !usados.has(x)) || rec.find(x => !usados.has(x) && x.p !== 'Argentina'); if (r) usados.add(r); return { ...P(n), rel: Ti(r) }; });
+  const vistos = new Set(['Argentina']), extra = [];
+  for (const r of rec) { if (extra.length === 4) break; if (usados.has(r) || vistos.has(r.p)) continue; vistos.add(r.p); usados.add(r); extra.push(r); }
+  const fila2 = extra.map(r => { const o = rec.find(x => x.p === r.p && x.o !== r.o && !usados.has(x)); if (o) usados.add(o); return { ...Ti(r), rel: Ti(o) }; });
+  const g = notas.length > 3 ? notas[3] : (notas[1] || notas[0]);
+  const gf = g ? ((g.fotos || []).find(x => !x.vertical && !/hemiciclo|probab|comparacion/i.test(x.src)) || (g.fotos || [])[0]) : null;
+  const lat = rec.filter(r => !usados.has(r) && r.p !== 'Argentina').slice(0, 2); lat.forEach(r => usados.add(r));
+  const paises = PAISES.filter(p => p !== 'Argentina').slice(0, 8).map(p => { const x = top(p, 'der') || top(p, 'izq'); return x ? Ti(x) : null; }).filter(Boolean);
+  return { franja: notas.slice(0, 3).map(P), apertura: d ? { ...Ti(d), rel: Ti(i) } : null, fila, fila2, grande: g ? { ...P(g), foto: gf ? gf.src : '' } : null, lat: lat.map(Ti), paises };
+}
+function portadaHTML(){
+  if (!PORTADA) return '<p class="vacio">Cargando la portada…</p>';
+  if (PORTADA.error) return '<p class="vacio">No se pudo leer la portada del sitio. Tocá ↻ para reintentar.</p>';
+  let k = 0;
+  const og = s => s.tipo === 'nota' ? '<span class="og pr">Nota propia</span>' : `<span class="og ti">Titular · ${esc(s.medio)}</span>`;
+  const img = (s, ph) => s.tipo === 'nota' ? (s.foto ? `<img src="${esc(s.foto)}" alt="" loading="lazy">` : '<div class="ph">sin foto</div>') : ph ? `<div class="ph">foto de ${esc(s.medio)}</div>` : '';
+  const caja = (zona, s, o = {}) => { if (!s) return ''; k++;
+    const abrir = s.tipo === 'nota' && D && D.notas.find(n => n.id === s.id) ? ` <a href="#" data-id="${esc(s.id)}">ficha</a>` : '';
+    return `<div class="pz${o.big ? ' big' : ''}"><span class="nu">${k}</span><div class="zn">${esc(zona)} · ${esc(s.p)} ${og(s)}</div>${o.foto ? img(s, true) : ''}<h5><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.titulo)}</a></h5>${o.big && s.bajada ? `<p class="sb">${esc(s.bajada)}</p>` : ''}${s.rel ? `<p class="sb">Debajo: <a href="${esc(s.rel.link)}" target="_blank" rel="noopener">${esc(s.rel.titulo)}</a> (${esc(s.rel.medio)}${s.rel.p !== s.p ? ', ' + esc(s.rel.p) : ''})</p>` : ''}${abrir ? `<p class="sb">${abrir}</p>` : ''}</div>`; };
+  const P = PORTADA; k = 0;
+  const franja = P.franja.length ? (k++, `<div class="pz"><span class="nu">${k}</span><div class="zn">Franja “Notas de la redacción” <span class="og pr">Notas propias</span></div><ul>${P.franja.map(s => `<li>${esc(s.p)}: ${esc(s.titulo)}</li>`).join('')}</ul><p class="sb">Repite las tres notas de la fila de fotos (3, 4 y 5).</p></div>`) : '';
+  return `<div class="pt ptw">
+    <div class="pt p1">${franja}</div>
+    <div class="pt p2">${caja('Apertura', P.apertura, { big: true })}</div>
+    <div class="pt p3">${P.fila.map(s => caja('Fila con foto', s, { foto: true })).join('')}</div>
+    <div class="pt p4">${P.fila2.map(s => caja('Segunda fila', s, { foto: true })).join('')}</div>
+    <div class="pt p5">${caja('Destacada grande', P.grande, { foto: true, big: true })}<div class="lat">${P.lat.map(s => caja('Al costado', s, { foto: true })).join('')}</div></div>
+    <div class="pt p6">${P.paises.map(s => caja('Países', s)).join('')}</div></div>
+    <p class="ayuda">Así está ordenada la home ahora, de arriba hacia abajo. Rojo = número de lugar. Para cambiar algo, decime por ejemplo: “en el 4 poné la nota de Machado”.</p>`;
 }
 
 // ---- ficha de una nota ----
