@@ -92,6 +92,7 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 </style></head><body>
 <header class="top"><div class="brand"><span class="iso"></span>Política Resumida <small>Redacción</small></div><span class="priv">🔒 PRIVADO</span>
 <div class="live"><span class="dot" id="dot"></span><span id="estadoCarga">Cargando…</span></div><button class="rf" id="rf" title="Actualizar ahora">↻</button></header>
+<section class="wrap" style="padding-bottom:0"><p class="sec">Portada del sitio, lugar por lugar</p><div class="card" style="padding:14px"><iframe id="pframe" title="Portada real con números" style="width:100%;height:900px;border:0;display:block"></iframe><p class="ayuda" id="pnota">Cargando la portada real…</p></div></section>
 <main class="wrap" id="app"><p class="vacio">Cargando datos de la redacción…</p></main>
 <div class="ov" id="ov"><aside class="dr" id="dr"></aside></div>
 <script>
@@ -126,7 +127,7 @@ async function cargar(){
   let j = null;
   try { const r = await fetch(FUENTE + (FUENTE.includes('?') ? '&' : '?') + 't=' + Date.now(), { headers: FUENTE.includes('api.github.com') ? { Accept: 'application/vnd.github.raw+json' } : {}, cache: 'no-store' }); if (!r.ok) throw 0; j = await r.json(); }
   catch (e) { try { const r = await fetch(RESPALDO + '?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) j = await r.json(); } catch (e2) {} }
-  await cargarPortada();
+  cargarPortadaReal();
   if (j) { D = j; cargado = Date.now(); render(); }
   else if (!D) document.getElementById('app').innerHTML = '<p class="err">No se pudieron leer los datos de GitHub. Revisá la conexión y tocá ↻.</p>';
   estadoVivo(!!j);
@@ -247,7 +248,6 @@ function render(){
   <div class="flow">${flow}</div>
   <div class="grid g2"><div class="card"><h3>⚠ Alertas <span class="n">${AL.length} activas</span></h3>${alHTML}</div>
     <div class="card"><h3>Agentes <span class="n">meta: ${D.config.metas_por_seccion} notas por sección · ${D.config.notas_por_dia_por_agente} por día</span></h3><div class="tw"><table><tr><th>Agente</th><th>Ahora</th><th class="hm">Hoy</th><th>Meta</th><th class="hm">Carga</th><th class="hm">Manual</th><th class="hm">Última actividad</th></tr>${agRows}</table></div></div></div>
-  <p class="sec">Portada del sitio, lugar por lugar</p><div class="card" style="margin-bottom:18px">${portadaHTML()}</div>
   <p class="sec">Flujo editorial</p><div class="card" style="margin-bottom:18px"><div class="kb">${kb}</div>${sinEv ? '<p class="ayuda">“Planificada”, “En redacción”, “En corrección” y “Aprobada” se llenan cuando los agentes y Claude registran esas etapas en <code>estado/eventos.jsonl</code>. Hasta entonces se muestran sin registro, nunca con datos inventados.</p>' : ''}</div>
   <div class="grid g11"><div class="card"><h3>Cuellos de botella <span class="n">entrega → publicación · todas las notas</span></h3><div class="bn hd"><span>Agente</span><span>Tiempo promedio</span><span>Abiertas</span><span class="hm2">Meta</span></div>${bnRows}${prom ? `<p class="ayuda">Promedio general: ${dur(prom)}. Se marca en rojo a quien supera 1,5 veces el promedio o tiene más meta que el resto.</p>` : ''}</div>
     <div class="card"><h3>Estadísticas <span class="n"><span class="seg" id="sm">${[['dia', 'Día'], ['semana', 'Semana'], ['mes', 'Mes']].map(([k, v]) => `<button data-sm="${k}" class="${statsModo === k ? 'on' : ''}">${v}</button>`).join('')}</span></span></h3>
@@ -315,6 +315,39 @@ function portadaHTML(){
     <div class="pt p5">${caja('Destacada grande', P.grande, { foto: true, big: true })}<div class="lat">${P.lat.map(s => caja('Al costado', s, { foto: true })).join('')}</div></div>
     <div class="pt p6">${P.paises.map(s => caja('Países', s)).join('')}</div></div>
     <p class="ayuda">Así está ordenada la home ahora, de arriba hacia abajo. Rojo = número de lugar. Para cambiar algo, decime por ejemplo: “en el 4 poné la nota de Machado”.</p>`;
+}
+
+
+// ---- portada real con números ----
+const NUMEROS = `(function(){
+  const css = document.createElement('style');
+  css.textContent = '.pr-n{position:absolute;top:-13px;left:-13px;z-index:50;min-width:30px;height:30px;padding:0 7px;border-radius:15px;background:#c33a36;color:#fff;font:800 15px/30px "Libre Franklin",Arial,sans-serif;text-align:center;box-shadow:0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.3);pointer-events:none}.pr-box{position:relative!important;outline:2px dashed rgba(195,58,54,.55);outline-offset:2px;overflow:visible!important}';
+  document.head.appendChild(css);
+  function marcar(){
+    const m = document.querySelector('#main .opH'); if (!m || m.dataset.num) return false;
+    m.dataset.num = 1;
+    const sel = ['.h-banda', '.h-lead', '.h-fila > .h-art', '.h-fila2 > .h-chica', '.h-gmain', '.h-glat > article', '.h-paises > .h-pais'];
+    let k = 0;
+    sel.forEach(s => m.querySelectorAll(s).forEach(el => { k++; el.classList.add('pr-box'); const b = document.createElement('span'); b.className = 'pr-n'; b.textContent = k; el.prepend(b); }));
+    return true;
+  }
+  new MutationObserver(marcar).observe(document.documentElement, { childList: true, subtree: true });
+  document.addEventListener('click', e => { const a = e.target.closest('a'); if (a) { e.preventDefault(); e.stopPropagation(); const h = a.getAttribute('href') || ''; const id = a.dataset && a.dataset.id; window.open(id ? 'https://politicaresumida.com/#nota/' + id : (/^https?:/.test(h) ? h : 'https://politicaresumida.com/' + h), '_blank'); } }, true);
+})();
+`;
+let portadaFirma = '';
+async function cargarPortadaReal(){
+  try {
+    const [html, prop] = await Promise.all([
+      fetch(SITIO_RAW + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject()),
+      fetch(NOTAS_RAW + 'propias.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject())]);
+    const firma = html.length + ':' + prop.length + ':' + prop.slice(0, 400);
+    if (firma === portadaFirma) return; portadaFirma = firma;
+    const f = document.getElementById('pframe');
+    f.onload = () => { const ajustar = () => { try { f.style.height = f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {} }; [300, 1200, 2500, 5000].forEach(t => setTimeout(ajustar, t)); };
+    f.srcdoc = html.replace(/<head>/i, '<head><base href="https://politicaresumida.com/" target="_blank">').replace(/<\/body>/i, '<script>' + NUMEROS + '<\/script></body>');
+    document.getElementById('pnota').textContent = 'Es la portada tal como se ve ahora en el sitio. Los números rojos marcan cada lugar: para cambiar algo, decime por ejemplo “en el 4 poné la nota de Machado”. Tocar una nota la abre en el sitio.';
+  } catch (e) { document.getElementById('pnota').textContent = 'No se pudo leer la portada del sitio. Tocá ↻ para reintentar.'; }
 }
 
 // ---- ficha de una nota ----
