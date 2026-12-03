@@ -92,6 +92,9 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 .pf .nn{width:28px;height:28px;border-radius:50%;background:var(--ro);color:#fff;font:800 13px/28px var(--sa);text-align:center}
 .pf small{display:block;color:var(--mu);font-size:11.5px}.pf select{width:100%;border:1px solid var(--li);border-radius:6px;padding:6px;font-size:13px;background:#fff}
 .pbtn{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.pbtn .rf{padding:9px 14px}#pcopiar{background:var(--az);color:#fff;border-color:var(--az)}
+.pf .ed{border:0;background:none;color:var(--az);font:600 12px var(--sa);cursor:pointer;padding:4px 0 0}.pf textarea{width:100%;margin-top:6px;border:1px solid var(--az);border-radius:6px;padding:7px;font:600 14px/1.3 var(--se);resize:vertical;min-height:58px}
+#pgrabar{background:var(--ok);color:#fff;border-color:var(--ok)}#pcopiar{background:#fff!important;color:var(--tx)!important;border-color:var(--li)!important}
+.pcon{margin-top:14px;border-top:1px solid var(--li);padding-top:10px;font-size:13px}.pcon summary{cursor:pointer;font-weight:700;color:var(--az)}.pcon ol{padding-left:18px}
 @media (max-width:900px){.pgrid{grid-template-columns:1fr}.plista{max-height:none}}
 @media (max-width:900px){
  .top{padding:10px 14px;gap:10px}.brand small,.live .tx2{display:none}.wrap{padding:14px}
@@ -105,9 +108,13 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 <div class="live"><span class="dot" id="dot"></span><span id="estadoCarga">Cargando…</span></div><button class="rf" id="rf" title="Actualizar ahora">↻</button></header>
 <section class="wrap" style="padding-bottom:0"><p class="sec">Portada del sitio</p>
 <div class="card pgrid"><div><div id="pcaja" class="pcaja"><iframe id="pframe" title="Portada real con números" scrolling="no"></iframe></div><p class="ayuda" id="pnota">Cargando la portada…</p></div>
-<div class="pcam"><h3>Cambios <span class="n" id="pcuenta"></span></h3><p class="mut" style="margin:-6px 0 10px">Elegí qué nota va en cada lugar. La vista de al lado se actualiza al instante; la web no cambia hasta que me mandes el pedido.</p>
+<div class="pcam"><h3>Cambios <span class="n" id="pcuenta"></span></h3><p class="mut" style="margin:-6px 0 10px">Elegí qué nota va en cada lugar o cambiá su título. La vista de al lado se actualiza al instante; la web cambia cuando tocás Grabar.</p>
 <div id="plista" class="plista"></div>
-<div class="pbtn"><button class="rf" id="pcopiar">Copiar pedido para Claude</button><button class="rf" id="pdeshacer">Deshacer</button></div><p class="ayuda" id="pok"></p></div></div></section>
+<div class="pbtn"><button class="rf" id="pgrabar">Grabar</button><button class="rf" id="pdeshacer">Deshacer</button><button class="rf" id="pcopiar" title="Si no conectaste el tablero para grabar">Copiar pedido para Claude</button></div><p class="ayuda" id="pok"></p>
+<details class="pcon" id="pcon"><summary id="pconT">Conectar el tablero para grabar</summary>
+<p class="mut">Para que “Grabar” cambie la web sin pasar por mí, el tablero necesita una llave de GitHub que solo puede escribir en el repositorio de notas. La creás vos y la pegás acá: queda guardada solo en este navegador.</p>
+<ol class="mut"><li>Abrí <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → crear llave</a>.</li><li>Nombre: <b>tablero</b>. Vencimiento: 1 año. Repositorios: <b>Only select repositories → politicaresumida-notas</b>.</li><li>Permisos → <b>Contents: Read and write</b>. Generá la llave y copiala.</li></ol>
+<div style="display:flex;gap:6px"><input id="ptok" type="password" placeholder="Pegá la llave acá" style="flex:1;border:1px solid var(--li);border-radius:6px;padding:8px"><button class="rf" id="pguardar">Guardar</button></div><p class="ayuda" id="pconOk"></p></details></div></div></section>
 <main class="wrap" id="app"><p class="vacio">Cargando datos de la redacción…</p></main>
 <div class="ov" id="ov"><aside class="dr" id="dr"></aside></div>
 <script>
@@ -352,7 +359,7 @@ const NUMEROS = `(function(){
 `;
 const LUGARES = {1:'Franja “Lo último” (automática)',2:'Apertura',3:'Fila con foto 1',4:'Fila con foto 2',5:'Fila con foto 3',6:'Segunda fila 1',7:'Segunda fila 2',8:'Segunda fila 3',9:'Segunda fila 4',10:'Destacada grande',11:'Al costado 1',12:'Al costado 2'};
 for (let k = 13; k <= 20; k++) LUGARES[k] = 'Tira de abajo ' + (k - 12);
-let SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '';
+let SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '', TIT = {}, abiertos = new Set();
 async function cargarPortadaReal(){
   try {
     const [html, prop, fij] = await Promise.all([
@@ -375,7 +382,7 @@ function pintarPortada(){
       f.style.height = h + 'px'; f.style.transform = `scale(${esc2})`; caja.style.height = Math.ceil(h * esc2) + 'px';
       ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
       if (!d.body.dataset.cl) { d.body.dataset.cl = 1; d.addEventListener('click', e => { const b = e.target.closest('.pr-box'); e.preventDefault(); e.stopPropagation(); if (b) elegir(+b.querySelector('.pr-n').textContent); }, true); }
-      listaCambios();
+      ponerTitulos(d); listaCambios();
     } catch (e) {} };
     [400, 1200, 2500].forEach(t => setTimeout(ajustar, t));
   };
@@ -390,20 +397,59 @@ function listaCambios(){
   const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
   const ops = sel => `<option value="">Automático${ACTUAL[sel] && !FIJAS[sel] ? ' (hoy: ' + esc(t(ACTUAL[sel]).slice(0, 60)) + '…)' : ''}</option>` + PROP.map(n => `<option value="${esc(n.id)}"${FIJAS[sel] === n.id ? ' selected' : ''}>${esc(n.p)}: ${esc(n.titulo.length > 80 ? n.titulo.slice(0, 80) + '…' : n.titulo)}</option>`).join('');
   const ks = Object.keys(LUGARES).map(Number).filter(k => k > 1 && (ACTUAL[k] || FIJAS[k]));
-  document.getElementById('plista').innerHTML = ks.map(k => `<div class="pf${FIJAS[k] !== FIJAS_ORIG[k] ? ' cam' : ''}" data-k="${k}"><span class="nn">${k}</span><div><small>${LUGARES[k]}</small><select data-k="${k}">${ops(k)}</select></div></div>`).join('');
-  const n = cambios().length; document.getElementById('pcuenta').textContent = n ? `${n} sin enviar` : '';
+  document.getElementById('plista').innerHTML = ks.map(k => { const id = FIJAS[k] || ACTUAL[k], n = PROP.find(x => x.id === id), ab = abiertos.has(id);
+    return `<div class="pf${FIJAS[k] !== FIJAS_ORIG[k] || (id && TIT[id] != null) ? ' cam' : ''}" data-k="${k}"><span class="nn">${k}</span><div><small>${LUGARES[k]}</small><select data-k="${k}">${ops(k)}</select>${n ? (ab ? `<textarea data-id="${esc(id)}" placeholder="Título">${esc(TIT[id] != null ? TIT[id] : n.titulo)}</textarea>` : `<button class="ed" data-ed="${esc(id)}">✎ Cambiar título${TIT[id] != null ? ' (editado)' : ''}</button>`) : ''}</div></div>`; }).join('');
+  const n = cambios().length + Object.keys(TIT).length; document.getElementById('pcuenta').textContent = n ? `${n} sin grabar` : '';
 }
 function cambios(){ const ks = new Set([...Object.keys(FIJAS), ...Object.keys(FIJAS_ORIG)]); return [...ks].filter(k => (FIJAS[k] || '') !== (FIJAS_ORIG[k] || '')).sort((a, b) => a - b); }
 document.getElementById('plista').addEventListener('change', e => { const k = e.target.dataset.k; if (!k) return; if (e.target.value) { Object.keys(FIJAS).forEach(x => { if (FIJAS[x] === e.target.value) delete FIJAS[x]; }); FIJAS[k] = e.target.value; } else delete FIJAS[k]; document.getElementById('pok').textContent = ''; pintarPortada(); });
-document.getElementById('pdeshacer').onclick = () => { FIJAS = { ...FIJAS_ORIG }; document.getElementById('pok').textContent = ''; pintarPortada(); };
+document.getElementById('pdeshacer').onclick = () => { FIJAS = { ...FIJAS_ORIG }; TIT = {}; abiertos.clear(); document.getElementById('pok').textContent = ''; pintarPortada(); };
 document.getElementById('pcopiar').onclick = async () => {
   const c = cambios(); const ok = document.getElementById('pok');
-  if (!c.length) { ok.textContent = 'No hay cambios para mandar. Elegí una nota en algún lugar primero.'; return; }
+  if (!c.length && !Object.keys(TIT).length) { ok.textContent = 'No hay cambios para mandar.'; return; }
   const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
-  const txt = 'Cambios de portada:\n' + c.map(k => `- Lugar ${k} (${LUGARES[k]}): ${FIJAS[k] ? t(FIJAS[k]) + ' [' + FIJAS[k] + ']' : 'volver a automático'}`).join('\n') + '\n\nportada.json → ' + JSON.stringify({ fijas: FIJAS });
+  const txt = 'Cambios de portada:\n' + c.map(k => `- Lugar ${k} (${LUGARES[k]}): ${FIJAS[k] ? t(FIJAS[k]) + ' [' + FIJAS[k] + ']' : 'volver a automático'}`).join('\n') + Object.entries(TIT).map(([id, t]) => `\n- Título nuevo para [${id}]: ${t}`).join('') + '\n\nportada.json → ' + JSON.stringify({ fijas: FIJAS });
   try { await navigator.clipboard.writeText(txt); ok.textContent = 'Pedido copiado. Pegámelo en el chat y lo publico.'; }
   catch (e) { ok.innerHTML = 'No se pudo copiar solo. Seleccioná este texto y copialo:<br><textarea style="width:100%;height:120px">' + esc(txt) + '</textarea>'; }
 };
+
+function ponerTitulos(d){
+  Object.entries(TIT).forEach(([id, t]) => {
+    d.querySelectorAll(`h2 a[data-id="${id}"], h3 a[data-id="${id}"], h4 a[data-id="${id}"], .h-gt a[data-id="${id}"], .h-rel a[data-id="${id}"], .h-rel3 a[data-id="${id}"]`).forEach(a => a.textContent = t);
+    d.querySelectorAll(`.h-banda a[data-id="${id}"]`).forEach(a => { const ic = a.querySelector('.h-ico'); const n = PROP.find(x => x.id === id); a.textContent = (n ? n.p + ': ' : '') + t; if (ic) a.prepend(ic); });
+  });
+}
+document.getElementById('plista').addEventListener('click', e => { const b = e.target.closest('[data-ed]'); if (!b) return; abiertos.add(b.dataset.ed); listaCambios(); const t = document.querySelector(`textarea[data-id="${b.dataset.ed}"]`); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } });
+document.getElementById('plista').addEventListener('input', e => { if (e.target.tagName !== 'TEXTAREA') return; const id = e.target.dataset.id, n = PROP.find(x => x.id === id), v = e.target.value.replace(/\s+/g, ' ').trim();
+  if (!n || v === n.titulo || !v) delete TIT[id]; else TIT[id] = v;
+  try { ponerTitulos(document.getElementById('pframe').contentDocument); } catch (er) {}
+  const c = cambios().length + Object.keys(TIT).length; document.getElementById('pcuenta').textContent = c ? `${c} sin grabar` : ''; });
+// ---- grabar directo en GitHub ----
+const REPO = 'https://api.github.com/repos/ceta10/politicaresumida-notas/contents/';
+const llave = () => { try { return localStorage.getItem('pr_llave') || ''; } catch (e) { return ''; } };
+const b64e = t => btoa(unescape(encodeURIComponent(t))), b64d = t => decodeURIComponent(escape(atob(t.replace(/\n/g, ''))));
+async function gh(ruta, metodo, cuerpo){ const r = await fetch(REPO + ruta, { method: metodo || 'GET', headers: { Authorization: 'Bearer ' + llave(), Accept: 'application/vnd.github+json' }, body: cuerpo ? JSON.stringify(cuerpo) : undefined, cache: 'no-store' }); if (!r.ok && !(metodo == null && r.status === 404)) throw new Error(r.status === 401 || r.status === 403 ? 'La llave no tiene permiso. Revisá que tenga “Contents: Read and write” sobre politicaresumida-notas.' : 'GitHub respondió ' + r.status + '.'); return r.status === 404 ? null : r.json(); }
+function estadoLlave(){ const t = document.getElementById('pconT'); t.textContent = llave() ? '✓ Tablero conectado para grabar (cambiar llave)' : 'Conectar el tablero para grabar'; if (!llave()) document.getElementById('pcon').open = false; }
+document.getElementById('pguardar').onclick = async () => { const v = document.getElementById('ptok').value.trim(), ok = document.getElementById('pconOk'); if (!v) { ok.textContent = 'Pegá la llave primero.'; return; }
+  try { localStorage.setItem('pr_llave', v); } catch (e) { ok.textContent = 'Este navegador no deja guardar la llave.'; return; }
+  try { await gh('portada.json'); const r = await fetch('https://api.github.com/repos/ceta10/politicaresumida-notas', { headers: { Authorization: 'Bearer ' + v } }); const j = await r.json(); if (!r.ok || !j.permissions || !j.permissions.push) throw new Error('La llave no puede escribir en politicaresumida-notas.');
+    ok.textContent = 'Listo: el tablero ya puede grabar.'; document.getElementById('ptok').value = ''; estadoLlave(); }
+  catch (e) { try { localStorage.removeItem('pr_llave'); } catch (x) {} ok.textContent = e.message; estadoLlave(); } };
+document.getElementById('pgrabar').onclick = async () => {
+  const ok = document.getElementById('pok'), c = cambios(), tits = { ...TIT };
+  if (!c.length && !Object.keys(tits).length) { ok.textContent = 'No hay cambios para grabar.'; return; }
+  if (!llave()) { ok.textContent = 'Primero conectá el tablero (abajo), o usá “Copiar pedido para Claude”.'; document.getElementById('pcon').open = true; return; }
+  ok.textContent = 'Grabando…';
+  try {
+    if (Object.keys(tits).length) { const f = await gh('propias.json'); const lista = JSON.parse(b64d(f.content)); lista.forEach(n => { if (tits[n.id]) n.titulo = tits[n.id]; });
+      await gh('propias.json', 'PUT', { message: 'Tablero: cambiar título de ' + Object.keys(tits).join(', '), content: b64e(JSON.stringify(lista, null, 1)), sha: f.sha }); }
+    if (c.length) { const f = await gh('portada.json'); await gh('portada.json', 'PUT', { message: 'Tablero: cambiar lugares de la portada ' + c.join(', '), content: b64e(JSON.stringify({ fijas: FIJAS }, null, 1)), ...(f ? { sha: f.sha } : {}) }); }
+    PROP.forEach(n => { if (tits[n.id]) n.titulo = tits[n.id]; }); TIT = {}; abiertos.clear(); FIJAS_ORIG = { ...FIJAS };
+    ok.textContent = 'Grabado. La web se actualiza en 1 a 5 minutos (recargá con Cmd+Shift+R).'; listaCambios();
+  } catch (e) { ok.textContent = 'No se grabó: ' + e.message + ' Tus cambios siguen acá; probá de nuevo.'; }
+};
+estadoLlave();
+
 window.addEventListener('resize', () => { clearTimeout(window._rz); window._rz = setTimeout(() => portadaFirma && pintarPortada(), 300); });
 
 // ---- ficha de una nota ----
