@@ -82,6 +82,17 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 .p1,.p2{grid-template-columns:1fr}.p3{grid-template-columns:repeat(3,1fr)}.p4{grid-template-columns:repeat(4,1fr)}.p5{grid-template-columns:2fr 1fr}.p5 .lat{display:grid;gap:10px}.p6{grid-template-columns:repeat(4,1fr)}
 .ptw{max-width:1100px}
 @media (max-width:900px){.p3,.p4,.p5,.p6{grid-template-columns:1fr 1fr}.p5 .lat{grid-column:1/-1;grid-template-columns:1fr 1fr}}
+
+.pgrid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:18px;padding:14px;margin-bottom:0}
+.pcaja{position:relative;overflow:hidden;border:1px solid var(--li);border-radius:6px;background:#fff}
+.pcaja iframe{width:1280px;border:0;transform-origin:0 0;display:block}
+.pcam h3{margin-bottom:10px}.plista{max-height:640px;overflow:auto;border-top:1px solid var(--li)}
+.pf{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:center;padding:7px 2px;border-bottom:1px solid var(--li)}
+.pf.on{background:#fff7f7}.pf.cam{background:#eef6f0}
+.pf .nn{width:28px;height:28px;border-radius:50%;background:var(--ro);color:#fff;font:800 13px/28px var(--sa);text-align:center}
+.pf small{display:block;color:var(--mu);font-size:11.5px}.pf select{width:100%;border:1px solid var(--li);border-radius:6px;padding:6px;font-size:13px;background:#fff}
+.pbtn{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.pbtn .rf{padding:9px 14px}#pcopiar{background:var(--az);color:#fff;border-color:var(--az)}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr}.plista{max-height:none}}
 @media (max-width:900px){
  .top{padding:10px 14px;gap:10px}.brand small,.live .tx2{display:none}.wrap{padding:14px}
  .ttl{width:100%;font-size:22px}.fil select,.fil input{max-width:none;flex:1 1 40%}
@@ -92,7 +103,11 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 </style></head><body>
 <header class="top"><div class="brand"><span class="iso"></span>Política Resumida <small>Redacción</small></div><span class="priv">🔒 PRIVADO</span>
 <div class="live"><span class="dot" id="dot"></span><span id="estadoCarga">Cargando…</span></div><button class="rf" id="rf" title="Actualizar ahora">↻</button></header>
-<section class="wrap" style="padding-bottom:0"><p class="sec">Portada del sitio, lugar por lugar</p><div class="card" style="padding:14px"><iframe id="pframe" title="Portada real con números" style="width:100%;height:900px;border:0;display:block"></iframe><p class="ayuda" id="pnota">Cargando la portada real…</p></div></section>
+<section class="wrap" style="padding-bottom:0"><p class="sec">Portada del sitio</p>
+<div class="card pgrid"><div><div id="pcaja" class="pcaja"><iframe id="pframe" title="Portada real con números" scrolling="no"></iframe></div><p class="ayuda" id="pnota">Cargando la portada…</p></div>
+<div class="pcam"><h3>Cambios <span class="n" id="pcuenta"></span></h3><p class="mut" style="margin:-6px 0 10px">Elegí qué nota va en cada lugar. La vista de al lado se actualiza al instante; la web no cambia hasta que me mandes el pedido.</p>
+<div id="plista" class="plista"></div>
+<div class="pbtn"><button class="rf" id="pcopiar">Copiar pedido para Claude</button><button class="rf" id="pdeshacer">Deshacer</button></div><p class="ayuda" id="pok"></p></div></div></section>
 <main class="wrap" id="app"><p class="vacio">Cargando datos de la redacción…</p></main>
 <div class="ov" id="ov"><aside class="dr" id="dr"></aside></div>
 <script>
@@ -318,7 +333,7 @@ function portadaHTML(){
 }
 
 
-// ---- portada real con números ----
+// ---- portada real, chica, con números y panel de cambios ----
 const NUMEROS = `(function(){
   const css = document.createElement('style');
   css.textContent = '.pr-n{position:absolute;top:-13px;left:-13px;z-index:50;min-width:30px;height:30px;padding:0 7px;border-radius:15px;background:#c33a36;color:#fff;font:800 15px/30px "Libre Franklin",Arial,sans-serif;text-align:center;box-shadow:0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.3);pointer-events:none}.pr-box{position:relative!important;outline:2px dashed rgba(195,58,54,.55);outline-offset:2px;overflow:visible!important}';
@@ -332,23 +347,64 @@ const NUMEROS = `(function(){
     return true;
   }
   new MutationObserver(marcar).observe(document.documentElement, { childList: true, subtree: true });
-  document.addEventListener('click', e => { const a = e.target.closest('a'); if (a) { e.preventDefault(); e.stopPropagation(); const h = a.getAttribute('href') || ''; const id = a.dataset && a.dataset.id; window.open(id ? 'https://politicaresumida.com/#nota/' + id : (/^https?:/.test(h) ? h : 'https://politicaresumida.com/' + h), '_blank'); } }, true);
+  document.addEventListener('click', e => { if (window.PR_MINI) return; const a = e.target.closest('a'); if (a) { e.preventDefault(); e.stopPropagation(); const h = a.getAttribute('href') || ''; const id = a.dataset && a.dataset.id; window.open(id ? 'https://politicaresumida.com/#nota/' + id : (/^https?:/.test(h) ? h : 'https://politicaresumida.com/' + h), '_blank'); } }, true);
 })();
 `;
-let portadaFirma = '';
+const LUGARES = {1:'Franja “Lo último” (automática)',2:'Apertura',3:'Fila con foto 1',4:'Fila con foto 2',5:'Fila con foto 3',6:'Segunda fila 1',7:'Segunda fila 2',8:'Segunda fila 3',9:'Segunda fila 4',10:'Destacada grande',11:'Al costado 1',12:'Al costado 2'};
+for (let k = 13; k <= 20; k++) LUGARES[k] = 'Tira de abajo ' + (k - 12);
+let SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '';
 async function cargarPortadaReal(){
   try {
-    const [html, prop] = await Promise.all([
+    const [html, prop, fij] = await Promise.all([
       fetch(SITIO_RAW + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject()),
-      fetch(NOTAS_RAW + 'propias.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject())]);
-    const firma = html.length + ':' + prop.length + ':' + prop.slice(0, 400);
+      fetch(NOTAS_RAW + 'propias.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject()),
+      fetch(NOTAS_RAW + 'portada.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+    const firma = html.length + ':' + JSON.stringify(prop).length + ':' + JSON.stringify(fij);
     if (firma === portadaFirma) return; portadaFirma = firma;
-    const f = document.getElementById('pframe');
-    f.onload = () => { const ajustar = () => { try { f.style.height = f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {} }; [300, 1200, 2500, 5000].forEach(t => setTimeout(ajustar, t)); };
-    f.srcdoc = html.replace(/<head>/i, '<head><base href="https://politicaresumida.com/" target="_blank">').replace(/<\/body>/i, '<script>' + NUMEROS + '<\/script></body>');
-    document.getElementById('pnota').textContent = 'Es la portada tal como se ve ahora en el sitio. Los números rojos marcan cada lugar: para cambiar algo, decime por ejemplo “en el 4 poné la nota de Machado”. Tocar una nota la abre en el sitio.';
+    SITIO = html; PROP = prop.filter(n => n && n.id && n.titulo).sort((a, b) => (b.f || '').localeCompare(a.f || ''));
+    FIJAS_ORIG = { ...((fij && fij.fijas) || {}) }; FIJAS = { ...FIJAS_ORIG };
+    pintarPortada();
   } catch (e) { document.getElementById('pnota').textContent = 'No se pudo leer la portada del sitio. Tocá ↻ para reintentar.'; }
 }
+function pintarPortada(){
+  const f = document.getElementById('pframe'), caja = document.getElementById('pcaja');
+  const extra = `<base href="https://politicaresumida.com/" target="_blank"><script>window.PR_MINI=true;window.PORTADA_FIJAS=${JSON.stringify(FIJAS)};<\/script><style>.pr-n{min-width:64px!important;height:64px!important;line-height:64px!important;font-size:34px!important;border-radius:32px!important;top:-22px!important;left:-22px!important;box-shadow:0 0 0 5px #fff!important}.pr-box{cursor:pointer}.pr-sel{outline:6px solid #c33a36!important}</style>`;
+  f.onload = () => {
+    const ajustar = () => { try {
+      const d = f.contentDocument, esc2 = caja.clientWidth / 1280, h = d.documentElement.scrollHeight;
+      f.style.height = h + 'px'; f.style.transform = `scale(${esc2})`; caja.style.height = Math.ceil(h * esc2) + 'px';
+      ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
+      if (!d.body.dataset.cl) { d.body.dataset.cl = 1; d.addEventListener('click', e => { const b = e.target.closest('.pr-box'); e.preventDefault(); e.stopPropagation(); if (b) elegir(+b.querySelector('.pr-n').textContent); }, true); }
+      listaCambios();
+    } catch (e) {} };
+    [400, 1200, 2500].forEach(t => setTimeout(ajustar, t));
+  };
+  f.srcdoc = SITIO.replace(/<head>/i, '<head>' + extra).replace(/<\/body>/i, '<script>' + NUMEROS + '<\/script></body>');
+  document.getElementById('pnota').textContent = 'Así se ve la portada ahora. Tocá un lugar para cambiar su nota.';
+}
+function elegir(k){
+  document.querySelectorAll('.pf').forEach(x => x.classList.toggle('on', +x.dataset.k === k));
+  const fila = document.querySelector(`.pf[data-k="${k}"]`); if (fila) { fila.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const s = fila.querySelector('select'); if (s) s.focus(); }
+}
+function listaCambios(){
+  const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
+  const ops = sel => `<option value="">Automático${ACTUAL[sel] && !FIJAS[sel] ? ' (hoy: ' + esc(t(ACTUAL[sel]).slice(0, 60)) + '…)' : ''}</option>` + PROP.map(n => `<option value="${esc(n.id)}"${FIJAS[sel] === n.id ? ' selected' : ''}>${esc(n.p)}: ${esc(n.titulo.length > 80 ? n.titulo.slice(0, 80) + '…' : n.titulo)}</option>`).join('');
+  const ks = Object.keys(LUGARES).map(Number).filter(k => k > 1 && (ACTUAL[k] || FIJAS[k]));
+  document.getElementById('plista').innerHTML = ks.map(k => `<div class="pf${FIJAS[k] !== FIJAS_ORIG[k] ? ' cam' : ''}" data-k="${k}"><span class="nn">${k}</span><div><small>${LUGARES[k]}</small><select data-k="${k}">${ops(k)}</select></div></div>`).join('');
+  const n = cambios().length; document.getElementById('pcuenta').textContent = n ? `${n} sin enviar` : '';
+}
+function cambios(){ const ks = new Set([...Object.keys(FIJAS), ...Object.keys(FIJAS_ORIG)]); return [...ks].filter(k => (FIJAS[k] || '') !== (FIJAS_ORIG[k] || '')).sort((a, b) => a - b); }
+document.getElementById('plista').addEventListener('change', e => { const k = e.target.dataset.k; if (!k) return; if (e.target.value) { Object.keys(FIJAS).forEach(x => { if (FIJAS[x] === e.target.value) delete FIJAS[x]; }); FIJAS[k] = e.target.value; } else delete FIJAS[k]; document.getElementById('pok').textContent = ''; pintarPortada(); });
+document.getElementById('pdeshacer').onclick = () => { FIJAS = { ...FIJAS_ORIG }; document.getElementById('pok').textContent = ''; pintarPortada(); };
+document.getElementById('pcopiar').onclick = async () => {
+  const c = cambios(); const ok = document.getElementById('pok');
+  if (!c.length) { ok.textContent = 'No hay cambios para mandar. Elegí una nota en algún lugar primero.'; return; }
+  const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
+  const txt = 'Cambios de portada:\n' + c.map(k => `- Lugar ${k} (${LUGARES[k]}): ${FIJAS[k] ? t(FIJAS[k]) + ' [' + FIJAS[k] + ']' : 'volver a automático'}`).join('\n') + '\n\nportada.json → ' + JSON.stringify({ fijas: FIJAS });
+  try { await navigator.clipboard.writeText(txt); ok.textContent = 'Pedido copiado. Pegámelo en el chat y lo publico.'; }
+  catch (e) { ok.innerHTML = 'No se pudo copiar solo. Seleccioná este texto y copialo:<br><textarea style="width:100%;height:120px">' + esc(txt) + '</textarea>'; }
+};
+window.addEventListener('resize', () => { clearTimeout(window._rz); window._rz = setTimeout(() => portadaFirma && pintarPortada(), 300); });
 
 // ---- ficha de una nota ----
 function mdHTML(md, publicada){
