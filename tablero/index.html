@@ -84,7 +84,7 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 @media (max-width:900px){.p3,.p4,.p5,.p6{grid-template-columns:1fr 1fr}.p5 .lat{grid-column:1/-1;grid-template-columns:1fr 1fr}}
 
 .pgrid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:18px;padding:14px;margin-bottom:0}
-.pcaja{position:relative;overflow:hidden;border:1px solid var(--li);border-radius:6px;background:#fff}
+.pgrid>*{min-width:0}.pcaja{position:relative;overflow:hidden;border:1px solid var(--li);border-radius:6px;background:#fff}
 .pcaja iframe{width:1280px;border:0;transform-origin:0 0;display:block}
 .pcam h3{margin-bottom:10px}.plista{max-height:640px;overflow:auto;border-top:1px solid var(--li)}
 .pf{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:center;padding:7px 2px;border-bottom:1px solid var(--li)}
@@ -96,6 +96,16 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 #pgrabar{background:var(--ok);color:#fff;border-color:var(--ok)}#pcopiar{background:#fff!important;color:var(--tx)!important;border-color:var(--li)!important}
 .pcon{margin-top:14px;border-top:1px solid var(--li);padding-top:10px;font-size:13px}.pcon summary{cursor:pointer;font-weight:700;color:var(--az)}.pcon ol{padding-left:18px}
 @media (max-width:900px){.pgrid{grid-template-columns:1fr}.plista{max-height:none}}
+
+.secg{font:800 11px var(--sa);color:var(--mu);text-transform:uppercase;letter-spacing:.05em}
+.scw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:6px}.scg .secg{display:block;padding:0 0 6px}.scc{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--li);background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}.chip b{font-weight:800;color:var(--az)}.chip em{font-style:normal;font-weight:700;color:var(--am);font-size:12px}
+.chip:hover{border-color:#c9cfd8}.chip.on{background:var(--az);color:#fff;border-color:var(--az)}.chip.on b{color:#fff}.chip.on em{color:#ffd9a8}.chip.cero{color:var(--mu)}.chip.cero b{color:#b0b6c0}
+.scl-w{border-top:1px solid var(--li);margin-top:12px;padding-top:12px}.scl-w h4{font:800 16px var(--sa);margin:0 0 8px}.scl-w h4 .mut{font-weight:500;margin-left:6px}
+.scl{margin:0;padding:0}.scl li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0;border-top:1px dashed var(--li);font-size:13px}.scl li:first-child{border-top:0}
+.scl a.t{color:var(--tx);text-decoration:none;font:600 15px/1.3 var(--se)}.scl a.t:hover{text-decoration:underline}
+@media (max-width:900px){.scw{grid-template-columns:1fr 1fr}.scl li{grid-template-columns:1fr}}
+
 @media (max-width:900px){
  .top{padding:10px 14px;gap:10px}.brand small,.live .tx2{display:none}.wrap{padding:14px}
  .ttl{width:100%;font-size:22px}.fil select,.fil input{max-width:none;flex:1 1 40%}
@@ -265,7 +275,8 @@ function render(){
     <select id="fTipo"><option value="">Todos los tipos</option>${tipos.map(t => opt(t, t, F.tipo)).join('')}</select>
     <input id="fQ" type="search" placeholder="Buscar título…" value="${esc(F.q)}"></div>
   <div class="flow">${flow}</div>
-  <div class="grid g2"><div class="card"><h3>⚠ Alertas <span class="n">${AL.length} activas</span></h3>${alHTML}</div>
+  <div class="card" style="margin-bottom:18px"><h3>Secciones <span class="n">tocá una para ver sus notas</span></h3>${seccionesHTML()}</div>
+  <div class="grid">
     <div class="card"><h3>Agentes <span class="n">meta: ${D.config.metas_por_seccion} notas por sección · ${D.config.notas_por_dia_por_agente} por día</span></h3><div class="tw"><table><tr><th>Agente</th><th>Ahora</th><th class="hm">Hoy</th><th>Meta</th><th class="hm">Carga</th><th class="hm">Manual</th><th class="hm">Última actividad</th></tr>${agRows}</table></div></div></div>
   <p class="sec">Flujo editorial</p><div class="card" style="margin-bottom:18px"><div class="kb">${kb}</div>${sinEv ? '<p class="ayuda">“Planificada”, “En redacción”, “En corrección” y “Aprobada” se llenan cuando los agentes y Claude registran esas etapas en <code>estado/eventos.jsonl</code>. Hasta entonces se muestran sin registro, nunca con datos inventados.</p>' : ''}</div>
   <div class="grid g11"><div class="card"><h3>Cuellos de botella <span class="n">entrega → publicación · todas las notas</span></h3><div class="bn hd"><span>Agente</span><span>Tiempo promedio</span><span>Abiertas</span><span class="hm2">Meta</span></div>${bnRows}${prom ? `<p class="ayuda">Promedio general: ${dur(prom)}. Se marca en rojo a quien supera 1,5 veces el promedio o tiene más meta que el resto.</p>` : ''}</div>
@@ -274,6 +285,7 @@ function render(){
       <div class="ch">${vals.map(v => `<div style="height:${100 * v / mx}%"><i>${v || ''}</i></div>`).join('')}</div><div class="chl">${cubos.map(c => `<span>${c[0]}</span>`).join('')}</div></div></div>
   <div class="grid g21"><div class="card"><h3>Registro de publicadas <span class="n">${reg.length} · horario de cada etapa</span></h3>${regHTML}</div>
     <div class="card"><h3><span class="dot"></span> Actividad de la redacción</h3><ul class="feed">${actHTML || '<li><span class="vacio">Sin actividad</span></li>'}</ul></div></div>
+  <div class="grid g11"><div class="card"><h3>⚠ Alertas <span class="n">${AL.length} activas</span></h3>${alHTML}</div><div></div></div>
   <div class="grid g11"><div class="card"><h3>Investigaciones propias y artículos educativos</h3>${espHTML}</div><div class="card"><h3>Manual de estilo <span class="n">cumplimiento por regla</span></h3>${manHTML}</div></div>`;
   estadoVivo(true);
 }
@@ -485,6 +497,34 @@ estadoGrabar();
 
 window.addEventListener('resize', () => { clearTimeout(window._rz); window._rz = setTimeout(() => portadaFirma && pintarPortada(), 300); });
 
+
+// ---- secciones: notas de cada país ----
+const SECCIONES = [
+  ['Argentina', ['Argentina']], ['Estados Unidos', ['Estados Unidos']],
+  ['América Latina', null],
+  ['Brasil', ['Brasil']], ['México', ['México']], ['Venezuela', ['Venezuela']], ['Colombia', ['Colombia']], ['Ecuador', ['Ecuador']], ['Guatemala', ['Guatemala']], ['Uruguay', ['Uruguay']], ['Chile', ['Chile']], ['Perú', ['Perú']], ['Bolivia', ['Bolivia']], ['Cuba', ['Cuba']], ['El Salvador', ['El Salvador']], ['Paraguay', ['Paraguay']],
+  ['Europa', null],
+  ['España', ['España']], ['Francia', ['Francia']], ['Alemania', ['Alemania']], ['Reino Unido', ['Reino Unido']],
+  ['Medio Oriente', null],
+  ['Israel', ['Israel']], ['Medio Oriente', ['Irán', 'Líbano', 'Siria', 'Arabia Saudita', 'Medio Oriente']],
+];
+let secAbierta = 'España';
+function seccionesHTML(){
+  const conocidos = new Set(SECCIONES.flatMap(x => x[1] || []));
+  const otros = [...new Set(D.notas.map(n => n.p).filter(p => p && !conocidos.has(p)))];
+  const filas = [...SECCIONES, ...(otros.length ? [['Otros', null], ...otros.map(p => [p, [p]])] : [])];
+  const notasDe = paises => D.notas.filter(n => paises.includes(n.p)).sort((a, b) => (tRef(b) || '').localeCompare(tRef(a) || ''));
+  let grupos = [], g = { t: '', items: [] };
+  filas.forEach(([nom, paises]) => { if (!paises) { if (g.items.length) grupos.push(g); g = { t: nom, items: [] }; } else g.items.push([nom, paises]); });
+  grupos.push(g);
+  const chips = grupos.map(gr => `<div class="scg">${gr.t ? `<span class="secg">${esc(gr.t)}</span>` : '<span class="secg">Principales</span>'}<div class="scc">${gr.items.map(([nom, paises]) => { const L = notasDe(paises), pub = L.filter(n => n.estado === 'publicada').length;
+    return `<button class="chip${secAbierta === nom ? ' on' : ''}${L.length ? '' : ' cero'}" data-sec="${esc(nom)}">${esc(nom)} <b>${pub}</b>${L.length > pub ? `<em>+${L.length - pub}</em>` : ''}</button>`; }).join('')}</div></div>`).join('');
+  const sel = filas.find(([nom, paises]) => paises && nom === secAbierta);
+  let lista = '';
+  if (sel) { const [nom, paises] = sel, L = notasDe(paises);
+    lista = `<div class="scl-w"><h4>${esc(nom)} <span class="mut">${L.filter(n => n.estado === 'publicada').length} publicadas${L.some(n => n.estado !== 'publicada') ? ' · ' + L.filter(n => n.estado !== 'publicada').length + ' sin publicar' : ''}</span></h4>${L.length ? `<ul class="scl">${L.map(n => `<li><span>${paises.length > 1 ? `<span class="mut">${esc(n.p)} · </span>` : ''}<a class="t" href="#" data-id="${esc(n.id)}">${esc(n.titulo)}</a>${n.estado !== 'publicada' ? ` <span class="pill e-${n.estado}">${NOMBRE_E[n.estado]}</span>` : ''}</span><span class="mut">${n.horas.publicacion ? fechaC(n.horas.publicacion) + ' · ' + hace(n.horas.publicacion) : ''}${n.link ? ` · <a href="${esc(n.link)}" target="_blank" rel="noopener">ver ↗</a>` : ''}</span></li>`).join('')}</ul>` : '<p class="vacio">Todavía no hay notas de esta sección.</p>'}</div>`; }
+  return `<div class="scw">${chips}</div>${lista}`;
+}
 // ---- ficha de una nota ----
 function mdHTML(md, publicada){
   if (!md) return '<p class="vacio">El texto de esta nota no está disponible (por ejemplo, si se subió en Word).</p>';
@@ -537,6 +577,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); })
 
 document.getElementById('app').addEventListener('click', e => {
   const id = e.target.closest('[data-id]'); if (id) { e.preventDefault(); return abrir(id.dataset.id); }
+  const sc = e.target.closest('[data-sec]'); if (sc) { secAbierta = sc.dataset.sec; const y = window.scrollY; render(); window.scrollTo(0, y); return; }
   const p = e.target.closest('[data-per]'); if (p) { F.periodo = p.dataset.per; return render(); }
   const s = e.target.closest('[data-sm]'); if (s) { statsModo = s.dataset.sm; return render(); }
   const st = e.target.closest('[data-estado]'); if (st) { F.estado = F.estado === st.dataset.estado ? '' : st.dataset.estado; return render(); }
