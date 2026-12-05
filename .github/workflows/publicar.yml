@@ -22,6 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Instalar herramientas
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq pandoc
@@ -36,8 +37,11 @@ jobs:
           git config user.email "actions@github.com"
           git add -A
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
-          git commit -m "Publicar notas de entrada/"
-          git pull --rebase origin main && git push origin main
+          git commit -q -m "Publicar notas de entrada/"
+          python3 herramientas/generar_tablero.py || true
+          git add -A
+          git diff --cached --quiet || git commit -q -m "Tablero: actualizar datos"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done
       - name: Avisar si hubo errores
         if: steps.conv.outcome == 'failure'
         run: |
