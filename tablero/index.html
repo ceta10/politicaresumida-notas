@@ -110,11 +110,8 @@ tr.cl{cursor:pointer}tr.cl:hover td{background:#fafbfc}
 <div class="card pgrid"><div><div id="pcaja" class="pcaja"><iframe id="pframe" title="Portada real con números" scrolling="no"></iframe></div><p class="ayuda" id="pnota">Cargando la portada…</p></div>
 <div class="pcam"><h3>Cambios <span class="n" id="pcuenta"></span></h3><p class="mut" style="margin:-6px 0 10px">Elegí qué nota va en cada lugar o cambiá su título. La vista de al lado se actualiza al instante; la web cambia cuando tocás Grabar.</p>
 <div id="plista" class="plista"></div>
-<div class="pbtn"><button class="rf" id="pgrabar">Grabar</button><button class="rf" id="pdeshacer">Deshacer</button><button class="rf" id="pcopiar" title="Si no conectaste el tablero para grabar">Copiar pedido para Claude</button></div><p class="ayuda" id="pok"></p>
-<details class="pcon" id="pcon"><summary id="pconT">Conectar el tablero para grabar</summary>
-<p class="mut">Para que “Grabar” cambie la web sin pasar por mí, el tablero necesita una llave de GitHub que solo puede escribir en el repositorio de notas. La creás vos y la pegás acá: queda guardada solo en este navegador.</p>
-<ol class="mut"><li>Abrí <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → crear llave</a>.</li><li>Nombre: <b>tablero</b>. Vencimiento: 1 año. Repositorios: <b>Only select repositories → politicaresumida-notas</b>.</li><li>Permisos → <b>Contents: Read and write</b>. Generá la llave y copiala.</li></ol>
-<div style="display:flex;gap:6px"><input id="ptok" type="password" placeholder="Pegá la llave acá" style="flex:1;border:1px solid var(--li);border-radius:6px;padding:8px"><button class="rf" id="pguardar">Guardar</button></div><p class="ayuda" id="pconOk"></p></details></div></div></section>
+<div class="pbtn"><button class="rf" id="pgrabar">Grabar</button><button class="rf" id="pdeshacer">Deshacer</button><button class="rf" id="pcopiar" title="Para mandarme el pedido por el chat">Copiar pedido para Claude</button></div><p class="ayuda" id="pok"></p>
+<p class="ayuda" id="pest"></p></div></div></section>
 <main class="wrap" id="app"><p class="vacio">Cargando datos de la redacción…</p></main>
 <div class="ov" id="ov"><aside class="dr" id="dr"></aside></div>
 <script>
@@ -424,31 +421,30 @@ document.getElementById('plista').addEventListener('input', e => { if (e.target.
   if (!n || v === n.titulo || !v) delete TIT[id]; else TIT[id] = v;
   try { ponerTitulos(document.getElementById('pframe').contentDocument); } catch (er) {}
   const c = cambios().length + Object.keys(TIT).length; document.getElementById('pcuenta').textContent = c ? `${c} sin grabar` : ''; });
-// ---- grabar directo en GitHub ----
-const REPO = 'https://api.github.com/repos/ceta10/politicaresumida-notas/contents/';
-const llave = () => { try { return localStorage.getItem('pr_llave') || ''; } catch (e) { return ''; } };
-const b64e = t => btoa(unescape(encodeURIComponent(t))), b64d = t => decodeURIComponent(escape(atob(t.replace(/\n/g, ''))));
-async function gh(ruta, metodo, cuerpo){ const r = await fetch(REPO + ruta, { method: metodo || 'GET', headers: { Authorization: 'Bearer ' + llave(), Accept: 'application/vnd.github+json' }, body: cuerpo ? JSON.stringify(cuerpo) : undefined, cache: 'no-store' }); if (!r.ok && !(metodo == null && r.status === 404)) throw new Error(r.status === 401 || r.status === 403 ? 'La llave no tiene permiso. Revisá que tenga “Contents: Read and write” sobre politicaresumida-notas.' : 'GitHub respondió ' + r.status + '.'); return r.status === 404 ? null : r.json(); }
-function estadoLlave(){ const t = document.getElementById('pconT'); t.textContent = llave() ? '✓ Tablero conectado para grabar (cambiar llave)' : 'Conectar el tablero para grabar'; if (!llave()) document.getElementById('pcon').open = false; }
-document.getElementById('pguardar').onclick = async () => { const v = document.getElementById('ptok').value.trim(), ok = document.getElementById('pconOk'); if (!v) { ok.textContent = 'Pegá la llave primero.'; return; }
-  try { localStorage.setItem('pr_llave', v); } catch (e) { ok.textContent = 'Este navegador no deja guardar la llave.'; return; }
-  try { await gh('portada.json'); const r = await fetch('https://api.github.com/repos/ceta10/politicaresumida-notas', { headers: { Authorization: 'Bearer ' + v } }); const j = await r.json(); if (!r.ok || !j.permissions || !j.permissions.push) throw new Error('La llave no puede escribir en politicaresumida-notas.');
-    ok.textContent = 'Listo: el tablero ya puede grabar.'; document.getElementById('ptok').value = ''; estadoLlave(); }
-  catch (e) { try { localStorage.removeItem('pr_llave'); } catch (x) {} ok.textContent = e.message; estadoLlave(); } };
+// ---- grabar: lo hace el servidor del tablero (Cloudflare), que guarda la llave de GitHub ----
+let PUEDE_GRABAR = false;
+async function estadoGrabar(){
+  const e = document.getElementById('pest');
+  try { const r = await fetch('/api/estado', { cache: 'no-store', credentials: 'same-origin' }); const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status);
+    PUEDE_GRABAR = !!j.llave;
+    e.textContent = j.llave ? '✓ Grabar está conectado.' : 'Para usar Grabar falta cargar la llave de GitHub en Cloudflare. Mientras tanto, usá “Copiar pedido para Claude”.';
+  } catch (er) { PUEDE_GRABAR = false; e.textContent = 'Grabar funciona solo desde redaccion.politicaresumida.com. Desde acá usá “Copiar pedido para Claude”.'; }
+}
 document.getElementById('pgrabar').onclick = async () => {
   const ok = document.getElementById('pok'), c = cambios(), tits = { ...TIT };
   if (!c.length && !Object.keys(tits).length) { ok.textContent = 'No hay cambios para grabar.'; return; }
-  if (!llave()) { ok.textContent = 'Primero conectá el tablero (abajo), o usá “Copiar pedido para Claude”.'; document.getElementById('pcon').open = true; return; }
+  if (!PUEDE_GRABAR) { await estadoGrabar(); if (!PUEDE_GRABAR) { ok.textContent = document.getElementById('pest').textContent; return; } }
   ok.textContent = 'Grabando…';
   try {
-    if (Object.keys(tits).length) { const f = await gh('propias.json'); const lista = JSON.parse(b64d(f.content)); lista.forEach(n => { if (tits[n.id]) n.titulo = tits[n.id]; });
-      await gh('propias.json', 'PUT', { message: 'Tablero: cambiar título de ' + Object.keys(tits).join(', '), content: b64e(JSON.stringify(lista, null, 1)), sha: f.sha }); }
-    if (c.length) { const f = await gh('portada.json'); await gh('portada.json', 'PUT', { message: 'Tablero: cambiar lugares de la portada ' + c.join(', '), content: b64e(JSON.stringify({ fijas: FIJAS }, null, 1)), ...(f ? { sha: f.sha } : {}) }); }
+    const r = await fetch('/api/grabar', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ titulos: tits, fijas: c.length ? FIJAS : null }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || ('Error ' + r.status));
     PROP.forEach(n => { if (tits[n.id]) n.titulo = tits[n.id]; }); TIT = {}; abiertos.clear(); FIJAS_ORIG = { ...FIJAS };
     ok.textContent = 'Grabado. La web se actualiza en 1 a 5 minutos (recargá con Cmd+Shift+R).'; listaCambios();
   } catch (e) { ok.textContent = 'No se grabó: ' + e.message + ' Tus cambios siguen acá; probá de nuevo.'; }
 };
-estadoLlave();
+estadoGrabar();
 
 window.addEventListener('resize', () => { clearTimeout(window._rz); window._rz = setTimeout(() => portadaFirma && pintarPortada(), 300); });
 
