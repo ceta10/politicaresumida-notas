@@ -372,19 +372,37 @@ async function cargarPortadaReal(){
 }
 function pintarPortada(){
   const f = document.getElementById('pframe'), caja = document.getElementById('pcaja');
-  const extra = `<base href="https://politicaresumida.com/" target="_blank"><script>window.PR_MINI=true;window.PORTADA_FIJAS=${JSON.stringify(FIJAS)};<\/script><style>.pr-n{min-width:64px!important;height:64px!important;line-height:64px!important;font-size:34px!important;border-radius:32px!important;top:-22px!important;left:-22px!important;box-shadow:0 0 0 5px #fff!important}.pr-box{cursor:pointer}.pr-sel{outline:6px solid #c33a36!important}</style>`;
+  const extra = `<base href="https://politicaresumida.com/" target="_blank"><script>window.PR_MINI=true;window.PORTADA_FIJAS=${JSON.stringify(FIJAS)};<\/script><style>.pr-n{min-width:64px!important;height:64px!important;line-height:64px!important;font-size:34px!important;border-radius:32px!important;top:-22px!important;left:-22px!important;box-shadow:0 0 0 5px #fff!important}.pr-box{cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}.pr-box img,.pr-box a{-webkit-user-drag:none;user-drag:none}.pr-drag{opacity:.45}.pr-over{outline:8px solid #2e7d4f!important;outline-offset:6px!important;background:#eef6f0!important}</style>`;
   f.onload = () => {
     const ajustar = () => { try {
       const d = f.contentDocument, esc2 = caja.clientWidth / 1280, h = d.documentElement.scrollHeight;
       f.style.height = h + 'px'; f.style.transform = `scale(${esc2})`; caja.style.height = Math.ceil(h * esc2) + 'px';
       ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
-      if (!d.body.dataset.cl) { d.body.dataset.cl = 1; d.addEventListener('click', e => { const b = e.target.closest('.pr-box'); e.preventDefault(); e.stopPropagation(); if (b) elegir(+b.querySelector('.pr-n').textContent); }, true); }
+      if (!d.body.dataset.cl) { d.body.dataset.cl = 1;
+        const num = b => b ? +b.querySelector('.pr-n').textContent : 0, bajo = e => { const el = d.elementFromPoint(e.clientX, e.clientY); return el && el.closest('.pr-box'); };
+        const limpiar = () => d.querySelectorAll('.pr-over,.pr-drag').forEach(x => x.classList.remove('pr-over', 'pr-drag'));
+        let src = null;
+        d.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); }, true);
+        d.addEventListener('dragstart', e => e.preventDefault(), true);
+        d.addEventListener('pointerdown', e => { const b = e.target.closest('.pr-box'); if (!b) return; e.preventDefault(); src = { n: num(b), b, x: e.clientX, y: e.clientY, mov: false }; try { b.setPointerCapture(e.pointerId); } catch (er) {} }, true);
+        d.addEventListener('pointermove', e => { if (!src) return; if (!src.mov && Math.hypot(e.clientX - src.x, e.clientY - src.y) < 12) return; if (src.n < 2) return; src.mov = true; src.b.classList.add('pr-drag'); d.querySelectorAll('.pr-over').forEach(x => x.classList.remove('pr-over')); const b = bajo(e); if (b && b !== src.b && num(b) > 1) b.classList.add('pr-over'); }, true);
+        d.addEventListener('pointerup', e => { if (!src) return; const s0 = src; src = null; limpiar(); const b = bajo(e);
+          if (!s0.mov || !b || b === s0.b) { elegir(s0.n); return; }
+          if (num(b) > 1 && s0.n > 1) intercambiar(s0.n, num(b)); }, true);
+        d.addEventListener('pointercancel', () => { src = null; limpiar(); }, true);
+      }
       ponerTitulos(d); if (!window._componiendo) listaCambios();
     } catch (e) {} };
     [400, 1200, 2500].forEach(t => setTimeout(ajustar, t));
   };
   f.srcdoc = SITIO.replace(/<head>/i, '<head>' + extra).replace(/<\/body>/i, '<script>' + NUMEROS + '<\/script></body>');
-  document.getElementById('pnota').textContent = 'Así se ve la portada ahora. Tocá un lugar para cambiar su nota.';
+  document.getElementById('pnota').textContent = 'Así se ve la portada. Arrastrá una nota sobre otra para intercambiarlas, o tocá un lugar para elegir su nota en la lista.';
+}
+function intercambiar(a, b){
+  const ia = FIJAS[a] || ACTUAL[a], ib = FIJAS[b] || ACTUAL[b]; if (!ia) return;
+  FIJAS[b] = ia; if (ib) FIJAS[a] = ib; else delete FIJAS[a];
+  document.getElementById('pok').textContent = `Intercambiaste los lugares ${a} y ${b}. Tocá Grabar para publicarlo.`;
+  pintarPortada();
 }
 function elegir(k){
   document.querySelectorAll('.pf').forEach(x => x.classList.toggle('on', +x.dataset.k === k));
