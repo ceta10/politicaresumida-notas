@@ -31,6 +31,15 @@ export default {
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(req);
     if (!autorizado(req, env)) return json({ error: 'No autorizado.' }, 403);
 
+    if (url.pathname === '/api/archivo') {
+      const n = url.searchParams.get('n');
+      if (!['portada.json', 'propias.json'].includes(n)) return json({ error: 'Archivo no permitido.' }, 400);
+      if (!env.GITHUB_TOKEN) return json({ error: 'Falta la llave.' }, 400);
+      const r = await fetch(REPO + n, { headers: { Authorization: 'Bearer ' + env.GITHUB_TOKEN, Accept: 'application/vnd.github.raw+json', 'User-Agent': 'tablero-politica-resumida' } });
+      if (r.status === 404) return json({});
+      if (!r.ok) return json({ error: 'GitHub respondió ' + r.status }, 502);
+      return new Response(r.body, { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+    }
     if (url.pathname === '/api/estado') return json({ ok: true, llave: !!env.GITHUB_TOKEN });
 
     if (url.pathname === '/api/grabar' && req.method === 'POST') {

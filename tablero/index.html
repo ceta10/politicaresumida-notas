@@ -357,14 +357,21 @@ const NUMEROS = `(function(){
 const LUGARES = {1:'Franja “Lo último” (automática)',2:'Apertura',3:'Fila con foto 1',4:'Fila con foto 2',5:'Fila con foto 3',6:'Segunda fila 1',7:'Segunda fila 2',8:'Segunda fila 3',9:'Segunda fila 4',10:'Destacada grande',11:'Al costado 1',12:'Al costado 2'};
 for (let k = 13; k <= 20; k++) LUGARES[k] = 'Tira de abajo ' + (k - 12);
 let EN_PORTADA = new Set(), SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '', TIT = {}, abiertos = new Set();
+// Lee el archivo al día desde GitHub a través del servidor del tablero (sin la demora de hasta 5 minutos de raw.githubusercontent).
+async function leerArchivo(n){
+  try { const r = await fetch('/api/archivo?n=' + n + '&t=' + Date.now(), { cache: 'no-store', credentials: 'same-origin' }); if (r.ok) return await r.json(); } catch (e) {}
+  const r = await fetch(NOTAS_RAW + n + '?t=' + Date.now(), { cache: 'no-store' }); if (n === 'portada.json' && r.status === 404) return {}; if (!r.ok) throw new Error(); return r.json();
+}
 async function cargarPortadaReal(){
   try {
     const [html, prop, fij] = await Promise.all([
       fetch(SITIO_RAW + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject()),
-      fetch(NOTAS_RAW + 'propias.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject()),
-      fetch(NOTAS_RAW + 'portada.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+      leerArchivo('propias.json'),
+      leerArchivo('portada.json').catch(() => ({}))]);
     const firma = html.length + ':' + JSON.stringify(prop).length + ':' + JSON.stringify(fij);
-    if (firma === portadaFirma) return; portadaFirma = firma;
+    if (firma === portadaFirma) return;
+    if (portadaFirma && (cambios().length || Object.keys(TIT).length)) return;
+    portadaFirma = firma;
     SITIO = html; PROP = prop.filter(n => n && n.id && n.titulo).sort((a, b) => (b.f || '').localeCompare(a.f || ''));
     FIJAS_ORIG = { ...((fij && fij.fijas) || {}) }; FIJAS = { ...FIJAS_ORIG };
     pintarPortada();
