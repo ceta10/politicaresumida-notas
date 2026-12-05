@@ -372,7 +372,7 @@ async function cargarPortadaReal(){
 }
 function pintarPortada(){
   const f = document.getElementById('pframe'), caja = document.getElementById('pcaja');
-  const extra = `<base href="https://politicaresumida.com/" target="_blank"><script>window.PR_MINI=true;window.PORTADA_FIJAS=${JSON.stringify(FIJAS)};<\/script><style>.pr-n{min-width:64px!important;height:64px!important;line-height:64px!important;font-size:34px!important;border-radius:32px!important;top:-22px!important;left:-22px!important;box-shadow:0 0 0 5px #fff!important}nav,header nav,#menu{pointer-events:none!important}.drop{display:none!important}.pr-box{cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}.pr-box img,.pr-box a{-webkit-user-drag:none;user-drag:none}.pr-drag{opacity:.45}.pr-over{outline:8px solid #2e7d4f!important;outline-offset:6px!important;background:#eef6f0!important}</style>`;
+  const extra = `<base href="https://politicaresumida.com/" target="_blank"><script>window.PR_MINI=true;window.PR_FIJAS=${JSON.stringify(FIJAS)};<\/script><style>.pr-n{min-width:64px!important;height:64px!important;line-height:64px!important;font-size:34px!important;border-radius:32px!important;top:-22px!important;left:-22px!important;box-shadow:0 0 0 5px #fff!important}nav,header nav,#menu{pointer-events:none!important}.drop{display:none!important}.pr-box{cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}.pr-box img,.pr-box a{-webkit-user-drag:none;user-drag:none}.pr-drag{opacity:.45}.pr-over{outline:8px solid #2e7d4f!important;outline-offset:6px!important;background:#eef6f0!important}</style>`;
   f.onload = () => {
     const ajustar = () => { try {
       const d = f.contentDocument, esc2 = caja.clientWidth / 1280, h = d.documentElement.scrollHeight;
