@@ -379,7 +379,7 @@ function pintarPortada(){
       f.style.height = h + 'px'; f.style.transform = `scale(${esc2})`; caja.style.height = Math.ceil(h * esc2) + 'px';
       ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
       if (!d.body.dataset.cl) { d.body.dataset.cl = 1; d.addEventListener('click', e => { const b = e.target.closest('.pr-box'); e.preventDefault(); e.stopPropagation(); if (b) elegir(+b.querySelector('.pr-n').textContent); }, true); }
-      ponerTitulos(d); listaCambios();
+      ponerTitulos(d); if (!window._componiendo) listaCambios();
     } catch (e) {} };
     [400, 1200, 2500].forEach(t => setTimeout(ajustar, t));
   };
@@ -391,6 +391,11 @@ function elegir(k){
   const fila = document.querySelector(`.pf[data-k="${k}"]`); if (fila) { fila.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const s = fila.querySelector('select'); if (s) s.focus(); }
 }
 function listaCambios(){
+  const act = document.activeElement, editando = act && act.tagName === 'TEXTAREA' && act.closest('#plista') ? { id: act.dataset.id, a: act.selectionStart, b: act.selectionEnd } : null;
+  listaCambios0();
+  if (editando) { const t = document.querySelector(`#plista textarea[data-id="${editando.id}"]`); if (t) { t.focus(); try { t.setSelectionRange(editando.a, editando.b); } catch (e) {} } }
+}
+function listaCambios0(){
   const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
   const ops = sel => `<option value="">Automático${ACTUAL[sel] && !FIJAS[sel] ? ' (hoy: ' + esc(t(ACTUAL[sel]).slice(0, 60)) + '…)' : ''}</option>` + PROP.map(n => `<option value="${esc(n.id)}"${FIJAS[sel] === n.id ? ' selected' : ''}>${esc(n.p)}: ${esc(n.titulo.length > 80 ? n.titulo.slice(0, 80) + '…' : n.titulo)}</option>`).join('');
   const ks = Object.keys(LUGARES).map(Number).filter(k => k > 1 && (ACTUAL[k] || FIJAS[k]));
@@ -417,6 +422,8 @@ function ponerTitulos(d){
   });
 }
 document.getElementById('plista').addEventListener('click', e => { const b = e.target.closest('[data-ed]'); if (!b) return; abiertos.add(b.dataset.ed); listaCambios(); const t = document.querySelector(`textarea[data-id="${b.dataset.ed}"]`); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } });
+document.getElementById('plista').addEventListener('compositionstart', () => { window._componiendo = true; });
+document.getElementById('plista').addEventListener('compositionend', () => { window._componiendo = false; });
 document.getElementById('plista').addEventListener('input', e => { if (e.target.tagName !== 'TEXTAREA') return; const id = e.target.dataset.id, n = PROP.find(x => x.id === id), v = e.target.value.replace(/\s+/g, ' ').trim();
   if (!n || v === n.titulo || !v) delete TIT[id]; else TIT[id] = v;
   try { ponerTitulos(document.getElementById('pframe').contentDocument); } catch (er) {}
