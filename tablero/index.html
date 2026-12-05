@@ -356,7 +356,7 @@ const NUMEROS = `(function(){
 `;
 const LUGARES = {1:'Franja “Lo último” (automática)',2:'Apertura',3:'Fila con foto 1',4:'Fila con foto 2',5:'Fila con foto 3',6:'Segunda fila 1',7:'Segunda fila 2',8:'Segunda fila 3',9:'Segunda fila 4',10:'Destacada grande',11:'Al costado 1',12:'Al costado 2'};
 for (let k = 13; k <= 20; k++) LUGARES[k] = 'Tira de abajo ' + (k - 12);
-let SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '', TIT = {}, abiertos = new Set();
+let EN_PORTADA = new Set(), SITIO = '', PROP = [], FIJAS_ORIG = {}, FIJAS = {}, ACTUAL = {}, portadaFirma = '', TIT = {}, abiertos = new Set();
 async function cargarPortadaReal(){
   try {
     const [html, prop, fij] = await Promise.all([
@@ -377,7 +377,7 @@ function pintarPortada(){
     const ajustar = () => { try {
       const d = f.contentDocument, esc2 = caja.clientWidth / 1280, h = d.documentElement.scrollHeight;
       f.style.height = h + 'px'; f.style.transform = `scale(${esc2})`; caja.style.height = Math.ceil(h * esc2) + 'px';
-      ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
+      EN_PORTADA = new Set([...d.querySelectorAll('.opH [data-id]')].map(a => a.dataset.id)); ACTUAL = {}; d.querySelectorAll('.pr-box').forEach(b => { const n = +b.querySelector('.pr-n').textContent, a = b.querySelector('[data-id]'); if (a) ACTUAL[n] = a.dataset.id; });
       if (!d.body.dataset.cl) { d.body.dataset.cl = 1;
         const num = b => b ? +b.querySelector('.pr-n').textContent : 0, bajo = e => { const el = d.elementFromPoint(e.clientX, e.clientY); return el && el.closest('.pr-box'); };
         const limpiar = () => d.querySelectorAll('.pr-over,.pr-drag').forEach(x => x.classList.remove('pr-over', 'pr-drag'));
@@ -415,7 +415,12 @@ function listaCambios(){
 }
 function listaCambios0(){
   const t = id => { const n = PROP.find(x => x.id === id); return n ? `${n.p}: ${n.titulo}` : id; };
-  const ops = sel => `<option value="">Automático${ACTUAL[sel] && !FIJAS[sel] ? ' (hoy: ' + esc(t(ACTUAL[sel]).slice(0, 60)) + '…)' : ''}</option>` + PROP.map(n => `<option value="${esc(n.id)}"${FIJAS[sel] === n.id ? ' selected' : ''}>${esc(n.p)}: ${esc(n.titulo.length > 80 ? n.titulo.slice(0, 80) + '…' : n.titulo)}</option>`).join('');
+  const ops = sel => { const cur = FIJAS[sel] || ACTUAL[sel], n0 = PROP.find(x => x.id === cur), corto = t => t.length > 80 ? t.slice(0, 80) + '…' : t;
+    const libres = PROP.filter(n => !EN_PORTADA.has(n.id) && n.id !== cur), grupos = {};
+    libres.forEach(n => (grupos[n.p] = grupos[n.p] || []).push(n));
+    return (n0 ? `<option value="${FIJAS[sel] ? esc(cur) : ''}" selected>${FIJAS[sel] ? '' : 'Automático · '}${esc(n0.p)}: ${esc(corto(n0.titulo))}</option>` : '')
+      + (FIJAS[sel] ? '<option value="">Volver a automático</option>' : '')
+      + (libres.length ? Object.keys(grupos).sort().map(p => `<optgroup label="Traer de ${esc(p)}">${grupos[p].map(n => `<option value="${esc(n.id)}">${esc(corto(n.titulo))}</option>`).join('')}</optgroup>`).join('') : '<option disabled>Todas las notas ya están en la portada</option>'); };
   const ks = Object.keys(LUGARES).map(Number).filter(k => k > 1 && (ACTUAL[k] || FIJAS[k]));
   document.getElementById('plista').innerHTML = ks.map(k => { const id = FIJAS[k] || ACTUAL[k], n = PROP.find(x => x.id === id), ab = abiertos.has(id);
     return `<div class="pf${FIJAS[k] !== FIJAS_ORIG[k] || (id && TIT[id] != null) ? ' cam' : ''}" data-k="${k}"><span class="nn">${k}</span><div><small>${LUGARES[k]}</small><select data-k="${k}">${ops(k)}</select>${n ? (ab ? `<textarea data-id="${esc(id)}" placeholder="Título">${esc(TIT[id] != null ? TIT[id] : n.titulo)}</textarea>` : `<button class="ed" data-ed="${esc(id)}">✎ Cambiar título${TIT[id] != null ? ' (editado)' : ''}</button>`) : ''}</div></div>`; }).join('');
