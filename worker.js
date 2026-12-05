@@ -55,11 +55,15 @@ export default {
           lista.forEach(n => { if (ids.includes(n.id)) n.titulo = titulos[n.id].replace(/\s+/g, ' ').trim().slice(0, 300); });
           await gh(env, 'propias.json', 'PUT', { message: 'Tablero: cambiar título de ' + ids.join(', '), content: b64e(JSON.stringify(lista, null, 1)), sha: f.sha });
         }
-        if (fijas) {
-          const limpio = {};
-          Object.entries(fijas).forEach(([k, v]) => { if (/^\d{1,2}$/.test(k) && typeof v === 'string' && /^[a-z0-9-]{1,200}$/.test(v)) limpio[k] = v; });
+        const secciones = d && typeof d.secciones === 'object' && d.secciones ? d.secciones : null;
+        if (fijas || secciones) {
+          const limpiar = o => { const l = {}; Object.entries(o || {}).forEach(([k, v]) => { if (/^\d{1,2}$/.test(k) && typeof v === 'string' && /^[a-z0-9-]{1,200}$/.test(v)) l[k] = v; }); return l; };
           const f = await gh(env, 'portada.json');
-          await gh(env, 'portada.json', 'PUT', { message: 'Tablero: cambiar lugares de la portada', content: b64e(JSON.stringify({ fijas: limpio }, null, 1)), ...(f ? { sha: f.sha } : {}) });
+          const actual = f ? JSON.parse(b64d(f.content)) : {};
+          const nuevo = { fijas: fijas ? limpiar(fijas) : limpiar(actual.fijas), secciones: {} };
+          const fuente = secciones || actual.secciones || {};
+          Object.entries(fuente).forEach(([k, v]) => { if (/^[a-z-]{1,40}$/.test(k)) { const l = limpiar(v); if (Object.keys(l).length) nuevo.secciones[k] = l; } });
+          await gh(env, 'portada.json', 'PUT', { message: 'Tablero: cambiar lugares de la portada', content: b64e(JSON.stringify(nuevo, null, 1)), ...(f ? { sha: f.sha } : {}) });
         }
         return json({ ok: true });
       } catch (e) { return json({ error: e.message }, 502); }
