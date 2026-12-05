@@ -1,0 +1,12 @@
+// Configuración del tablero privado de la redacción en Cloudflare.
+// Solo publica la carpeta "tablero"; nada del resto del repositorio.
+{
+  "name": "redaccion-pr",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./tablero" },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "redaccion.politicaresumida.com", "custom_domain": true }
+  ]
+}
