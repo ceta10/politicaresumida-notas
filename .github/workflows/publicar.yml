@@ -1,7 +1,11 @@
 name: Publicar notas
-# Ya no publica solo: las notas quedan en espera en entrada/ hasta que Claude las revisa
-# y las publica cuando Matías lo pide. Se puede correr a mano desde la pestaña Actions.
+# Publica solo: cada vez que la redacción sube algo a entrada/, convierte las notas y las publica.
+# Espera unos minutos antes, para que lleguen también las fotos si se suben por separado.
+# Las notas en entrada/en-espera/ no se publican. También se puede correr a mano desde Actions.
 on:
+  push:
+    branches: [main]
+    paths: ['entrada/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,7 +16,12 @@ jobs:
   publicar:
     runs-on: ubuntu-latest
     steps:
+      - name: Esperar a que termine de subir la redacción
+        if: github.event_name == 'push'
+        run: sleep 150
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Instalar herramientas
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq pandoc
