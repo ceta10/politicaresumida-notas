@@ -38,6 +38,12 @@ La ley no exige 61 votos a favor. Como explica el Instituto Israelí de la Democ
 
 Eisenkot lo llamó "gobierno de emergencia". Según Ynet, su bloque minoritario suma 47 votos. La prensa proyecta que le alcanzaría con el apoyo externo de **Ra'am**, partido islamista conservador, y la abstención de la **Lista Conjunta**, alianza árabe de socialistas y nacionalistas; The Times of Israel, en cambio, informa que ambos estarían dispuestos a votar a favor si hace falta. Con los siete de **Judaísmo Unido de la Torá**, partido ultraortodoxo que sigue negociando, llegaría a 54. Todavía no hay fecha oficial para la jura: el Canal 12, citado por The Guardian, apunta al lunes 7 de diciembre, y Ynet, tentativamente, al miércoles 9.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-gobierno-minoria-voto-kneset/02.jpg)
+
+*Las 120 bancas del Parlamento israelí, con las posiciones anunciadas al 6 de diciembre.*
+
+Gráfico: Política Resumida
+
 ## Gobiernos de rotación
 
 Desde mayo de 2020, una reforma de esa Ley Básica permite los gobiernos de rotación: dos dirigentes se alternan al frente del Ejecutivo en una fecha fijada de antemano. Al pedir la confianza deben anunciar quién es el primer ministro, quién el "primer ministro alterno", la fecha del cambio y qué ministros responden a cada uno.

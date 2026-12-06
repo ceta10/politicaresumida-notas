@@ -43,6 +43,12 @@ Para asumir no necesita 61 votos: alcanza con más votos a favor que en contra, 
 
 Netanyahu y sus aliados suman 46 escaños, según Reuters. **Judaísmo Unido de la Torá**, partido ultraortodoxo de siete diputados, sigue negociando el reclutamiento militar de los estudiantes religiosos; si se suma, el bloque llegaría a 54 votos, calculó Ynet.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-anuncia-gobierno/02.jpg)
+
+*Las 120 bancas del Parlamento israelí, con las posiciones anunciadas al 6 de diciembre.*
+
+Gráfico: Política Resumida
+
 ## Rechazo de la derecha y dudas propias
 
 La reacción del bloque saliente fue dura. El Likud acusó a Eisenkot de elegir un gobierno "dominado por sus socios que apoyan el terrorismo", en un comunicado entregado a la AFP y citado por The Guardian. **Bezalel Smotrich**, líder de Sionismo Religioso, partido de la derecha nacionalista religiosa, y Ben Gvir también lo rechazaron, según The Times of Israel. Yaakov Asher, presidente de Judaísmo Unido de la Torá, advirtió que votarán en contra si el gobierno va a votación antes de firmar un acuerdo, según el Canal 12, citado por The Times of Israel.
