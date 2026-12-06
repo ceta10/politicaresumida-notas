@@ -4,11 +4,11 @@
 
 **Pedro Sánchez, presidente del Gobierno en funciones, dejó el Partido Socialista Obrero Español, de centroizquierda. Una comisión provisional que preside Francina Armengol, presidenta del Congreso, lo dirige sin fecha de relevo, con las municipales de mayo de 2027 y la oposición a un Gobierno de la derecha en juego.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-psoe-era-sin-sanchez/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-psoe-era-sin-sanchez/foto1.jpg)
 
-*La sede socialista de Ferraz, en Madrid (foto de archivo).*
+*Francina Armengol, presidenta del Congreso y de la comisión provisional del PSOE, en una foto de archivo de julio de 2015.*
 
-Foto: Luis García / Wikimedia Commons (CC BY-SA 3.0), recortada.
+Foto: Govern de les Illes Balears / Wikimedia Commons (CC BY-SA 2.5)
 
 El Comité Federal del Partido Socialista Obrero Español (PSOE), su máximo órgano entre congresos, aprobó por unanimidad el sábado 5 de diciembre una comisión gestora de 22 personas, según El País y COPE. Es la dirección provisional tras la dimisión de Pedro Sánchez como secretario general el lunes 30 de noviembre, un día después de las elecciones. La gestora no resolvió lo esencial: cuándo se elegirá a su sucesor.
 

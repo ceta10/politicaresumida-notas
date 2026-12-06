@@ -4,11 +4,11 @@
 
 **Un decreto fija 174 puntos de base, las referencias desde las que Colombia medirá sus aguas alrededor de San Andrés, y el presidente ordenó reforzar la Armada. Está en juego si respeta la frontera marítima que la Corte Internacional de Justicia trazó con Nicaragua en 2012 o reabre esa disputa.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-san-andres-lineas-base/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-san-andres-lineas-base/foto1.jpg)
 
-*La isla de San Andrés, en el Caribe colombiano, en una foto de julio de 2024.*
+*El presidente Abelardo de la Espriella, en una imagen de mayo de 2026, cuando era candidato.*
 
-Foto: Xemenendura / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Abelardo de la Espriella / Wikimedia Commons (CC0)
 
 El presidente de Colombia, Abelardo de la Espriella, abogado elegido por el partido Defensores de la Patria, de derecha populista (EFE y CNN califican al presidente de ultraderechista), oficializó el 1 de diciembre desde San Andrés la firma del Decreto 1852 de 2026, que fija los 174 puntos de base y las líneas de base del archipiélago de San Andrés, Providencia y Santa Catalina, en el Caribe occidental. El texto lleva fecha del 1 de diciembre y se publicó ese día en el Diario Oficial número 53.709; algunos medios ubican la firma el 30 de noviembre. Según la Presidencia, la medida salda «una deuda histórica de 48 años», en referencia a una ley de 1978 que ordenó trazar esas líneas para todo el territorio colombiano y que, en el caso de las islas, nunca se había aplicado.
 

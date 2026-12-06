@@ -4,11 +4,11 @@
 
 **El presidente de la Corte Suprema ordenó a la Policía Federal ampliar sus informes sobre las menciones a cuatro magistrados en la investigación del dueño del Banco Master, ya liquidado. Los jueces niegan irregularidades. Está en juego si el tribunal abre una investigación penal contra sus propios miembros.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-caso-master-supremo/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-caso-master-supremo/foto1.jpg)
 
-*La sede del Supremo Tribunal Federal, en Brasilia, en una foto de larga exposición de noviembre de 2025.*
+*Sesión plenaria del Supremo Tribunal Federal en Brasilia, el 12 de febrero de 2026.*
 
-Foto: Falcão Alado / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Antonio Augusto / STF / Wikimedia Commons (dominio público)
 
 El presidente del Supremo Tribunal Federal de Brasil, Edson Fachin, dio el jueves 3 de diciembre diez días a la Policía Federal para completar los informes sobre las menciones a cuatro jueces —Alexandre de Moraes, Dias Toffoli, André Mendonça y Kassio Nunes Marques— en la investigación del Banco Master. Los cuatro niegan irregularidades y cualquier vínculo indebido con el banquero Daniel Vorcaro, según G1 y Poder360.
 

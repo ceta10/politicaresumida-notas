@@ -4,11 +4,11 @@
 
 **Los fiscales presentaron un escrito de 76 páginas contra el pedido de las defensas de cerrar el caso por inmunidad soberana. La jueza decidirá si sigue hacia el juicio fijado para el 14 de junio de 2027. Los cargos son acusaciones y ambos se declararon no culpables.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-maduro-audiencia-inmunidad/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-maduro-audiencia-inmunidad/foto1.jpg)
 
-*La entrada del tribunal federal Daniel Patrick Moynihan, en Manhattan, sede del Distrito Sur de Nueva York (foto de archivo de 2012).*
+*Nicolás Maduro y Cilia Flores en la cumbre del Movimiento de Países No Alineados, en Bakú, en octubre de 2019.*
 
-Foto: Ken Lund / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Servicio de Prensa de la Presidencia de Azerbaiyán / Wikimedia Commons (CC BY 4.0)
 
 El 30 de noviembre, la Fiscalía Federal del Distrito Sur de Nueva York pidió a la jueza federal Analisa Torres que rechace los pedidos de Nicolás Maduro y de su esposa, Cilia Flores, para cerrar la causa en su contra por inmunidad soberana. El escrito, de 76 páginas, fue reseñado por Martí Noticias el 1 de diciembre. La audiencia oral será el 17 de diciembre a las 11.00 en el tribunal de Manhattan, y solo tratará ese punto, según la orden de Torres del 24 de noviembre, en el expediente de la causa.
 

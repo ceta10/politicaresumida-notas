@@ -4,11 +4,11 @@
 
 **Pedro Alliana gobierna hasta agosto de 2028, pero Horacio Cartes, jefe del partido de gobierno, recupera peso sobre el gabinete y el Congreso. Los disidentes arman su propio bloque y la oposición busca capitalizar la crisis. Está en juego quién manda hoy y quién será candidato en 2028.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-cartes-centro-del-poder/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-cartes-centro-del-poder/foto1.jpg)
 
-*El Palacio de los López, sede del Poder Ejecutivo paraguayo, en Asunción.*
+*Horacio Cartes durante una visita oficial a Ecuador, el 20 de noviembre de 2014, cuando era presidente de Paraguay.*
 
-Foto: MosheA / Wikimedia Commons, dominio público (CC0 1.0).
+Foto: Cancillería del Ecuador / Wikimedia Commons (CC BY-SA 2.0)
 
 En la cumbre del Mercosur, el bloque comercial que Paraguay integra con otros países sudamericanos, el presidente Pedro Alliana eligió un mensaje de calma. Dijo el viernes 4 de diciembre en Montevideo que «el Paraguay está de pie», que «las instituciones respondieron», que el Congreso actuó «dentro del marco constitucional y con respeto al debido proceso» y que los ahorristas «están recuperando su dinero», según ABC Color. El comunicado final de los presidentes calificó de pacífica y transparente la transición paraguaya, informó La Nación.
 

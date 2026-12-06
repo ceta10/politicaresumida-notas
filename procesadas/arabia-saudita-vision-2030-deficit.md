@@ -4,11 +4,11 @@
 
 **Con la economía en retroceso por la caída del petróleo y los ataques desde Yemen, el gobierno saudí aprobó un presupuesto 2027 con déficit y pasó de gastar “a cualquier costo” a gastar “al costo correcto”. Está en juego el plan del príncipe heredero para reducir la dependencia del crudo.**
 
-![Torre del Fondo de Inversión Pública en Riad](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/arabia-saudita-vision-2030-deficit/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/arabia-saudita-vision-2030-deficit/foto1.jpg)
 
-*La torre del Fondo de Inversión Pública (al centro), en Riad, en una foto de enero de 2026; fue alcanzada dos veces en noviembre.*
+*El ministro de Finanzas saudita, Mohammed Al-Jadaan, con el entonces secretario del Tesoro de EE. UU., Steven Mnuchin, en febrero de 2019.*
 
-Foto: Z thomas / Wikimedia Commons (licencia CC BY 4.0), recortada.
+Foto: Departamento del Tesoro de EE. UU. / Wikimedia Commons (dominio público)
 
 ## Un presupuesto en tiempos de guerra
 

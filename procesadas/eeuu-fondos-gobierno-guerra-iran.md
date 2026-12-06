@@ -4,11 +4,11 @@
 
 **Los fondos federales vencen el viernes 11 de diciembre. Republicanos y demócratas negocian una prórroga hasta marzo, pero discrepan sobre limitar el dinero para operaciones militares contra Irán y sobre el bloqueo naval. Sin acuerdo, habría un cierre parcial del Gobierno.**
 
-![Fachada oeste del Capitolio, sede del Congreso en Washington, en una imagen de archivo de 2007.](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-fondos-gobierno-guerra-iran/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-fondos-gobierno-guerra-iran/foto1.jpg)
 
-*Fachada oeste del Capitolio, sede del Congreso en Washington, en una imagen de archivo de 2007.*
+*Mike Johnson, presidente de la Cámara de Representantes, en su foto oficial de 2022.*
 
-Foto: Noclip
+Foto: Congreso de EE. UU. / Wikimedia Commons (dominio público)
 
 El Gobierno federal de Estados Unidos tiene dinero asegurado solo hasta el final del viernes 11 de diciembre. Si el Congreso, el Parlamento del país, formado por la Cámara de Representantes y el Senado, no aprueba antes una nueva ley de financiamiento, las agencias públicas deberán iniciar un cierre parcial. Seguirían funcionando las fuerzas armadas y las jubilaciones de la Seguridad Social y el seguro de salud para mayores (Medicare).
 

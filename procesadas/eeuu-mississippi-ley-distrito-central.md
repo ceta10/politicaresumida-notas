@@ -4,11 +4,11 @@
 
 **La Legislatura de Mississippi, estado sureño de mayoría republicana, aprobó un nuevo mapa para elegir a los nueve jueces de su máximo tribunal estatal. Los demócratas hablan de un recorte al voto negro; los republicanos, de una corrección legal. Falta la firma del gobernador y se esperan demandas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-mississippi-ley-distrito-central/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-mississippi-ley-distrito-central/foto1.jpg)
 
-*El Capitolio de Mississippi, en Jackson, sede de la Legislatura que aprobó el mapa (foto de 2018).*
+*El gobernador de Mississippi, Tate Reeves, en una imagen de archivo de marzo de 2022.*
 
-Foto: Michael Barera / Wikimedia Commons (CC BY-SA 4.0)
+Foto: D'Markus Burrell / Guardia Nacional de EE. UU. / Wikimedia Commons (dominio público)
 
 La Legislatura de Mississippi, un estado del sur de Estados Unidos donde el 38 % de los habitantes son negros, aprobó el 2 y el 3 de diciembre, en una sesión especial que cerró el 4, un nuevo mapa de los tres distritos con los que se elige a los nueve jueces de su Corte Suprema estatal. El gobernador, Tate Reeves, del Partido Republicano (conservador, partidario de impuestos bajos y de un Estado más limitado), convocó la sesión el 30 de noviembre. Los legisladores votaron, sin cambios, el mapa que él propuso. Según Ballotpedia, los republicanos tienen 34 de las 52 bancas del Senado estatal y 77 de las 122 de la Cámara de Representantes estatal (diciembre de 2026).
 

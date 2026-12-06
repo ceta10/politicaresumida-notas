@@ -4,11 +4,11 @@
 
 **Una comisión del Congreso aprobó que el gobierno del presidente Nayib Bukele tome deuda para cerrar el presupuesto de 2027 y que parte de ella lleve seguros a favor de los prestamistas. Está en juego cuánto pagará el Estado por financiarse en pleno año electoral.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-deuda-presupuesto-2027/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-deuda-presupuesto-2027/foto1.jpg)
 
-*El pleno de la Asamblea Legislativa de El Salvador, en una sesión del 31 de julio de 2025.*
+*El presidente Nayib Bukele en un acto por la independencia, el 15 de septiembre de 2025.*
 
-Foto: La Prensa Gráfica / Wikimedia Commons (CC BY 3.0)
+Foto: Presidencia de El Salvador / Wikimedia Commons (CC0)
 
 La Comisión de Hacienda de la Asamblea Legislativa de El Salvador, el Congreso unicameral del país, aprobó el viernes 4 de diciembre un dictamen favorable para que el Ministerio de Hacienda emita títulos de deuda por hasta 515 millones de dólares en el mercado local o internacional. El dinero servirá para cubrir la brecha del presupuesto de 2027, es decir, el gasto que no alcanzan a financiar los ingresos previstos ni los préstamos ya programados. El dictamen pasa ahora al pleno.
 

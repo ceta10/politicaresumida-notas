@@ -4,11 +4,11 @@
 
 **La Corte Suprema de Brasil suma cinco de los seis votos necesarios para validar una ley que recorta las condenas por el intento de golpe de Estado y podría reducir la pena del expresidente Jair Bolsonaro, preso. Sus aliados piden una amnistía, que el juez a cargo del caso rechaza.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-stf-ley-dosimetria-bolsonaro/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-stf-ley-dosimetria-bolsonaro/foto1.jpg)
 
-*Fachada del Supremo Tribunal Federal, en la Plaza de los Tres Poderes de Brasilia.*
+*Alexandre de Moraes, relator del caso, en su audiencia de confirmación en el Senado, en febrero de 2017.*
 
-Foto: Agência Senado (CC BY 2.0)
+Foto: Marcelo Camargo / Agência Brasil / Wikimedia Commons (CC BY 3.0)
 
 El Supremo Tribunal Federal (STF), la corte que en Brasil es a la vez tribunal constitucional y de última instancia, empezó el viernes 4 de diciembre a juzgar si es válida la llamada Ley de la Dosimetría. «Dosimetría» es el método con que un juez calcula la pena de un condenado. Al mediodía del sábado 5, el marcador estaba 5 a 0 a favor de mantenerla intacta, según la Agência Brasil, la agencia pública de noticias, y el diario económico Valor. El tribunal tiene diez jueces, porque la vacante del jubilado Luís Roberto Barroso sigue sin cubrirse, y el resultado se proclama con seis votos: falta uno. Aún no votaron Edson Fachin, presidente del tribunal, ni los jueces Cármen Lúcia, Luiz Fux, André Mendonça y Flávio Dino.
 

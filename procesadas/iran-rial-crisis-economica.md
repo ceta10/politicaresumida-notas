@@ -4,11 +4,11 @@
 
 **La moneda de Irán tocó su mínimo histórico y los precios son un 91 % más altos que hace un año, a pocas semanas del aniversario de las protestas reprimidas en enero. En juego: la estabilidad interna de la República Islámica bajo el bloqueo naval de Estados Unidos.**
 
-![Un pasaje del Gran Bazar de Teherán](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-rial-crisis-economica/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-rial-crisis-economica/foto1.jpg)
 
-*Un pasaje del Gran Bazar de Teherán, en una foto de archivo de 2015.*
+*Concentración en Irán el 12 de enero de 2026; la pancarta dice «La protesta es nuestro derecho, la economía es nuestro derecho».*
 
-Foto: Antoine Taveneaux (CC BY-SA 4.0)
+Foto: khamenei.ir (sitio oficial del líder supremo) / Wikimedia Commons (CC BY 4.0)
 
 Hace casi un año, los comerciantes de Teherán bajaron sus persianas para protestar contra el derrumbe de la moneda. Empezaron los vendedores de electrónica, el 28 de diciembre de 2025, y al día siguiente se sumó el Gran Bazar. Un dólar costaba alrededor de 1,4 millones de riales en el mercado libre. El 29 de noviembre pasado, la cotización superó por primera vez los tres millones.
 

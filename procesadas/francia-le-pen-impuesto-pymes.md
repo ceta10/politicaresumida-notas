@@ -4,11 +4,11 @@
 
 *Marine Le Pen, candidata de la ultraderecha, propuso un impuesto a las ganancias de las empresas con cinco escalones según su beneficio: unos 6.200 millones de euros menos para microempresas y pequeñas y medianas empresas, compensados con más carga para las compañías más rentables. También prometió eliminar "normas inútiles". Es su apuesta para ganar el voto de los dueños de pequeños negocios.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-le-pen-impuesto-pymes/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-le-pen-impuesto-pymes/foto1.jpg)
 
-*Una carnicería de barrio en Reims, en el noreste de Francia, en una imagen de archivo. Marine Le Pen visitó un comercio similar de esa ciudad para presentar su propuesta fiscal para las pequeñas empresas.*
+*Marine Le Pen, el 23 de marzo de 2026.*
 
-Foto: G.Garitan / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0)
 
 Entre bandejas de carne de una carnicería familiar de Reims, Marine Le Pen escuchó las quejas del dueño. Según el relato del diario Le Figaro, el comerciante le explicó que pasa más tiempo completando planillas sobre el origen de la carne, las especias y la fecha de conservación de sus productos que elaborándolos, y que muchas de esas normas fueron pensadas por gente que nunca trabajó en un taller o en una cocina. La candidata asintió y prometió suprimir las "normas inútiles".
 

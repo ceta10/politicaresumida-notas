@@ -1,0 +1,5 @@
+No se pudo publicar alemania-ia-derechos-de-autor-propuesta.md.
+
+Motivo: HTTP Error 404: Not Found
+
+Corregí el archivo y volvé a subirlo a la carpeta entrada.

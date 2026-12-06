@@ -4,11 +4,11 @@
 
 **Lo rescatable alcanza para devolver los ahorros de particulares, empresas y cajas de jubilaciones, pero solo en parte el dinero del Estado y nada de lo adeudado a quienes compraron bonos del banco. El Congreso discute una ley para cubrir ese hueco con bienes incautados en el caso.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-banco-ueno-agujero-devolucion/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-banco-ueno-agujero-devolucion/foto1.jpg)
 
-*La sede del Banco Central del Paraguay en Asunción (foto de archivo).*
+*Santiago Peña, presidente de Paraguay hasta su destitución, en una imagen del 30 de junio de 2026.*
 
-Foto: Cmasi / Wikimedia Commons, licencia CC BY-SA 4.0.
+Foto: Presidencia de Ecuador / Wikimedia Commons (dominio público)
 
 Un mes después de intervenir Ueno Bank, el Banco Central del Paraguay (BCP), que regula los bancos y administra el fondo que garantiza los depósitos, puso cifra al daño. En una conferencia de prensa el jueves 3 de diciembre, su directorio informó que el déficit del banco asciende a 12 billones de guaraníes, unos 1.900 millones de dólares, según ABC Color, Infobae y RCC. Un billón equivale a un millón de millones. El presidente del BCP, Jorge Schreiner, aclaró que la cifra puede bajar si se recuperan activos que hoy figuran valuados en cero, según la agencia AFP.
 

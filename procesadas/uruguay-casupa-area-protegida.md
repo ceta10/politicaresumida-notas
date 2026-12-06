@@ -4,11 +4,11 @@
 
 **El gobierno propone proteger 45.000 hectáreas alrededor del arroyo Casupá, un tercio menos que lo previsto, para cuidar el agua que abastecerá a la capital. Una gremial rural convocó a protestar el lunes 7. Está en juego si la obra avanza sin que los productores pierdan valor ni crédito.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-casupa-area-protegida/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-casupa-area-protegida/foto1.jpg)
 
-*La presa de Paso Severino, parte del sistema que abastece a Montevideo.*
+*Reunión del Consejo de Ministros de Uruguay, el 11 de agosto de 2026.*
 
-Foto: CITY MVD / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Emiliano Arostegui y Martín Pérez / Presidencia de Uruguay / Wikimedia Commons (CC BY 2.0)
 
 El gobierno uruguayo presentó el viernes 4 de diciembre su propuesta para convertir la cuenca alta del arroyo Casupá, en los departamentos de Florida y Lavalleja, en un área protegida. La zona es clave: allí se construirá la represa que debe asegurar el agua potable de Montevideo y su área metropolitana, donde viven cerca de dos millones de personas, según Presidencia. La propuesta abarca unas 45.000 hectáreas, frente a las 67.000 que se habían planteado al principio, según el comunicado oficial y lo informado por Telenoche.
 

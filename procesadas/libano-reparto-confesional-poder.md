@@ -4,11 +4,11 @@
 
 **El Líbano reparte cargos y bancas entre comunidades religiosas: cristianos y musulmanes, estos divididos en sunitas y chiitas, las dos grandes ramas del islam. Esas reglas, fijadas en 1943 y 1989, ayudan a entender quién decide hoy sobre el desarme de Hezbolá, la milicia chiita aliada de Irán.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-reparto-confesional-poder/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-reparto-confesional-poder/foto1.jpg)
 
-*El Parlamento libanés, en la plaza de la Estrella, en el centro de Beirut (archivo de 2014).*
+*Nabih Berri, presidente del Parlamento libanés, en mayo de 2024.*
 
-Foto: Abdsayady92 / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Comisión Europea / Christophe Licoppe / Wikimedia Commons (CC BY 4.0)
 
 Mientras el gobierno libanés y Hezbolá, el partido-milicia islamista aliado de Irán, se enfrentan por el control de las armas, conviene mirar el tablero donde se libra esa disputa. El Líbano es una república parlamentaria, pero muy distinta de las europeas: el poder no se distribuye solo según los votos, sino también según la religión.
 

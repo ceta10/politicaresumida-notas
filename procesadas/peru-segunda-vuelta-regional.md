@@ -4,11 +4,11 @@
 
 **12,4 millones de electores figuran en el padrón oficial para votar en 15 regiones. Según El Comercio, 15 de los 30 candidatos registran investigaciones o sentencias: investigar no es condenar. Está en juego quién gobernará entre 2027 y 2030 y manejará el 66 % del presupuesto regional.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-segunda-vuelta-regional/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-segunda-vuelta-regional/foto1.jpg)
 
-*Una mesa de votación en Lima durante las elecciones regionales y municipales del 4 de octubre de 2026.*
+*Votantes en fila en las elecciones regionales y municipales de Iquitos (Loreto), el 7 de octubre de 2018 (archivo).*
 
-Foto: Futuropopular / Wikimedia Commons (CC BY-SA 4.0)
+Foto: LLs / Wikimedia Commons (CC BY-SA 4.0)
 
 El domingo 6 de diciembre, 12.474.107 peruanos están convocados a elegir gobernador y vicegobernador en 15 regiones: Amazonas, Áncash, Arequipa, Cajamarca, Junín, La Libertad, Lambayeque, Lima Provincias, Loreto, Moquegua, Pasco, Piura, Puno, Tacna y Tumbes, según el Registro Nacional de Identificación y Estado Civil (Reniec) y la Oficina Nacional de Procesos Electorales (ONPE). En ellas, ninguna fórmula alcanzó el 30 % de los votos válidos en la primera vuelta del 4 de octubre, de acuerdo con la Ley de Elecciones Regionales. Se vota de 7.00 a 17.00, según la ONPE, y gana quien obtenga la mayoría simple. Lima Metropolitana no entra en esta votación. Los elegidos gobernarán entre 2027 y 2030.
 

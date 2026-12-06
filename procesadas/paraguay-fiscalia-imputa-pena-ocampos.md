@@ -4,11 +4,11 @@
 
 **Los fiscales sostienen que la pareja ocultó el origen de unos 350.000 dólares en efectivo para equipar su casa de veraneo. Nadie fue juzgado ni condenado: está en juego si la Justicia confirma una hipótesis que Peña rechaza y que su esposa, Leticia Ocampos, explica de otro modo.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-fiscalia-imputa-pena-ocampos/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-fiscalia-imputa-pena-ocampos/foto1.jpg)
 
-*El Palacio de Justicia de Asunción, sede del Poder Judicial paraguayo (foto de archivo).*
+*Santiago Peña y Leticia Ocampos en la asunción presidencial del 15 de agosto de 2023 (archivo).*
 
-Foto: FF MM / Wikimedia Commons, licencia CC BY-SA 3.0.
+Foto: Oficina de la Presidencia de Taiwán / Wikimedia Commons (CC BY 2.0)
 
 La Fiscalía de Paraguay imputó el miércoles 2 de diciembre a Leticia Ocampos, de 46 años, esposa del expresidente Santiago Peña, y amplió las imputaciones contra él. Imputar es atribuir formalmente un delito a una persona antes de un juicio. Ese mismo día, el juez Osmar Legal, especializado en crimen organizado, ordenó que Ocampos cumpla arresto domiciliario con tobillera electrónica y congeló sus cuentas y bienes. Había sido detenida el martes 1.
 

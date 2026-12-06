@@ -4,11 +4,11 @@
 
 **La Corte Suprema escuchó el 2 de diciembre a Connecticut y al condado de Cook, Illinois, que defienden sus prohibiciones del fusil semiautomático AR-15, el más popular del país. Dos jueces conservadores cuestionaron a ambos bandos. El fallo, previsto para mediados de 2027, podría afectar leyes de unos once estados.**
 
-![Sede de la Corte Suprema de Estados Unidos, en Washington. Foto de archivo de 2024.](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-corte-suprema-fusiles-ar15/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-corte-suprema-fusiles-ar15/foto1.jpg)
 
-*Sede de la Corte Suprema de Estados Unidos, en Washington. Foto de archivo de 2024.*
+*Los nueve jueces de la Corte Suprema de EE. UU., en la foto oficial de junio de 2022.*
 
-Foto: 颐园居 (CC BY-SA 4.0)
+Foto: Fred Schilling / Corte Suprema de EE. UU. / Wikimedia Commons (dominio público)
 
 La Corte Suprema de Estados Unidos, intérprete último de la Constitución, escuchó el miércoles 2 de diciembre de 2026 el caso Khaya contra el condado de Cook (el índice aún lo lista como Viramontes, demandante excluido), el de armas más importante de los últimos años. Debe resolver si Connecticut y ese condado de Illinois pueden prohibir los fusiles semiautomáticos AR-15 y otros similares. La audiencia, según la transcripción oficial, duró más de dos horas.
 

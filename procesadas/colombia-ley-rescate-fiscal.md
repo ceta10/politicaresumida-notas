@@ -4,11 +4,11 @@
 
 **Las comisiones económicas aprobaron la «Ley de Rescate», que sube impuestos a grandes empresas y da al presidente poderes para recortar el Estado. Está en juego si el gobierno la aprueba antes del 16 de diciembre, cierre de sesiones, pese a reservas de aliados de derecha que prometieron bajar impuestos.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-fiscal/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-fiscal/foto1.jpg)
 
-*El Capitolio Nacional, sede del Congreso de Colombia, en Bogotá.*
+*El presidente Abelardo de la Espriella, en una imagen de mayo de 2026, cuando era candidato.*
 
-Foto: Rikimedia / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Abelardo de la Espriella / Wikimedia Commons (CC0)
 
 El gobierno de Abelardo de la Espriella, abogado y presidente de Colombia desde el 7 de agosto de 2026 por el partido Defensores de la Patria, de derecha populista (EFE y CNN califican al presidente de ultraderechista), consiguió en la madrugada del viernes 4 de diciembre su primera gran victoria legislativa. Las cuatro comisiones económicas del Senado y de la Cámara de Representantes, reunidas de forma conjunta, aprobaron en primer debate la llamada Ley de Rescate, una reforma tributaria acompañada de recortes de gasto que el Ejecutivo considera imprescindible para sanear las cuentas públicas.
 

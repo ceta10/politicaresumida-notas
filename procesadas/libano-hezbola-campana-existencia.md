@@ -4,11 +4,11 @@
 
 **Hezbolá, partido y milicia de la rama chiita del islam, aliado de Irán, respondió con cuatro días de protestas a que el gobierno llevara una causa por sus explosivos a un tribunal especial de seguridad del Estado. Está en juego el monopolio estatal de las armas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-hezbola-campana-existencia/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-hezbola-campana-existencia/foto1.jpg)
 
-*El Gran Serrallo, sede del gobierno en Beirut, cerca del cual se concentraron las protestas (archivo de 2017).*
+*Naim Qassem, hoy líder de Hezbolá, en Beirut, en 2009, cuando era su número dos.*
 
-Foto: Pjposullivan1 / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Sebastian Baryli / Wikimedia Commons (CC BY 2.0)
 
 El pulso entre el Estado libanés y Hezbolá, que The New York Times describe como una de las mayores pruebas del plan de desarmar al grupo, entró el sábado 5 de diciembre de 2026 en una nueva etapa. Naim Qassem, secretario general de Hezbolá (el “Partido de Dios”, movimiento islamista de la rama chiita del islam, con brazo armado, creado en 1982 con apoyo de la Guardia Revolucionaria iraní), anunció en un discurso televisado una campaña para forzar al gobierno a dar marcha atrás. “Anuncio el lanzamiento de una campaña para defender nuestra existencia”, dijo, según citó The New York Times, y prometió usar “la política, las manifestaciones y todos los medios legítimos”.
 

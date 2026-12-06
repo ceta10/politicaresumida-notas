@@ -4,11 +4,11 @@
 
 **El gobierno argentino necesita que el Congreso apruebe antes de fin de año su plan de gastos para 2027, pero los diputados le sumaron más de 3,6 billones de pesos para las universidades públicas. El oficialismo negocia con los rectores una cifra intermedia para evitar un veto presidencial.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-presupuesto-universidades-senado/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-presupuesto-universidades-senado/foto1.jpg)
 
-*Fachada del Palacio del Congreso, en Buenos Aires, donde se debate el presupuesto de 2027.*
+*Marcha Federal Universitaria en Buenos Aires, el 2 de octubre de 2024.*
 
-Foto: Cámara de Diputados
+Foto: Ucriesidelplata / Wikimedia Commons (CC BY-SA 4.0)
 
 El proyecto de presupuesto nacional para 2027, la ley que fija cuánto podrá gastar y recaudar el Estado argentino el año próximo, entró esta semana en su etapa decisiva en el Senado con un obstáculo que el gobierno no logró remover: el financiamiento de las universidades públicas.
 

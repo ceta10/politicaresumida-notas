@@ -4,11 +4,11 @@
 
 **En el Líbano casi todos los partidos nacen de una comunidad religiosa y muchos tuvieron milicias durante la guerra civil. Conocer sus ideologías y sus padrinos externos ayuda a entender la pelea por desarmar a Hezbolá, el “Partido de Dios”, milicia de la rama chiita del islam aliada de Irán.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-quien-es-quien-partidos/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-quien-es-quien-partidos/foto1.jpg)
 
-*El Monumento a los Mártires, en Beirut, con impactos de bala de la guerra civil (archivo de 2019).*
+*Samir Geagea, jefe de las Fuerzas Libanesas, en una reunión con el secretario de Estado de EE. UU., en marzo de 2019.*
 
-Foto: Laura C Ellis / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Departamento de Estado de EE. UU. / Wikimedia Commons (dominio público)
 
 La política libanesa tiene decenas de partidos, pero pocos se organizan solo por ideas. La mayoría representa a una comunidad religiosa, gira en torno a una familia o un líder histórico y arrastra el pasado de alguna milicia de la guerra civil de 1975-1990. Esta guía repasa los principales actores, qué defienden y con quién se alían.
 

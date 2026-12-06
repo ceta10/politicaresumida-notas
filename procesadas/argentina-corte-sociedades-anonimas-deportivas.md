@@ -4,11 +4,11 @@
 
 **El máximo tribunal argentino rechazó los recursos del gobierno y mantuvo suspendida la parte del gran decreto desregulador de 2023 que obligaba a la asociación que rige el fútbol a aceptar clubes con forma de sociedad anónima. La discusión de fondo sigue abierta en tribunales inferiores.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-corte-sociedades-anonimas-deportivas/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-corte-sociedades-anonimas-deportivas/foto1.jpg)
 
-*El Palacio de Justicia, sede de la Corte Suprema argentina, en Buenos Aires.*
+*Claudio «Chiqui» Tapia, presidente de la AFA, en una foto de octubre de 2020.*
 
-Foto: Elsapucai / Wikimedia Commons
+Foto: Ministerio de Cultura de la Nación / Wikimedia Commons (CC BY-SA 2.0)
 
 La Corte Suprema de Justicia de la Argentina rechazó el jueves 3 de diciembre los recursos con los que el gobierno del presidente Javier Milei buscaba levantar las medidas cautelares (suspensiones provisorias mientras dura el juicio) que impiden aplicar las sociedades anónimas deportivas, la figura que permitiría a los clubes de fútbol funcionar como empresas con fines de lucro y abrirse al capital privado.
 

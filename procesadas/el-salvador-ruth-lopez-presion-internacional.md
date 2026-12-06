@@ -4,9 +4,9 @@
 
 **La Fiscalía la acusa de enriquecimiento ilícito en un expediente bajo reserva; no fue juzgada ni condenada y su familia rechaza los cargos. Está en juego si la Justicia fija la audiencia que decidirá si va a juicio o queda libre, y cómo se atiende su salud en prisión.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-ruth-lopez-presion-internacional/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-ruth-lopez-presion-internacional/foto1.jpg)
 
-*Nayib Bukele, presidente de El Salvador, durante un discurso en el Palacio Nacional, en enero de 2026.*
+*Nayib Bukele en su discurso del traspaso de mando, el 1 de junio de 2019.*
 
 Foto: Casa Presidencial de El Salvador / Wikimedia Commons (CC0)
 

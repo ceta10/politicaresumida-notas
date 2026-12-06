@@ -4,11 +4,11 @@
 
 **Líbano entregó a Francia a Bassam al Hassan, exasesor del expresidente Bashar al Assad, imputado por complicidad en crímenes de lesa humanidad por los ataques con gas sarín de 2013. Se presume inocente. El caso reabre el debate: ¿podrá Siria juzgar su pasado con garantías o dependerá de tribunales extranjeros?**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/siria-general-assad-juicio-paris/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/siria-general-assad-juicio-paris/foto1.jpg)
 
-*La torre del Tribunal de París, sede de la justicia de la capital francesa, vista desde el parque de Clichy-Batignolles.*
+*Bashar al-Asad durante una reunión con Vladimir Putin, el 17 de mayo de 2018 (archivo).*
 
-Foto: Coppertarzan / Wikimedia Commons, CC0.
+Foto: Presidencia de Rusia (kremlin.ru) / Wikimedia Commons (CC BY 4.0)
 
 Bassam al Hassan vivía en Líbano desde la caída de Bashar al Assad en diciembre de 2024. El miércoles 2 de diciembre de 2026 subió a un vuelo comercial rumbo a París, escoltado por una delegación de seguridad francesa, según Reuters citado por The National. Al aterrizar en el aeropuerto Charles de Gaulle lo detuvo la oficina de la Gendarmería francesa dedicada a los crímenes de guerra, según informó la Fiscalía Nacional Antiterrorista de Francia.
 

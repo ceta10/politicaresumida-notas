@@ -4,11 +4,11 @@
 
 **Una comisión aprobó 231 artículos del proyecto del gobierno, que recorta trámites y exige el precio por unidad. El plenario vota el martes 8 de diciembre. Blancos y colorados la ven «liberal»; el oficialismo lo niega. Está en juego si Cabildo Abierto aporta los votos que faltan.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-ley-competitividad/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-ley-competitividad/foto1.jpg)
 
-*El Palacio Legislativo, sede del Parlamento de Uruguay, en Montevideo.*
+*Sesión de la Cámara de Representantes de Uruguay, en una imagen de archivo de agosto de 2023.*
 
-Foto: GameOfLight / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Nicopuntadeleste / Wikimedia Commons (CC BY-SA 4.0)
 
 La Comisión de Hacienda de la Cámara de Diputados de Uruguay aprobó el viernes 4 de diciembre, con cambios, el proyecto de ley de Competitividad y Reducción del Costo de Vida, impulsado por el ministro de Economía, Gabriel Oddone, independiente en el gabinete del presidente Yamandú Orsi. El plenario lo votará el martes 8 de diciembre, según Subrayado, El Observador y El País. Como la Cámara modificó el texto que el Senado aprobó en agosto, volverá a la cámara alta, y se espera que se sancione antes del receso parlamentario, según la diaria. El gobierno es del Frente Amplio, una coalición de izquierda.
 

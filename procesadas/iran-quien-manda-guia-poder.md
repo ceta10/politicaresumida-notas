@@ -4,11 +4,11 @@
 
 **El Parlamento aprobó un proyecto que da al líder supremo, Mojtaba Jamenei, un representante y más control sobre parte del Ministerio de Inteligencia, y clérigos de Qom lo proclaman autoridad religiosa. En juego: cuánto poder concentra el líder y qué margen queda a las instituciones electas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-quien-manda-guia-poder/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-quien-manda-guia-poder/foto1.jpg)
 
-*El complejo del Parlamento iraní en Teherán, durante una tormenta eléctrica en septiembre de 2015.*
+*El líder supremo de Irán, Alí Jamenei, con Sadeq Larijani, entonces jefe del Poder Judicial, en junio de 2018.*
 
-Foto: Mahdifa33 / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Hesam404 / Wikimedia Commons (CC BY 4.0)
 
 El 2 de diciembre, la junta directiva de la Sociedad de Profesores del Seminario de Qom, asociación de clérigos conservadores, emitió un comunicado, difundido por la agencia Mehr, que reconoce al líder supremo, Mojtaba Jamenei, como marja-e taqlid, es decir, «fuente de emulación»: un clérigo cuyas opiniones religiosas pueden seguir los fieles. Según el texto, seguirlo es lícito y además preferible. No es el único organismo que define quién es marja, según IranWire.
 

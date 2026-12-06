@@ -4,11 +4,11 @@
 
 **El presidente argentino asumió la conducción semestral del bloque comercial sudamericano con un desafío abierto a Brasil: no aceptará que sus socios frenen su acuerdo con Washington. Lula respondió que también negociará por su cuenta, lo que pone en duda el arancel común que sostiene la unión.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-mercosur-milei-lula/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-mercosur-milei-lula/foto1.jpg)
 
-*La sede del Mercosur en Montevideo, escenario de la cumbre del 4 de diciembre.*
+*Javier Milei saluda a Lula da Silva, en diciembre de 2025.*
 
-Foto: Andrea Sellanes / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Gobierno argentino / Wikimedia Commons (CC BY 4.0)
 
 Javier Milei, presidente de la Argentina desde diciembre de 2023 y líder de La Libertad Avanza, un partido de derecha libertaria que promueve achicar el Estado y abrir la economía, asumió el viernes 4 de diciembre en Montevideo la presidencia rotativa del Mercosur. El bloque nació en 1991 con el Tratado de Asunción, lo integran la Argentina, Brasil, Paraguay, Uruguay y, desde hace poco, Bolivia, y funciona como una unión aduanera: sus miembros aplican un mismo arancel a lo que compran fuera de la región. La Argentina lo conducirá durante los próximos seis meses.
 

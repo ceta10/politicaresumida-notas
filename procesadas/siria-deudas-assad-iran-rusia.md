@@ -4,11 +4,11 @@
 
 **El ministro de Finanzas sirio, Mohammed Yisr Barnieh, calificó de "odiosas" las deudas que el gobierno del expresidente Bashar al Assad, derrocado en 2024, contrajo con sus aliados. El canciller iraní, Abbas Araghchi, contestó que siguen pendientes. Según el Banco Mundial, Siria debe a Irán casi 17.000 millones de dólares.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/siria-deudas-assad-iran-rusia/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/siria-deudas-assad-iran-rusia/foto1.jpg)
 
-*Sede del Banco Central de Siria, en la plaza de las Siete Fuentes, en Damasco, en una foto de 2008.*
+*Vladimir Putin y el presidente sirio Ahmed al-Sharaa, en el Kremlin, el 28 de enero de 2026.*
 
-Foto: Martijn Munneke, CC BY 2.0.
+Foto: Presidencia de Rusia (kremlin.ru) / Wikimedia Commons (CC BY 4.0)
 
 El miércoles 2 de diciembre de 2026, el ministro de Finanzas de Siria, Mohammed Yisr Barnieh, dijo ante el Parlamento que su país no pagará las deudas que dejó el gobierno del expresidente Bashar al Assad con Irán y con Rusia. Barnieh es un economista que trabajó en el Fondo Monetario Árabe, un organismo financiero de los países árabes, y integra desde marzo de 2025 el gobierno de transición del presidente Ahmed al Sharaa. Al Sharaa, conocido durante la guerra como Abu Mohammed al Jolani, lideró Hayat Tahrir al Sham, una milicia islamista suní que encabezó la ofensiva que derrocó a Assad el 8 de diciembre de 2024. No dirige ningún partido.
 

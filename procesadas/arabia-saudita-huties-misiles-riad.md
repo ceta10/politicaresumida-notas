@@ -4,11 +4,11 @@
 
 **Un misil de los hutíes, el movimiento armado yemení aliado de Irán, alcanzó el sábado un muelle de las islas saudíes de Farasán tras una semana de ataques sobre Riad. El reino promete una “respuesta decisiva” y suma tropas de Pakistán: está en juego su seguridad y su peso regional.**
 
-![El puerto de la isla de Farasán](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/arabia-saudita-huties-misiles-riad/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/arabia-saudita-huties-misiles-riad/foto1.jpg)
 
-*El puerto de la isla de Farasán, en la provincia saudí de Jazán, en una imagen de archivo de 2021.*
+*Manifestación de hutíes contra los bombardeos de la coalición saudita en Saná, en septiembre de 2015 (archivo).*
 
-Foto: Richard Mortel / Wikimedia Commons (licencia CC BY 2.0).
+Foto: Henry Ridgwell / Voz de América / Wikimedia Commons (dominio público)
 
 ## Una semana de alarmas en la capital
 

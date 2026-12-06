@@ -4,11 +4,11 @@
 
 **Desde 2019, los ahorristas libaneses no pueden retirar libremente sus depósitos. El gobierno, el banco central y el Fondo Monetario Internacional discuten una ley que reparta las pérdidas. Está en juego cuánto dinero recuperarán los depositantes y si el país obtiene un nuevo programa de ayuda del Fondo.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-fmi-ahorros-bancos-quiebra/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-fmi-ahorros-bancos-quiebra/foto1.jpg)
 
-*Un edificio del Banco Central del Líbano, en Beirut (2011).*
+*Kristalina Georgieva, hoy directora gerente del FMI, durante una visita a Líbano en mayo de 2013, cuando era comisaria europea.*
 
-Foto: Karan Jain / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Comisión Europea / Anwar Amro / Wikimedia Commons (CC BY 4.0)
 
 Mientras la política libanesa gira en torno al desarme de Hezbolá, el partido y milicia islamista chiita aliado de Irán, el gobierno busca cerrar la crisis financiera que estalló en 2019. En 2021, el Banco Mundial la ubicó entre las diez peores del mundo desde mediados del siglo XIX, y posiblemente entre las tres peores. El eje es la llamada «ley de la brecha financiera», que debe definir quién absorbe las pérdidas del sistema bancario y cómo se devuelven los depósitos congelados.
 

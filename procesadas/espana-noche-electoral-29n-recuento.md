@@ -4,11 +4,11 @@
 
 *El Partido Popular, de centroderecha, ganó con 132 de 350 diputados y, con la extrema derecha de Vox y un aliado navarro, suma 186, diez más que la mayoría absoluta. Su líder, Alberto Núñez Feijóo, necesita pactar con Vox para desplazar al socialista Pedro Sánchez. El recuento es provisional.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-noche-electoral-29n-recuento/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-noche-electoral-29n-recuento/foto1.jpg)
 
-*Sede nacional del Partido Popular, en Madrid (archivo).*
+*Alberto Núñez Feijóo, líder del Partido Popular, en Bruselas, el 29 de junio de 2023.*
 
-Foto: Historiadeafricad (CC BY-SA 4.0)
+Foto: Partido Popular Europeo / Wikimedia Commons (CC BY 2.0)
 
 La derecha española ganó las elecciones generales del domingo 29 de noviembre. Con el 99,99% escrutado, sin el voto exterior, a las 3.58 del lunes 30 (hora de Madrid), el escrutinio provisional del Ministerio del Interior daba 132 de los 350 escaños del Congreso de los Diputados, la cámara que elige al presidente del Gobierno, al Partido Popular (PP), 52 a Vox y 2 a Unión del Pueblo Navarro (UPN). Juntos suman 186, diez más que los 176 de la mayoría absoluta.
 

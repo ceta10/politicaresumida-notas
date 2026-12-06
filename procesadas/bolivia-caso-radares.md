@@ -4,11 +4,11 @@
 
 **Javier Zavaleta, exministro de Evo Morales, está en prisión preventiva y Reymi Ferreira fue imputado por la compra de 13 radares franceses. El presidente Rodrigo Paz exige que respondan; Zavaleta denuncia persecución. Está en juego si la Justicia prueba el presunto daño al Estado.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-caso-radares/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-caso-radares/foto1.jpg)
 
-*El Palacio de Justicia de La Paz, sede de la justicia boliviana, en una foto de archivo de 2018.*
+*Rodrigo Paz, hoy presidente de Bolivia, en su foto oficial de senador, de 2020.*
 
-Foto: Issagahan / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Cámara de Senadores de Bolivia / Wikimedia Commons (CC BY 2.0)
 
 La investigación por la compra de un sistema de radares para vigilar el espacio aéreo de Bolivia sumó esta semana a dos exministros de Defensa del expresidente Evo Morales. Javier Zavaleta cumple cuatro meses de detención preventiva en la cárcel de San Pedro, en La Paz. Reymi Ferreira, aprehendido el jueves, obtuvo el viernes medidas cautelares que los medios describen de forma distinta.
 

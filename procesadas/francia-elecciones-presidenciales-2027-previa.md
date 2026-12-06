@@ -4,11 +4,11 @@
 
 **Según el calendario del Gobierno, Francia vota el 18 de abril, y el 2 de mayo si hace falta, a un presidente para cinco años. El actual no puede repetir tras dos mandatos. La ultraderecha lidera las encuestas. Quien gane heredará un Parlamento sin mayoría, tras dos años de crisis.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-elecciones-presidenciales-2027-previa/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-elecciones-presidenciales-2027-previa/foto1.jpg)
 
-*El Palacio del Elíseo, sede de la presidencia francesa, en París.*
+*Jordan Bardella, presidente de la Agrupación Nacional, en el Parlamento Europeo, en julio de 2022.*
 
-Foto: Polymagou / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Parlamento Europeo / Wikimedia Commons (CC BY 4.0)
 
 ## Las fechas anunciadas
 

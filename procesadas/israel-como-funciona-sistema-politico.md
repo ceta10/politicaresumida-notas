@@ -4,11 +4,11 @@
 
 **Israel no tiene Constitución escrita, su presidente casi no gobierna y ningún partido obtuvo jamás la mayoría por sí solo. Entender cómo se reparte el poder, quiénes compiten y con qué ideas es clave para seguir la crisis que hoy define quién gobernará el país.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-como-funciona-sistema-politico/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-como-funciona-sistema-politico/foto1.jpg)
 
-*La sede de la Knéset, el Parlamento de Israel, en Jerusalén, en una imagen de 2018.*
+*El primer ministro Benjamin Netanyahu y la diputada May Golan en el pleno de la Knéset, el 23 de enero de 2023.*
 
-Foto: Gary Todd
+Foto: Danny Shem-Tov / Wikimedia Commons (CC BY-SA 4.0)
 
 Israel es una democracia parlamentaria. El poder real está en manos del primer ministro y de su gabinete, que dependen de la confianza del Parlamento, la Knéset. Desde las elecciones del 27 de octubre de 2026, el país vive una negociación abierta para formar su 38.º gobierno, y entender las reglas del sistema ayuda a explicar por qué cuesta tanto.
 

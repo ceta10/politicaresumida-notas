@@ -4,11 +4,11 @@
 
 **El presidente iraní se mostró dispuesto a negociar con Estados Unidos en una cumbre regional, pero el presidente del Parlamento y el jefe del máximo órgano de seguridad pusieron condiciones. Está en juego si Irán vuelve a negociar con Washington y quién define realmente su política exterior.**
 
-![Mohsen Rezaei en agosto de 2026](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-pezeshkian-dialogo-siete-condiciones/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-pezeshkian-dialogo-siete-condiciones/foto1.jpg)
 
-*Mohsen Rezaei, jefe del máximo órgano de seguridad iraní, en agosto de 2026.*
+*El presidente iraní, Masud Pezeshkian, en julio de 2024.*
 
-Foto: Mehr (CC BY 4.0)
+Foto: khamenei.ir (sitio oficial del líder supremo) / Wikimedia Commons (CC BY 4.0)
 
 Teherán fue sede el 3 y 4 de diciembre de la 18.ª cumbre de la Organización de Cooperación Económica (ECO), un bloque euroasiático que integran, entre otros, Pakistán, Turquía y Afganistán. Ya lo había sido en 1992, 2000 y 2009, según el registro de la organización. Esta vez, en plena guerra, dejó dos mensajes que conviven con dificultad.
 

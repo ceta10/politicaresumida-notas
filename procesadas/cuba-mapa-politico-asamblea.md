@@ -4,11 +4,11 @@
 
 **La Asamblea Nacional cubana cumple 50 años y volverá a reunirse el 17 de diciembre para debatir leyes clave, con las elecciones locales postergadas hasta 2027. Está en juego si un sistema de partido único logra responder a una crisis económica que ya dura seis años.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-mapa-politico-asamblea/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-mapa-politico-asamblea/foto1.jpg)
 
-*El Capitolio de La Habana, sede de la Asamblea Nacional del Poder Popular, el Parlamento de Cuba, en febrero de 2025.*
+*Miguel Díaz-Canel, presidente de Cuba, durante una visita a Teherán en diciembre de 2023.*
 
-Foto: Groshuard / Wikimedia Commons (CC0)
+Foto: Khamenei.ir / Wikimedia Commons (CC BY 4.0)
 
 El 2 de diciembre de 1976 se constituyó en La Habana la Asamblea Nacional del Poder Popular, el Parlamento unicameral de Cuba. Medio siglo después, la Presidencia cubana celebró el aniversario con un encuentro con jóvenes diputados y delegados; su crónica oficial recuerda que hoy el sistema tiene 470 diputados y 12.429 delegados de circunscripción. La fecha llega en un momento poco habitual: los cubanos debían renovar este año a sus representantes locales y no lo harán hasta 2027, y el Parlamento afronta el 17 de diciembre una sesión con leyes de peso en plena crisis.
 

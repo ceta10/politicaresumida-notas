@@ -4,11 +4,11 @@
 
 **Los diputados aprobaron una reforma que obliga a aseguradoras y hospitales a ser más transparentes y permite cambiar de póliza sin perder antigüedad. La industria advierte que encarecerá los seguros; la presidenta pide revisar las cifras. Está en juego el costo de la salud privada.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-reforma-seguros-gastos-medicos/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-reforma-seguros-gastos-medicos/foto1.jpg)
 
-*El edificio del Senado de la República, en Ciudad de México (foto de archivo de 2013).*
+*La presidenta Claudia Sheinbaum, en su conferencia matutina, en septiembre de 2026.*
 
-Foto: Haakon S. Krohn / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Eneas De Troya / Wikimedia Commons (CC BY 4.0)
 
 La Cámara de Diputados de México aprobó el martes 1 de diciembre, con 386 votos a favor, una reforma para limitar abusos de aseguradoras y hospitales con los seguros de gastos médicos mayores, las pólizas que cubren enfermedades graves y hospitalizaciones, según la Gaceta Parlamentaria. El Universal y El Economista consignan que no hubo votos en contra ni abstenciones. El dictamen reforma cinco leyes y fue turnado al Senado. Morena, el partido gobernante, de centroizquierda a izquierda, impulsó el texto junto con las demás bancadas.
 

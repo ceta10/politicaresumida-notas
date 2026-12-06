@@ -4,11 +4,11 @@
 
 **Donald Trump no puede buscar un tercer mandato, así que el 7 de noviembre de 2028 Estados Unidos elegirá a un nuevo presidente. Ninguna figura de primer nivel anunció su candidatura; el vicepresidente republicano JD Vance y el gobernador demócrata Gavin Newsom dicen que decidirán en 2027.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-elecciones-presidenciales-2028-previa/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/eeuu-elecciones-presidenciales-2028-previa/foto1.jpg)
 
-*La Casa Blanca, en Washington (foto de archivo).*
+*El vicepresidente J. D. Vance en un acto en Budapest, el 7 de abril de 2026.*
 
-Foto: Nishkid64 / Wikimedia Commons (dominio público)
+Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0)
 
 El 7 de noviembre de 2028, Estados Unidos elegirá presidente y vicepresidente por cuatro años, desde el 20 de enero de 2029. El cargo lo ocupa Donald Trump, del Partido Republicano, conservador. La Enmienda 22 de la Constitución, de 1951, le impide un tercer período: nadie puede ser electo presidente más de dos veces. En las legislativas del 3 de noviembre, los demócratas ganaron la Cámara de Representantes y el Senado, según Associated Press; asumirán el 3 de enero de 2027.
 

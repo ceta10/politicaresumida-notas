@@ -4,11 +4,11 @@
 
 **La economía salvadoreña avanza hacia su mayor expansión en décadas, impulsada por inversión, turismo y remesas tras la ofensiva contra las pandillas. Está en juego si ese auge llega a quienes viven del salario mínimo o si depende de factores que ya se frenan.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-crecimiento-pobreza-salarios/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-crecimiento-pobreza-salarios/foto1.jpg)
 
-*Una calle del centro histórico de San Salvador, en una foto de archivo de 2012.*
+*Trabajadores en una jornada por el trabajo decente en San Salvador, en octubre de 2014 (archivo).*
 
-Foto: S.Cacao / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Escuela TD El Salvador / Wikimedia Commons (CC BY-SA 4.0)
 
 Cuatro años después de que el presidente Nayib Bukele, fundador de Nuevas Ideas, un partido que en sus estatutos dice rechazar las «ideologías obsoletas» y que analistas describen como personalista y nacionalista, difícil de ubicar en el eje izquierda-derecha, lanzara su ofensiva contra las pandillas, la economía de El Salvador empieza a mostrar resultados. El Fondo Monetario Internacional (FMI), organismo que financia al país con un programa de 1.400 millones de dólares, proyecta un crecimiento del 4,5 % en 2026 y del 4,0 % en 2027, según su revisión de octubre y las Perspectivas de la Economía Mundial del mismo mes. El Banco Central de Reserva informó que la economía creció 3,9 % en 2025 y 2,6 % en 2024, según el portal InvestSalvador. Bloomberg Línea sostuvo el 25 de noviembre que el ritmo de 2026 sería el más rápido desde la década de 1990, sin contar el rebote de 2021, y que dejaría al país por encima de Honduras, Nicaragua y Guatemala por primera vez en más de treinta años.
 

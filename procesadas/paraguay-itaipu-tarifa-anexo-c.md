@@ -4,11 +4,11 @@
 
 **Paraguay y Brasil acordaron reunir a sus equipos en Brasilia para fijar el precio de la energía de la represa binacional y el anexo del tratado que lo determina. El Senado debe confirmar al directorio paraguayo. Está en juego cuánto cobrará el país por la energía que cede.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-itaipu-tarifa-anexo-c/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-itaipu-tarifa-anexo-c/foto1.jpg)
 
-*La represa de Itaipú, en el río Paraná, en la frontera entre Paraguay y Brasil (foto de archivo de 2008).*
+*Lula da Silva y el entonces presidente paraguayo Santiago Peña, en una reunión el 20 de septiembre de 2023.*
 
-Foto: Cmasi / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Lula Oficial / Wikimedia Commons (CC BY-SA 4.0)
 
 El presidente paraguayo, Pedro Alliana, anunció el viernes 4 de diciembre que los equipos negociadores de Paraguay y Brasil se reunirán el 16 de diciembre en Brasilia para «avanzar en la tarifa de Itaipú y el Anexo C», según un comunicado de la Presidencia, ABC Color y La Nación. El acuerdo surgió de una reunión con el presidente brasileño, Luiz Inácio Lula da Silva, al margen de la cumbre del Mercosur en Montevideo. Alliana pertenece al Partido Colorado (Asociación Nacional Republicana, ANR), una fuerza de derecha conservadora; Lula, al Partido de los Trabajadores, de izquierda. La cita cae quince días antes del 31 de diciembre, cuando concluye el último de los tres ejercicios cubiertos por la tarifa vigente.
 

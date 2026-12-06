@@ -4,11 +4,11 @@
 
 **La Confederación General del Trabajo, de tradición peronista (el movimiento obrerista fundado por Juan Domingo Perón), convocó a parar cuatro horas el 21 de diciembre. Con una protesta más moderada que una huelga general, mide su fuerza ante un gobierno que reformó las leyes laborales y mira a 2027.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-cgt-paro-21-diciembre/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-cgt-paro-21-diciembre/foto1.jpg)
 
-*La sede de la central en la calle Azopardo, Buenos Aires (archivo de 2013).*
+*La entonces presidenta Cristina Fernández de Kirchner con dirigentes sindicales, el 23 de enero de 2008 (foto de archivo).*
 
-Foto: Banfield (CC BY-SA 2.5 AR)
+Foto: Victor Bugge / Wikimedia Commons (CC BY 2.0)
 
 La Confederación General del Trabajo (CGT), la principal central sindical de la Argentina, fundada en 1930 y con una conducción mayoritariamente peronista, convocó a un cese de actividades de cuatro horas para el lunes 21 de diciembre en rechazo a la política económica del presidente Javier Milei, líder de La Libertad Avanza, un partido de derecha libertaria.
 

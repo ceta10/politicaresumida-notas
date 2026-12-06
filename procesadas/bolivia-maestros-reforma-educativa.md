@@ -4,11 +4,11 @@
 
 **El sindicato nacional de maestros urbanos resiste hace más de 50 días el plan del presidente Rodrigo Paz de pasar los institutos técnicos a los gobiernos departamentales y de reemplazar la ley educativa vigente. Está en juego la reforma educativa del Gobierno y la tregua de fin de año.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-maestros-reforma-educativa/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-maestros-reforma-educativa/foto1.jpg)
 
-*La sede de la Federación de Maestros Urbanos, en La Paz, en una foto de octubre de 2026.*
+*Marcha de protesta en Bolivia, en mayo de 2026 (foto de archivo).*
 
-Foto: Yurizzama / Wikimedia Commons (CC BY-SA 4.0)
+Foto: N1ny4 t / Wikimedia Commons (CC BY-SA 4.0)
 
 El año escolar terminó en Bolivia sin acuerdo entre el Gobierno y los maestros urbanos. El viernes 4 de diciembre, la Confederación de Trabajadores de la Educación Urbana de Bolivia, el sindicato que agrupa a los docentes de las ciudades, cerró el ciclo lectivo con marchas en varias ciudades y advirtió que seguirá movilizada durante Navidad y Año Nuevo, según el portal Visión 360 y la radio Éxito Noticias.
 

@@ -4,11 +4,11 @@
 
 **Una cuenta del Tesoro de Estados Unidos recibió más de 12.000 millones de dólares en nueve meses, según KPMG. Citibank y otro banco advirtieron señales de lavado, según The New York Times, que cita fuentes anónimas; el Tesoro lo rechaza. Dos senadores demócratas exigen documentos antes del 15 de diciembre.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-cuenta-custodia-petroleo/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-cuenta-custodia-petroleo/foto1.jpg)
 
-*El edificio del Departamento del Tesoro de Estados Unidos, en Washington (foto de archivo de 2024).*
+*Delcy Rodríguez al asumir como presidenta encargada de Venezuela, el 5 de enero de 2026.*
 
-Foto: 颐园居 / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Presidencia de Venezuela / Wikimedia Commons (dominio público)
 
 Desde que fuerzas de Estados Unidos capturaron a Nicolás Maduro, en enero, buena parte de los ingresos petroleros de Venezuela pasa por una cuenta que controla el Departamento del Tesoro de Estados Unidos. Esta semana esa cuenta quedó bajo escrutinio: algunos bancos estadounidenses advirtieron en privado que mover dinero desde ella podría violar normas contra el lavado de dinero, según un reportaje de The New York Times publicado el 1 de diciembre, basado en personas con conocimiento del asunto que hablaron bajo condición de anonimato, y reproducido por Infobae. El Tesoro, del gobierno de Donald Trump, del Partido Republicano, de derecha, lo niega. El comunicado del Comité de Banca del Senado alude a esas preocupaciones de las instituciones financieras, tal como las reseñó la prensa.
 

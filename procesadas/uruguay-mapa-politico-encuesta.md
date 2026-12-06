@@ -4,11 +4,11 @@
 
 **El Frente Amplio del presidente Yamandú Orsi, de izquierda, controla el Senado, pero en Diputados necesita a dos legisladores de Cabildo Abierto, un partido nacionalista. Un sondeo de Opción pone al Partido Nacional primero. Es una foto de opinión, no un resultado electoral.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-mapa-politico-encuesta/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-mapa-politico-encuesta/foto1.jpg)
 
-*El Palacio Legislativo, sede del Parlamento uruguayo, en Montevideo.*
+*Celebración del triunfo de Yamandú Orsi y Carolina Cosse en el balotaje, en Montevideo, el 24 de noviembre de 2024.*
 
-Foto: GameOfLight / Wikimedia Commons (CC BY-SA 3.0)
+Foto: BiblioJu / Wikimedia Commons (CC BY-SA 4.0)
 
 A tres años de las próximas elecciones, el equilibrio político de Uruguay se mide en dos planos que conviene no mezclar: los resultados de 2024, que fijaron cuántas bancas tiene cada partido, y las encuestas de hoy, que miden preferencias.
 

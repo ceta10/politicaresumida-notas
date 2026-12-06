@@ -4,11 +4,11 @@
 
 **La Confederación de Choferes mantiene desde el 30 de noviembre un paro indefinido para exigir que se anule el decreto que ata el precio del diésel al mercado internacional. Está en juego el fin del subsidio, una promesa central del presidente Rodrigo Paz, que descarta volver a un precio fijo.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-paro-diesel/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-paro-diesel/foto1.jpg)
 
-*Una fila de automóviles espera combustible en La Paz, en una foto de mayo de 2026.*
+*Asunción del presidente Rodrigo Paz ante el Congreso, el 8 de noviembre de 2025.*
 
-Foto: Carlillasa / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Presidencia de Ecuador / Wikimedia Commons (dominio público)
 
 El paro indefinido del transporte público de Bolivia llegó al sábado 5 de diciembre sin un acuerdo con el Gobierno. La Confederación de Choferes de Bolivia, la organización nacional del sector, exige anular el Decreto Supremo 5716, que desde septiembre calcula el precio del diésel según la cotización internacional y los costos de importación, y fijar un valor estable. El Gobierno responde que no volverá a un precio fijo, según los portales eju.tv y Visión 360.
 

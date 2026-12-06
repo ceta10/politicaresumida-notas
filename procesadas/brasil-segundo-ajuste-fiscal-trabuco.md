@@ -4,11 +4,11 @@
 
 **El gobierno brasileño enviará la semana próxima al Congreso la segunda parte de su ajuste de las cuentas públicas, de hasta 80.000 millones de reales (unos 14.000 millones de dólares). Lula excluyó salud y educación; el banquero Luiz Carlos Trabuco, futuro ministro de Hacienda, debe probar su autonomía.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-segundo-ajuste-fiscal-trabuco/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-segundo-ajuste-fiscal-trabuco/foto1.jpg)
 
-*El Congreso Nacional, en Brasilia, donde se debatirá el nuevo paquete (foto de archivo).*
+*Luiz Carlos Trabuco, presidente del consejo de administración de Bradesco, en una foto de archivo de 2017.*
 
-Foto: Dária Baísa (CC BY 2.0)
+Foto: Bradesco / Wikimedia Commons (CC BY-SA 3.0)
 
 El gobierno de Luiz Inácio Lula da Silva, del Partido de los Trabajadores (PT), una fuerza de centroizquierda a izquierda, postergó para el lunes 7 o el martes 8 de diciembre el envío al Congreso de la segunda etapa de su ajuste fiscal, es decir, de su plan de recortes de gastos y aumentos de recaudación. La demora se debió a diferencias de último momento sobre los textos de una propuesta de enmienda constitucional y de un proyecto de ley, según el portal G1 y la radio CBN. La decisión llega a un mes de que Lula empiece su cuarto mandato, el 5 de enero de 2027, tras su reelección en el balotaje del 25 de octubre con el 51,79 % de los votos válidos, según el Tribunal Superior Electoral.
 

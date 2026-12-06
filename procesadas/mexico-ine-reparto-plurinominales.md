@@ -4,11 +4,11 @@
 
 **El organismo autónomo que organiza los comicios repartirá las 200 bancas proporcionales de 2027 con el criterio de 2024. Está en juego si el oficialismo, Morena y sus aliados, puede volver a superar los dos tercios de la Cámara de Diputados y reformar la Constitución sin la oposición.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-ine-reparto-plurinominales/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-ine-reparto-plurinominales/foto1.jpg)
 
-*La sede central del Instituto Nacional Electoral, en Ciudad de México.*
+*Diputadas de Morena en una conferencia de prensa en la Cámara de Diputados, en diciembre de 2021 (archivo).*
 
-Foto: ProtoplasmaKid / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Cámara de Diputados de México / Wikimedia Commons (dominio público)
 
 El Instituto Nacional Electoral (INE), el organismo autónomo que organiza las elecciones federales en México, resolvió el lunes 30 de noviembre cómo repartirá las 200 diputaciones de representación proporcional —las plurinominales, asignadas según los votos de cada partido y no por distrito— en los comicios del 6 de junio de 2027. Mantuvo el criterio de 2024.
 

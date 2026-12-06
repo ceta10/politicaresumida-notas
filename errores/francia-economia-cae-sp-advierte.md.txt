@@ -1,0 +1,5 @@
+No se pudo publicar francia-economia-cae-sp-advierte.md.
+
+Motivo: HTTP Error 404: Not Found
+
+Corregí el archivo y volvé a subirlo a la carpeta entrada.

@@ -4,11 +4,11 @@
 
 **Padres de pacientes pediátricos denuncian que faltan fármacos desde hace casi un año y que compran jeringas y guantes. El Ejecutivo anunció una compra urgente con fondos de Itaipú, sin precisar plazos ni si llegará al seguro social. Está en juego si se reponen a tiempo.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-ips-oncologia-medicamentos/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-ips-oncologia-medicamentos/foto1.jpg)
 
-*El Hospital Central del Instituto de Previsión Social (IPS), en Asunción (foto de archivo).*
+*Manifestación en Asunción durante el «Marzo paraguayo», en marzo de 2021, por la crisis del sistema de salud (archivo).*
 
-Foto: FF MM / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Marce.af / Wikimedia Commons (CC BY-SA 4.0)
 
 Padres y madres de pacientes oncológicos pediátricos asegurados en el Instituto de Previsión Social (IPS), el seguro de salud y jubilaciones de los trabajadores formales de Paraguay, denunciaron el viernes 4 de diciembre una grave falta de medicamentos e insumos, según testimonios de las familias que recogieron ABC Color y Última Hora. Dijeron que el problema afecta a pacientes internados y ambulatorios, que se arrastra desde hace meses «pese a las promesas de reposición» y que las familias del interior, además, deben viajar a Asunción para el tratamiento.
 

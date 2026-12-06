@@ -4,11 +4,11 @@
 
 **Un ataque frente a un centro nocturno de la capital dejó varios muertos, once días después de otro similar. Fuentes policiales apuntan a una disputa por el narcomenudeo, que la fiscalía no confirmó. Está en juego si el Estado logra frenar una violencia que se desplaza por el país.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-ataques-discotecas-pandillas/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-ataques-discotecas-pandillas/foto1.jpg)
 
-*Patrullas de la Policía Nacional Civil en el centro de Ciudad de Guatemala, en una foto de archivo de 2008.*
+*El ministro de Gobernación, Marco Antonio Villeda, en una conferencia de prensa, en octubre de 2025.*
 
-Foto: Surizar / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Gobierno de Guatemala / Wikimedia Commons (dominio público)
 
 En la noche del martes 1 de diciembre, varios hombres llegaron en una camioneta gris a las puertas del centro nocturno Le Club, en la vía 4 de la zona 4 de Ciudad de Guatemala, y dispararon contra quienes estaban afuera, según el informe policial que cita Prensa Libre. El Ministerio Público (MP), la fiscalía que dirige las investigaciones penales, informó de siete muertos y tres heridos, y de 75 indicios balísticos recogidos en la escena. Entre los fallecidos hay una mujer embarazada: su bebé nació en el Hospital General San Juan de Dios y permanece en atención médica. Hasta la tarde del 2 de diciembre, según Prensa Libre, la fiscalía no había confirmado el móvil, no había reportado capturas ni había informado de allanamientos en el local o en instalaciones policiales.
 
