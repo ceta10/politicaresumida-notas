@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-anuncia-gobierno/01.jpg)
 
-*Gadi Eisenkot, líder de Yashar y candidato a primer ministro, en un acto en la Universidad Reichman en abril de 2025.*
+*Gadi Eisenkot, entonces jefe del Estado Mayor del Ejército, en Tel Aviv, en mayo de 2017.*
 
-Foto: David Shay / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Dominique A. Pineiro / Departamento de Defensa de EE. UU. (CC BY 2.0)
 
 El domingo 6 de diciembre de 2026, horas antes de que venciera su mandato a medianoche, **Gadi Eisenkot**, exjefe del Estado Mayor del Ejército y líder de **Yashar**, un partido que la agencia Reuters describe como de centroderecha y la cadena Al Jazeera como centrista, informó al presidente **Isaac Herzog**, jefe de Estado, que logró armar un gobierno.
 
