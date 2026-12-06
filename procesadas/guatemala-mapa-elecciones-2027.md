@@ -4,11 +4,11 @@
 
 **El 27 de junio de 2027 Guatemala elegirá presidente, Congreso y alcaldes sin el partido que llevó al poder al presidente Bernardo Arévalo, disuelto por la justicia. Sus herederos van divididos, la centroderecha y la derecha ya proclamaron candidatos y el próximo gobierno enfrentará un Congreso fragmentado.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-mapa-elecciones-2027/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-mapa-elecciones-2027/02.jpg)
 
-*Los partidos guatemaltecos aceleran sus proclamaciones antes de la convocatoria oficial de enero.*
+*El presidente de Guatemala, Bernardo Arévalo, durante una visita a la Comisión Europea, en octubre de 2025.*
 
-Ilustración generada con IA
+Foto: Jennifer Jacquemart / Comisión Europea / Wikimedia Commons (CC BY 4.0)
 
 El domingo 29 de noviembre, el partido Cabal proclamó a la contadora María de los Ángeles Soberanis Aguirre de Rueda como candidata presidencial para las elecciones generales de 2027. Cinco días después, el viernes 4 de diciembre, el Tribunal Supremo Electoral (TSE), el organismo que organiza y fiscaliza los comicios, abrió la convocatoria para integrar las juntas electorales departamentales. Son dos señales de que la carrera, aunque todavía no comenzó formalmente, ya está en marcha.
 

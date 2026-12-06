@@ -4,11 +4,11 @@
 
 **Un consulado móvil venezolano funcionará en Santiago del 8 al 22 de diciembre, tras más de dos años sin atención. El Gobierno de José Antonio Kast lo considera parte de su plan migratorio. El Ministerio del Interior informa 2.097 expulsiones desde marzo, lejos de los 300.000 mencionados en campaña.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-consulado-venezuela-migracion/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-consulado-venezuela-migracion/02.jpg)
 
-*Los vuelos de expulsión salen desde el norte de Chile; todavía no tienen autorización para aterrizar en Venezuela.*
+*La plaza de Colchane, en la región de Tarapacá, en el norte de Chile, en una foto de agosto de 2024.*
 
-Ilustración generada con IA
+Foto: Loredbg / Wikimedia Commons (CC BY-SA 4.0)
 
 El Gobierno de Chile anunció el sábado 5 de diciembre que Venezuela abrirá en Santiago un consulado móvil, una oficina itinerante que entregará los pasaportes pendientes y tomará datos para emitir nuevos documentos de identidad. Funcionará del 8 al 22 de diciembre en el Instituto Católico Chileno de Migración, en la comuna de Providencia, informaron el portal Emol y la radio Cooperativa.
 

@@ -4,11 +4,11 @@
 
 **Una comisión de la Cámara de Diputados que evalúa denuncias contra altos funcionarios admitió por unanimidad una denuncia contra la expresidenta Dina Boluarte y su exministro del Interior. Está en juego si serán acusados ante el Senado por el presunto encubrimiento de un dirigente buscado por la justicia.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-denuncia-boluarte/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-denuncia-boluarte/02.jpg)
 
-*Un viaje del vehículo presidencial en febrero de 2024 está en el centro del caso.*
+*Dina Boluarte, en una foto del 7 de diciembre de 2022, el día en que asumió la presidencia de Perú.*
 
-Ilustración generada con IA
+Foto: Presidencia de la República del Perú / Wikimedia Commons (CC BY 3.0)
 
 La Comisión de Acusaciones Constitucionales de la Cámara de Diputados de Perú, el órgano que examina las denuncias contra presidentes, ministros y otros altos cargos por delitos cometidos en sus funciones, admitió a trámite el miércoles 2 de diciembre una denuncia contra la expresidenta Dina Boluarte y su exministro del Interior Juan José Santiváñez. La decisión se tomó por unanimidad, con 20 votos a favor, según el departamento de comunicaciones del Congreso y el diario El Comercio.
 

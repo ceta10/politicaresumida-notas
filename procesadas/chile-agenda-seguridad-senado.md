@@ -4,11 +4,11 @@
 
 **El presidente José Antonio Kast culpó al senador liberal Vlado Mirosevic, que preside la comisión que revisa las leyes penales, de frenar su agenda contra el crimen. Está en juego si el Gobierno cumple su promesa de aprobarla antes del 25 de diciembre.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-agenda-seguridad-senado/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-agenda-seguridad-senado/02.jpg)
 
-*La agenda de seguridad del Gobierno depende de una comisión del Senado donde el oficialismo es minoría.*
+*El edificio del Congreso Nacional de Chile, donde funciona el Senado, en Valparaíso.*
 
-Ilustración generada con IA
+Foto: Carlos Figueroa Rojas / Wikimedia Commons (CC BY-SA 4.0)
 
 El presidente de Chile, José Antonio Kast, abrió el miércoles 2 de diciembre un enfrentamiento directo con el Senado. En su cuenta de la red social X acusó a la Comisión de Constitución de esa cámara de tener detenidos los proyectos de seguridad y migración. "La obstrucción política no puede anteponerse a las urgencias de la ciudadanía", escribió, según el diario La Tercera, el portal Emol y la cadena CNN Chile.
 

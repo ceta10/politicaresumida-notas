@@ -4,11 +4,11 @@
 
 **Fue el primer acto masivo de ambos en Venezuela desde julio de 2024, con la caravana de Machado agredida en el camino, según la agencia EFE. Está en juego si la oposición convierte ese respaldo en una fecha de elecciones que el gobierno encargado todavía no fija.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-machado-gonzalez-guanare/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-machado-gonzalez-guanare/02.jpg)
 
-*El regreso de González Urrutia reabrió la movilización opositora en las calles venezolanas.*
+*Edmundo González Urrutia, en el Parlamento Europeo, durante el homenaje a él y a María Corina Machado, el 17 de diciembre de 2024.*
 
-Ilustración generada con IA.
+Foto: Parlamento Europeo / Wikimedia Commons (CC BY 2.0)
 
 María Corina Machado, líder de Vente Venezuela, un partido liberal de centroderecha, y Premio Nobel de la Paz 2025, y Edmundo González Urrutia, su aliado y excandidato presidencial, asistieron este sábado 5 de diciembre a una misa en el Santuario de la Virgen de Coromoto, en Guanare, en el estado Portuguesa. Fue la primera vez que ambos encabezan juntos un acto masivo dentro del país desde el 30 de julio de 2024, según EFE y El Nacional. Habían pasado solo dos días desde que González volvió del exilio.
 

@@ -4,11 +4,11 @@
 
 **El 29 de diciembre se cumplen tres décadas del acuerdo que cerró 36 años de guerra interna. El presidente Bernardo Arévalo pidió esta semana vigilancia internacional, y especialistas señalan reparaciones, tierra y justicia pendientes. Está en juego cuánto de lo prometido se cumple.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-acuerdos-de-paz-30-anos/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-acuerdos-de-paz-30-anos/02.jpg)
 
-*El Acuerdo de Paz Firme y Duradera se firmó el 29 de diciembre de 1996 y puso fin a 36 años de conflicto armado.*
+*El Palacio Nacional de la Cultura, en la Ciudad de Guatemala (foto de archivo de 2012).*
 
-Ilustración generada con IA
+Foto: K21edgo / Wikimedia Commons (CC BY-SA 3.0)
 
 Guatemala llevó esta semana el aniversario de sus Acuerdos de Paz a dos foros internacionales. El miércoles 2 de diciembre, el Consejo Permanente de la Organización de los Estados Americanos (OEA) dedicó una sesión a los 30 años de la firma, con exnegociadores, especialistas y delegaciones, según Infobae. El viernes 4, el presidente Bernardo Arévalo, del Movimiento Semilla, una fuerza de centro a centroizquierda que la justicia canceló en marzo, habló por video ante la Comisión para la Consolidación de la Paz de las Naciones Unidas. La fecha oficial es el 29 de diciembre: ese día de 1996, el gobierno y la guerrilla de izquierda de la Unidad Revolucionaria Nacional Guatemalteca (URNG) firmaron el Acuerdo de Paz Firme y Duradera, el que puso fin a 36 años de conflicto.
 

@@ -4,11 +4,11 @@
 
 **Cinco fórmulas aspiran a gobernar El Salvador desde junio de 2027, con mandato de seis años y sin segunda vuelta. Está en juego si el presidente Nayib Bukele logra un tercer período consecutivo y si la oposición, que hoy tiene 3 de 60 bancas, recupera algún contrapeso en el Congreso.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-tercer-mandato/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-tercer-mandato/02.jpg)
 
-*Las elecciones de febrero renovarán presidencia, Congreso y concejos municipales en una sola jornada.*
+*El presidente de El Salvador, Nayib Bukele, durante un discurso en el Palacio Nacional, en enero de 2026.*
 
-Ilustración generada con IA.
+Foto: Casa Presidencial de El Salvador / Wikimedia Commons (CC0)
 
 A menos de tres meses de las elecciones del domingo 28 de febrero de 2027, el Tribunal Supremo Electoral, el organismo que organiza los comicios en El Salvador, había confirmado tres de las cinco candidaturas presidenciales. Hasta el jueves 3 de diciembre, las fórmulas del Frente Farabundo Martí para la Liberación Nacional (FMLN) y de Fraternidad Patriota Salvadoreña (FPS) seguían sin notificación de inscripción, según fuentes de ambos partidos citadas por el diario El Mundo. Los partidos pueden presentar nuevas solicitudes hasta el lunes 7 de diciembre.
 

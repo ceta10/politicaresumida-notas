@@ -4,11 +4,11 @@
 
 **La Cámara de Diputados aprobó por 311 votos a 160 un proyecto del presidente Luiz Inácio Lula da Silva que permite al regulador de la competencia imponer obligaciones preventivas a gigantes digitales. Está en juego si el Senado lo vota antes del cambio de legislatura y cómo responde Washington.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-proyecto-plataformas-digitales/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-proyecto-plataformas-digitales/02.jpg)
 
-*El proyecto busca equilibrar la competencia entre las grandes plataformas y las empresas que dependen de ellas.*
+*El plenario de la Cámara de Diputados de Brasil, en una sesión del 4 de marzo de 2026.*
 
-Ilustración generada con IA
+Foto: Bruno Spada / Cámara de Diputados de Brasil / Wikimedia Commons (CC BY 3.0)
 
 La Cámara de Diputados de Brasil aprobó el jueves 3 de diciembre el proyecto de ley que crea reglas de competencia para las grandes plataformas digitales, conocido como el proyecto de las big techs. La votación terminó 311 a 160, con dos abstenciones, y el texto pasó al Senado, según la Agência Câmara y Reuters.
 

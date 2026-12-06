@@ -4,11 +4,11 @@
 
 **El presidente Kast pidió la renuncia al ministro de Vivienda, Iván Poduje, tras sus críticas públicas a la Dirección de Presupuestos, que controla el gasto. Es la cuarta baja del gabinete en nueve meses, con 21 % de aprobación del Gobierno, según el Centro de Estudios Públicos, instituto privado.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-salida-poduje/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-salida-poduje/02.jpg)
 
-*Poduje dejó el Ministerio de Vivienda casi nueve meses después de haber asumido.*
+*El gabinete del presidente José Antonio Kast, en la fotografía oficial del 1 de junio de 2026, con Iván Poduje como ministro de Vivienda.*
 
-Ilustración generada con IA
+Foto: Prensa Presidencia / Gobierno de Chile / Wikimedia Commons (CC BY 3.0 CL)
 
 El presidente de Chile, José Antonio Kast, pidió el viernes 4 de diciembre la renuncia de su ministro de Vivienda y Urbanismo, el arquitecto Iván Poduje, tras una reunión de 25 minutos en el Palacio de La Moneda, sede del Gobierno, según Emol y El Dínamo. La decisión llegó horas después de que Poduje cuestionara en público las cifras de la Dirección de Presupuestos, el organismo del Ministerio de Hacienda que controla la ejecución del gasto del Estado. La subsecretaria de Vivienda, Natalia Aguilar, exmilitante de la Unión Demócrata Independiente (UDI), un partido de derecha, asumió el ministerio de forma interina mientras se define un reemplazo.
 

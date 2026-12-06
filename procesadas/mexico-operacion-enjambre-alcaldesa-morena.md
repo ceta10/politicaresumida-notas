@@ -4,11 +4,11 @@
 
 **La detención de cuatro alcaldes del Estado de México, entre ellos una de Morena, el partido de centroizquierda a izquierda de la presidenta Sheinbaum, eleva a 138 los servidores públicos detenidos por presuntos vínculos con el crimen, seis meses antes de las elecciones legislativas del 6 de junio de 2027.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-operacion-enjambre-alcaldesa-morena/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-operacion-enjambre-alcaldesa-morena/02.jpg)
 
-*Las investigaciones apuntan a presuntas redes de extorsión en las que habrían participado autoridades municipales.*
+*Omar García Harfuch, secretario de Seguridad y Protección Ciudadana, durante una conferencia de prensa en enero de 2026.*
 
-Ilustración generada con IA
+Foto: Eneas De Troya / Wikimedia Commons (CC BY 4.0)
 
 Fuerzas federales y la Fiscalía del Estado de México detuvieron esta semana a 28 funcionarios y exfuncionarios, entre ellos cuatro alcaldes en funciones, en la fase más reciente de la Operación Enjambre, la ofensiva contra autoridades locales sospechadas de proteger o colaborar con grupos criminales. El 3 de diciembre, Omar García Harfuch, secretario de Seguridad y Protección Ciudadana del gobierno de Sheinbaum, informó de 13 capturas hechas entre el 2 y el 3 de diciembre, por extorsión, secuestro y abuso de autoridad. Harfuch se afilió a Morena en septiembre de 2023, según Infobae y Milenio; no se verificó si permanece afiliado. Según Excélsior, con datos de la Secretaría de Seguridad, y el portal Rotativo, la cifra subió después a 28: 13 ya están en penales estatales y 15 esperan traslado. Todos conservan la presunción de inocencia.
 

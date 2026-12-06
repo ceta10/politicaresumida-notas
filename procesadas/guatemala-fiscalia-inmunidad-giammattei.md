@@ -4,11 +4,11 @@
 
 **La fiscalía pidió quitarle la inmunidad al expresidente Alejandro Giammattei, diputado del Parlamento Centroamericano, el legislativo regional. Si se la quitan, podrá investigarlo por enriquecimiento ilícito y lavado de dinero en cinco inmuebles que valúa en más de 68 millones de quetzales; si no, el caso queda frenado.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-fiscalia-inmunidad-giammattei/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-fiscalia-inmunidad-giammattei/02.jpg)
 
-*La fiscalía sostiene que cinco inmuebles valen mucho más que lo que se pagó por ellos.*
+*El expresidente de Guatemala Alejandro Giammattei, en marzo de 2022, cuando ejercía el cargo.*
 
-Ilustración generada con IA
+Foto: Gobierno de Guatemala / Wikimedia Commons (dominio público)
 
 El Ministerio Público (MP) de Guatemala, el órgano encargado de investigar los delitos y acusar ante los tribunales, presentó el miércoles 2 de diciembre una solicitud de antejuicio contra el expresidente Alejandro Giammattei, que gobernó entre 2020 y 2024. El antejuicio es el trámite previo para decidir si se levanta la inmunidad de un funcionario y este puede ser investigado penalmente. La fiscalía le atribuye enriquecimiento ilícito y lavado de dinero u otros activos.
 

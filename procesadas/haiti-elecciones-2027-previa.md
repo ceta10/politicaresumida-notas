@@ -4,11 +4,11 @@
 
 **El Consejo Electoral Provisional, el organismo que organiza los comicios en Haití, postergó la primera vuelta al 18 de julio de 2027. Está en juego si el país recupera un presidente y un Parlamento elegidos, tras una década sin votar, mientras las pandillas controlan buena parte del territorio.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/haiti-elecciones-2027-previa/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/haiti-elecciones-2027-previa/02.jpg)
 
-*Una urna con candado espera mientras el calendario electoral haitiano vuelve a moverse.*
+*Haitianos hacen fila para votar en la segunda vuelta presidencial de marzo de 2011 (foto de archivo).*
 
-Ilustración generada con IA
+Foto: Kendra Helmer / USAID / Wikimedia Commons (dominio público)
 
 La primera vuelta de las elecciones presidenciales y legislativas de Haití no será el 13 de diciembre de 2026. El Consejo Electoral Provisional (CEP), el organismo de nueve miembros que organiza los comicios, publicó el 28 de octubre un calendario actualizado: la votación pasa al 18 de julio de 2027 y una eventual segunda vuelta, al 4 de octubre. Lo informaron AP, Reuters y Le Nouvelliste.
 

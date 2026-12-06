@@ -4,11 +4,11 @@
 
 **Las tropas de Nayib Bukele, junto con fuerzas haitianas, tomaron una central eléctrica y un cuartel de la guardia costera, y el presidente dice que apenas están empezando. Está en juego cuánto durará una misión que nació como rescate de cuatro militares, quién la paga y bajo qué reglas opera.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-haiti-desembarco-carrefour/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-haiti-desembarco-carrefour/02.jpg)
 
-*La misión salvadoreña en Haití creció tras la desaparición de cuatro militares, el 18 de octubre.*
+*Soldados de Guatemala y El Salvador a su llegada a Haití, el 3 de enero de 2025 (foto de archivo).*
 
-Ilustración generada con IA
+Foto: Embajada de EE. UU. en Haití / Wikimedia Commons (dominio público)
 
 El jueves 3 de diciembre, el presidente de El Salvador, Nayib Bukele, fundador de Nuevas Ideas, un partido que en sus estatutos dice rechazar las «ideologías obsoletas» y que analistas describen como personalista y nacionalista, difícil de ubicar en el eje izquierda-derecha, informó en la red X que sus soldados, junto con la Policía Nacional de Haití, la guardia costera de ese país y un grupo de seguridad privado llamado Task Force, hicieron un desembarco por mar para tomar y asegurar una central eléctrica y el cuartel general de la guardia costera en Carrefour, un municipio costero al sur de Puerto Príncipe. «Los enemigos abrieron fuego contra nosotros, pero neutralizamos todas las amenazas», escribió, según CNN en Español y Univision. Añadió que apenas están empezando, según Bloomberg Línea y Univision. El primer ministro haitiano, Alix Didier Fils-Aimé, había anunciado la víspera el comienzo de la operación, según Europa Press.
 

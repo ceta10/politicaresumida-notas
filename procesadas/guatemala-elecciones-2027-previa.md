@@ -4,11 +4,11 @@
 
 **Guatemala prevé elegir presidente, Congreso y alcaldes el 27 de junio de 2027, fecha aún provisional. En el único sondeo con ficha técnica completa, ningún aspirante pasa del 21 % y el 31 % está indeciso: se define quién sucede al presidente Bernardo Arévalo y cómo combatirá la inseguridad.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-elecciones-2027-previa/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-elecciones-2027-previa/02.jpg)
 
-*Cinco papeletas: presidente, diputados nacionales y distritales, Parlamento Centroamericano y alcaldías.*
+*El edificio del Congreso de la República de Guatemala, en el centro de la capital (foto de archivo de 2010).*
 
-Ilustración generada con IA
+Foto: Arielaasturias / Wikimedia Commons (CC BY-SA 3.0)
 
 La fecha sigue en pie. El Tribunal Supremo Electoral (TSE), el órgano que organiza y fiscaliza los comicios, mantiene el domingo 27 de junio de 2027 para la primera vuelta de las elecciones generales y el 22 de agosto para una eventual segunda vuelta. Así figura en el cronograma preliminar que el tribunal presentó en junio y que Plaza Pública difundió el 2 de diciembre y Chapín TV, el 4. El calendario quedará firme con el decreto de convocatoria, previsto para el 22 de enero.
 

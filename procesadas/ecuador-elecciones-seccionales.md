@@ -4,11 +4,11 @@
 
 **El partido del presidente Daniel Noboa ganó siete de las 23 prefecturas, los gobiernos provinciales, pero el correísmo, la corriente de izquierda del expresidente Rafael Correa, retuvo Quito y Cuenca pese a la suspensión de su partido. Está en juego Guayaquil, donde una diferencia de 3.937 votos todavía puede revisarse.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-elecciones-seccionales/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-elecciones-seccionales/02.jpg)
 
-*Más de 13,8 millones de ecuatorianos estaban llamados a votar el 29 de noviembre.*
+*Diana Atamaint, presidenta del Consejo Nacional Electoral de Ecuador, en la Asamblea Nacional, el 16 de enero de 2026.*
 
-Ilustración generada con IA
+Foto: Pablo Maquizaca / Asamblea Nacional del Ecuador / Wikimedia Commons (CC BY-SA 4.0)
 
 Ecuador eligió el domingo 29 de noviembre a sus autoridades locales para el periodo 2027-2031 y el resultado dejó un mapa fragmentado. Acción Democrática Nacional (ADN), el partido de derecha del presidente Daniel Noboa, en el poder desde 2023, ganó siete de las 23 prefecturas, los gobiernos provinciales, y entre 23 y 24 de las 222 alcaldías, según los conteos preliminares del Consejo Nacional Electoral (CNE) recogidos por el diario español El País y por el portal Primicias. Eso equivale a algo más del 30 % de las provincias y a alrededor del 10 % de los municipios. Sumando votos, sin embargo, ADN fue la organización más votada, según Ecuador Chequea, con datos del CNE al 3 de diciembre.
 

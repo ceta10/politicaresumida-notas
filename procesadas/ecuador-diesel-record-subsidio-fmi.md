@@ -4,11 +4,11 @@
 
 **El gobierno bajará cuatro centavos el galón desde el 12 de diciembre, aunque el Estado ya pone más de dos dólares de subsidio por galón. El Fondo Monetario Internacional pide ahorrar en esos subsidios en 2027. Está en juego cuánto durará una rebaja pagada con dinero público.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-diesel-record-subsidio-fmi/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-diesel-record-subsidio-fmi/02.jpg)
 
-*Ecuador exporta petróleo, pero importa la mayor parte del diésel que consume, según Primicias.*
+*El presidente de Ecuador, Daniel Noboa, a su llegada a la Asamblea Nacional para rendir su informe, el 24 de mayo de 2026.*
 
-Ilustración generada con IA
+Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público)
 
 El presidente de Ecuador, Daniel Noboa, de Acción Democrática Nacional, un partido de derecha, anunció el sábado 28 de noviembre una nueva rebaja de los combustibles, según El Mercurio y El Comercio. Desde el 12 de diciembre, el galón de diésel premium pasará de 3,063 a 3,02 dólares y el de gasolina Extra y Ecopaís de 3,124 a 3,08, según el diario El Universo y el anuncio del propio mandatario. El Ministerio de Ambiente y Energía, citado por la cadena TVC, la presentó como la sexta baja mensual consecutiva desde junio, que acumula 23 centavos por galón.
 

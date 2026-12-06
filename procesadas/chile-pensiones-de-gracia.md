@@ -4,11 +4,11 @@
 
 **El presidente Kast dejará de pagar desde enero de 2027 las llamadas pensiones de gracia, ayudas vitalicias, a 232 personas lesionadas en las protestas de 2019: 213 por lesiones que el Gobierno juzga insuficientes y 19 por antecedentes penales. Está en juego cómo repara el Estado a las víctimas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-pensiones-de-gracia/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-pensiones-de-gracia/02.jpg)
 
-*Una comisión del Gobierno revisó 347 expedientes de pensiones otorgadas tras las protestas de 2019.*
+*Manifestantes sobre un puente de Santiago, con una bandera chilena que dice «#ChileDespertó», durante las protestas del 24 de octubre de 2019.*
 
-Ilustración generada con IA
+Foto: Valecorteselastra / Wikimedia Commons (CC BY-SA 4.0)
 
 El presidente de Chile, José Antonio Kast, confirmó el jueves 3 de diciembre que su Gobierno revocará 232 pensiones de gracia vitalicias entregadas a personas que, según El País, fueron víctimas de la represión policial durante el estallido social, la ola de protestas que comenzó el 18 de octubre de 2019. El ministro del Interior, Claudio Alvarado, de la Unión Demócrata Independiente (UDI), un partido de derecha, ya había anunciado la medida el 2 de diciembre, según Emol. Según el diario La Tercera, que adelantó la medida días antes, los beneficios dejarán de pagarse a partir de enero de 2027.
 

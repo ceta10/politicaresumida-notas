@@ -4,11 +4,11 @@
 
 **Rodríguez anunció perdones para presos políticos y para reclusos pobres, sin nombres ni criterios públicos. Está en juego la libertad de los más de 300 detenidos que Foro Penal, organización de defensa de presos, considera políticos, y la credibilidad de un gobierno interino que aún no fija fecha de elecciones.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-delcy-rodriguez-indultos-plan/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-delcy-rodriguez-indultos-plan/02.jpg)
 
-*Los indultos prometidos para diciembre todavía no tienen lista de beneficiarios ni criterios públicos.*
+*La presidenta encargada de Venezuela, Delcy Rodríguez, en una foto oficial del 5 de enero de 2026.*
 
-Ilustración generada con IA.
+Foto: Presidencia de Venezuela / Wikimedia Commons (dominio público)
 
 Delcy Rodríguez, presidenta encargada de Venezuela y dirigente del Partido Socialista Unido de Venezuela (PSUV), la fuerza de izquierda fundada por el expresidente Hugo Chávez que se define como socialista bolivariana, anunció el martes 1 de diciembre que este mes concederá indultos. Lo hizo ante la Asamblea Nacional, el Parlamento de mayoría oficialista, al presentar su programa económico «Venezuela Renace». El jueves 3, en un mensaje grabado, pidió al fiscal general, al Programa para la Paz y la Convivencia Democrática y a la Comisión para la Transformación de la Justicia que acuerden los criterios para elegir a los beneficiarios.
 

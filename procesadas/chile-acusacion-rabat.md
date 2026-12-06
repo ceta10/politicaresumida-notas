@@ -4,11 +4,11 @@
 
 **La acusación contra el ministro de Justicia, Fernando Rabat, reunió 75 votos a favor y 69 en contra, pero necesitaba 77, la mayoría de los presentes. Siguen en juego su permanencia, la derogación de la ley de rebajas de condena y la cohesión de la coalición de derecha.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-acusacion-rabat/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-acusacion-rabat/02.jpg)
 
-*Las abstenciones definieron la votación, porque la acusación necesitaba la mayoría de los presentes.*
+*Fernando Rabat, ministro de Justicia de Chile, en una foto oficial de marzo de 2026.*
 
-Ilustración generada con IA
+Foto: Gobierno de Chile / Wikimedia Commons (CC BY 3.0)
 
 La Cámara de Diputados de Chile rechazó el lunes 30 de noviembre la acusación constitucional, el juicio político que la Constitución permite contra ministros y otras autoridades, que la oposición había presentado contra el ministro de Justicia y Derechos Humanos, Fernando Rabat. El resultado fue de 75 votos a favor, 69 en contra y nueve abstenciones. Con 153 diputados presentes, el libelo necesitaba al menos 77 apoyos, la mayoría de los presentes, y quedó a dos votos de prosperar, según La Tercera y el sitio legislativo Voto Visible.
 

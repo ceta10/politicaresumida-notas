@@ -4,11 +4,11 @@
 
 **La Cámara citó al ministro Shinno el 11 de diciembre por una adenda del gas de Lima que, según sus críticos, costaría 1.502 millones de dólares a los usuarios, y por fondos para una minera en la que trabajó, cargo que rechaza. Está en juego una eventual censura.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-interpelacion-shinno-calidda/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-interpelacion-shinno-calidda/02.jpg)
 
-*Un gasoducto cruza una zona de montaña y hielo, en una imagen genérica que no corresponde a un lugar concreto.*
+*El Palacio Legislativo, sede del Congreso de Perú, en Lima (foto de archivo de 2020).*
 
-Ilustración generada con IA
+Foto: Herwarth Morales / Wikimedia Commons (CC BY-SA 4.0)
 
 La Cámara de Diputados de Perú admitió el viernes 4 de diciembre, con 48 votos a favor y 61 en contra, la moción 1246 para interpelar al ministro de Energía y Minas, Guillermo Shinno, según el Congreso y Canal N. Para admitirla bastaba un tercio de los diputados hábiles, no una mayoría. El día anterior había admitido otra, la 1070, con 50 votos a favor, 52 en contra y 4 abstenciones. La presidencia de la Cámara acumuló ambas y citó al ministro el viernes 11 de diciembre a las 10.00, según el Congreso. El pliego de la moción 1070 tiene 54 preguntas, de acuerdo con el sitio del Congreso; Gestión informa que la 1246 tiene otras 54, 108 en total. Una interpelación es un interrogatorio político; no implica sanción, aunque puede preceder a una moción de censura.
 

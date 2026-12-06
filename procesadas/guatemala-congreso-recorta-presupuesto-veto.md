@@ -4,11 +4,11 @@
 
 **El Congreso aprobó un gasto para 2027 casi 20.000 millones de quetzales menor al pedido por el gobierno, con recortes en salud y educación y más fondos para obras locales en año electoral. Si el presidente Bernardo Arévalo lo veta, el Estado podría empezar 2027 con el presupuesto de 2026.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-congreso-recorta-presupuesto-veto/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-congreso-recorta-presupuesto-veto/02.jpg)
 
-*El reparto del gasto público de 2027 enfrenta al Congreso con el presidente.*
+*El Congreso de la República de Guatemala, durante un acto del 30 de mayo de 2024.*
 
-Ilustración generada con IA
+Foto: Gobierno de Guatemala / Wikimedia Commons (dominio público)
 
 El Congreso de Guatemala rechazó el jueves 3 de diciembre las 34 objeciones presentadas contra el Presupuesto General de Ingresos y Egresos del Estado para 2027 y remitió el decreto al Poder Ejecutivo. El presidente Bernardo Arévalo, que llegó al poder en 2024 con el Movimiento Semilla, un partido progresista de centro a centroizquierda que la justicia canceló en 2026, ya anunció que lo vetará, es decir, que lo devolverá al Congreso con objeciones. La disputa se resolverá recién en enero, con el año fiscal ya iniciado.
 

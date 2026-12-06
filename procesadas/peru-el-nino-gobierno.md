@@ -4,11 +4,11 @@
 
 **El Gobierno de Fujimori aprobó 200 soles para 2,7 millones de pobres y 500 por hogar, ante El Niño, el calentamiento del Pacífico que trae lluvias intensas al norte. La oposición pide cuentas por el drenaje en Piura. Está en juego cómo enfrenta el Estado esas lluvias, que recién empiezan.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-el-nino-gobierno/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-el-nino-gobierno/02.jpg)
 
-*Las lluvias de fines de noviembre dejaron barrios enteros bajo el agua en el norte del país.*
+*La presidenta de Perú, Keiko Fujimori, en un acto del 7 de octubre de 2026.*
 
-Ilustración generada con IA
+Foto: Ministerio de la Producción de Perú / Wikimedia Commons (dominio público)
 
 El Gobierno de Perú aprobó el viernes 4 de diciembre, en el Consejo de Ministros, un bono extraordinario de 200 soles, la moneda peruana, para 2.690.852 personas en situación de pobreza y pobreza extrema que viven en 344 distritos de 25 regiones expuestos al fenómeno de El Niño, según la Presidencia del Consejo de Ministros. La inversión supera los 538 millones de soles y el subsidio no se pagará a quienes ya reciben otras ayudas monetarias del Estado.
 

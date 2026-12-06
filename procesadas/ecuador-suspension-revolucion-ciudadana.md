@@ -4,11 +4,11 @@
 
 **A dos días de cumplirse los nueve meses de la medida que impidió a Revolución Ciudadana, la principal fuerza opositora, competir con su nombre en las elecciones locales, la Fiscalía pidió extenderla. Está en juego si el partido del expresidente Rafael Correa conserva su registro o queda fuera del sistema.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-suspension-revolucion-ciudadana/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-suspension-revolucion-ciudadana/02.jpg)
 
-*Revolución Ciudadana lleva casi nueve meses sin poder actuar como partido.*
+*Rafael Correa, expresidente de Ecuador y líder de la Revolución Ciudadana, en una foto de marzo de 2023.*
 
-Ilustración generada con IA
+Foto: Ministerio de Cultura de la Nación / Wikimedia Commons (CC BY-SA 2.0)
 
 La Fiscalía General de Ecuador pidió el viernes 4 de diciembre al Tribunal Contencioso Electoral, la máxima instancia judicial en materia electoral, que mantenga la suspensión de Revolución Ciudadana, el partido de izquierda fundado en torno al expresidente Rafael Correa (2007-2017) y principal fuerza de oposición al gobierno de Daniel Noboa, presidente desde 2023 y líder del partido de derecha Acción Democrática Nacional. La solicitud llegó dos días antes de que la medida, dictada el 6 de marzo, cumpliera los nueve meses fijados, el domingo 6 de diciembre, según los portales Primicias y La República.
 

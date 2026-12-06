@@ -4,11 +4,11 @@
 
 **El responsable de la diplomacia estadounidense para las Américas visitó Bolivia y ofreció respaldo al presidente Rodrigo Paz, un día después de que el Senado rechazara a su candidato a embajador en Washington. Está en juego el regreso de los embajadores, ausentes desde 2008.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-relacion-eeuu/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-relacion-eeuu/02.jpg)
 
-*Bolivia y Estados Unidos negocian su acercamiento sin embajadores en ninguna de las dos capitales.*
+*El presidente de Bolivia, Rodrigo Paz, con el secretario de Estado de EE. UU., Marco Rubio, en Nueva York, el 21 de septiembre de 2026.*
 
-Ilustración generada con IA
+Foto: Freddie Everett / Departamento de Estado de EE. UU. / Wikimedia Commons (dominio público)
 
 El subsecretario de Estado de Estados Unidos para el Hemisferio Occidental, Juan Pablo Segura, se reunió el jueves 3 de diciembre en Santa Cruz con el presidente de Bolivia, Rodrigo Paz, y le ofreció el respaldo de Washington. La visita llegó un día después de que la Cámara de Senadores boliviana rechazara al empresario que Paz había propuesto como embajador en Estados Unidos, según los diarios El Post y El Deber.
 

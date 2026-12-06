@@ -4,11 +4,11 @@
 
 **La Unión Eléctrica prevé para este sábado una falta de 1.680 megavatios en la hora pico, con solo el 41 % de la demanda cubierta. El gobierno atribuye la crisis al bloqueo petrolero estadounidense; Washington, a décadas de abandono. Está en juego quién carga con la responsabilidad.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-apagones-deficit-electrico/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-apagones-deficit-electrico/02.jpg)
 
-*Las centrales termoeléctricas cubanas, con averías y mantenimientos constantes, producen menos de la mitad de la electricidad que el país necesita.*
+*Imagen satelital de las luces nocturnas de Cuba tras el apagón general del 19 de octubre de 2024.*
 
-Ilustración generada con IA
+Imagen satelital: CIRA (Universidad Estatal de Colorado) y NOAA/NESDIS / Wikimedia Commons (dominio público)
 
 La Unión Eléctrica, la empresa estatal que opera la red de Cuba, pronosticó para el sábado 5 de diciembre una disponibilidad de 1.150 megavatios (MW) frente a una demanda máxima de 2.800 MW en la hora de mayor consumo. El déficit previsto es de 1.650 MW y la afectación, es decir, la carga que se desconecta para evitar cortes descontrolados, de 1.680 MW, según el parte oficial de la UNE que reprodujeron Juventud Rebelde y Cubadebate. La disponibilidad equivale a un 41 % de lo que el país necesita.
 

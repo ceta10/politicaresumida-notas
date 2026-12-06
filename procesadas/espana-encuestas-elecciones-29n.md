@@ -4,11 +4,11 @@
 
 *Un modelo estadístico calcula en un 83% la probabilidad de que el Partido Popular, de centroderecha, y Vox, de extrema derecha, reúnan juntos al menos 176 de los 350 diputados el domingo 29 de noviembre. Esa mayoría les permitiría elegir a un nuevo presidente del Gobierno y poner fin a los ocho años del socialista Pedro Sánchez en el poder.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-encuestas-elecciones-29n/ia-var2-hemiciclo-etiqueta-ia.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-encuestas-elecciones-29n/01.jpg)
 
-*Ilustración generada con inteligencia artificial, no es una fotografía: Alberto Núñez Feijóo (izquierda), líder del Partido Popular, y Santiago Abascal, líder de Vox, en el Congreso de los Diputados.*
+*El hemiciclo del Congreso de los Diputados, en Madrid (foto de archivo de 2014).*
 
-Foto: ilustración de la redacción, hecha con IA.
+Foto: Barcex / Wikimedia Commons (CC BY-SA 3.0)
 
 A tres días de las elecciones generales en España, el escenario más probable es que el Partido Popular (PP) y Vox consigan juntos la mayoría absoluta del Congreso de los Diputados, la cámara que elige al presidente del Gobierno, es decir, al jefe del Poder Ejecutivo. El modelo estadístico del diario El País, elaborado por los periodistas de datos Kiko Llaneras y Borja Andrino y publicado este jueves, cifra esa posibilidad en un 83%.
 

@@ -4,11 +4,11 @@
 
 **La producción cafetera cayó casi 15 % por el clima y un dólar más barato redujo los ingresos de los productores. El presidente anunció alivios de deudas, créditos y protección contra la extorsión. Está en juego si las promesas se concretan en plena etapa de recortes del gasto público.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-rescate-cafetero/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-rescate-cafetero/02.jpg)
 
-*El café aporta uno de cada ocho dólares que Colombia recibe por exportaciones, según la Federación Nacional de Cafeteros.*
+*Un cafetero colombiano en una plantación, en una foto de 2018.*
 
-Ilustración generada con IA
+Foto: Julianruizp / Wikimedia Commons (CC BY-SA 4.0)
 
 El presidente de Colombia, Abelardo de la Espriella, del partido Defensores de la Patria, de derecha populista (EFE y CNN lo califican de ultraderechista), gobierna desde el 7 de agosto de 2026. El viernes 4 de diciembre cerró en Bogotá el 95.º Congreso Nacional de Cafeteros con un paquete de medidas para un sector golpeado por el clima, la caída del dólar y la violencia de los grupos armados. El gerente general de la Federación Nacional de Cafeteros, Germán Bahamón, describió el año como el más difícil de la historia reciente del café, según El Espectador.
 

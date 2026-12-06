@@ -4,11 +4,11 @@
 
 **El presidente Noboa envió como urgente una ley de alivio por El Niño que obliga a aportar a la seguridad social sobre los dos sueldos extra. Está en juego si la Asamblea la aprueba en 30 días: con 500 dólares por paga, un asalariado perdería unos 95 al año.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-ley-urgente-iess-decimos/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-ley-urgente-iess-decimos/02.jpg)
 
-*La reforma afectaría a los dos sueldos extra que reciben cada año los asalariados.*
+*El presidente Daniel Noboa recorre el nuevo edificio administrativo del IESS en Portoviejo, el 30 de julio de 2026.*
 
-Ilustración generada con IA
+Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público)
 
 El presidente de Ecuador, Daniel Noboa, en el cargo desde noviembre de 2023 y líder de Acción Democrática Nacional (ADN), un partido de derecha, envió el martes 1 de diciembre a la Asamblea Nacional, el Parlamento unicameral del país, el proyecto de Ley Orgánica de Alivio Financiero para las Personas Afectadas por el Fenómeno El Niño. Lo hizo con la calificación de urgente en materia económica, lo que obliga a los legisladores a aprobarlo, modificarlo o rechazarlo en 30 días desde su recepción, es decir, hasta fines de diciembre. Si no lo hacen, el presidente puede publicarlo como decreto-ley, según el artículo 140 de la Constitución, que cita la Asamblea Nacional.
 

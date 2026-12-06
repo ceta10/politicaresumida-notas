@@ -4,11 +4,11 @@
 
 **La Cámara de Diputados aprobó que el Registro Integral de Formalización Minera, que impedía procesar por minería ilegal a sus inscritos, termine el 31 de diciembre. Está en juego la situación de unos 31.000 mineros y la lucha contra la minería ilegal. Ahora decide el Senado.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-cierre-reinfo/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-cierre-reinfo/02.jpg)
 
-*Un registro pensado como puente hacia la legalidad terminó en el centro de la disputa.*
+*Un operativo contra la minería ilegal en Perú, en una foto de archivo de 2014.*
 
-Ilustración generada con IA
+Foto: Javier Leon G / Wikimedia Commons (CC BY-SA 4.0)
 
 La Cámara de Diputados de Perú aprobó el viernes 4 de diciembre un nuevo marco legal para la pequeña minería y la minería artesanal que fija el cierre definitivo del Registro Integral de Formalización Minera, conocido como Reinfo, para el 31 de diciembre de 2026, sin posibilidad de nuevas prórrogas. El texto obtuvo 77 votos a favor, 17 en contra y 6 abstenciones, según el departamento de comunicaciones del Congreso y El Comercio. La agencia estatal Andina y el diario Gestión informaron 75 a favor, 16 en contra y 6 abstenciones, un recuento que apareció también en crónicas en vivo antes de registrarse votos adicionales. La propuesta pasa ahora al Senado, según anunció el presidente de la Cámara de Diputados, Oscar Reto, del Partido del Buen Gobierno.
 

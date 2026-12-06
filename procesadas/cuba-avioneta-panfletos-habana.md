@@ -4,11 +4,11 @@
 
 **Un piloto canadiense sobrevoló a baja altura el centro de la capital, lanzó octavillas que reclaman elecciones libres y aterrizó en Florida. Está en juego si el episodio, el primero de su tipo en unos 25 años, agrava una relación con Washington ya marcada por sanciones y amenazas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-avioneta-panfletos-habana/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-avioneta-panfletos-habana/02.jpg)
 
-*Las octavillas cayeron sobre las azoteas del centro de La Habana.*
+*Vista panorámica de La Habana, en una foto de archivo de 2018.*
 
-Ilustración generada con IA
+Foto: Knomrm / Wikimedia Commons (CC BY-SA 4.0)
 
 Una avioneta ligera sobrevoló el viernes 4 de diciembre a baja altura el centro de La Habana y lanzó panfletos contra el gobierno cubano cerca del Capitolio, el edificio que alberga el Parlamento. Según BBC Mundo, no ocurría algo así desde hacía unos 25 años. El aparato se alejó luego hacia el norte, sobre el mar, y terminó con un aterrizaje de emergencia en los Cayos de Florida.
 

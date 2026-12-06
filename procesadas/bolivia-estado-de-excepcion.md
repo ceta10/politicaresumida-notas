@@ -4,11 +4,11 @@
 
 **El vicepresidente Edmand Lara anunció que los jefes de bancada de la Asamblea Legislativa no apoyarán otra prórroga del estado de excepción, que vence el 17 de diciembre. Está en juego cómo enfrentará el Gobierno nuevas protestas y si se destraba una reforma constitucional.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-estado-de-excepcion/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-estado-de-excepcion/02.jpg)
 
-*La medida se dictó en junio para despejar las rutas tras 53 días de bloqueos.*
+*Un acto en la Asamblea Legislativa Plurinacional de Bolivia, en La Paz, en julio de 2026.*
 
-Ilustración generada con IA
+Foto: MagnoBlanco / Wikimedia Commons (CC BY-SA 4.0)
 
 El vicepresidente de Bolivia, Edmand Lara, que por su cargo preside la Asamblea Legislativa Plurinacional, anunció el martes 1 de diciembre que los jefes de bancada acordaron no respaldar una nueva ampliación del estado de excepción vigente en el país. La decisión, según explicó, busca destrabar una reforma parcial de la Constitución que el Congreso quiere tratar para dar seguridad jurídica a las inversiones, informaron la Agencia de Noticias Fides y el diario La Razón.
 

@@ -4,11 +4,11 @@
 
 **El gobierno de Claudia Sheinbaum apunta a un anuncio el 14 o 15 de diciembre en Florida. Está en juego cuánto bajarán los gravámenes que golpean a la industria automotriz y siderúrgica, qué concesiones hará México y si Washington se compromete a no imponer nuevos.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-aranceles-acuerdo-g20/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-aranceles-acuerdo-g20/02.jpg)
 
-*Los aranceles estadounidenses golpean sobre todo a la producción de automóviles y de acero.*
+*La presidenta de México, Claudia Sheinbaum, en su conferencia de prensa matutina del 21 de enero de 2026.*
 
-Ilustración generada con IA
+Foto: Eneas De Troya / Wikimedia Commons (CC BY 4.0)
 
 La presidenta de México, Claudia Sheinbaum, de Morena, el partido gobernante, de centroizquierda a izquierda, afirmó el viernes 4 de diciembre en su conferencia matutina que su gobierno busca un acuerdo con Estados Unidos sobre los aranceles a automóviles, acero y aluminio. Los gravámenes se aplican bajo la Sección 232 de la ley comercial estadounidense, que permite imponerlos por razones de seguridad nacional. La meta es cerrarlo en la cumbre del G20, el grupo de las principales economías, que se celebrará el 14 y 15 de diciembre en Doral, en el área de Miami, Florida, según la agencia EFE y el sitio oficial de la cumbre.
 

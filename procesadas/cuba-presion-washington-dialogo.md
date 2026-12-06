@@ -4,11 +4,11 @@
 
 **El presidente estadounidense afirmó que el gobierno cubano busca un acuerdo, mientras un informe del Congreso estadounidense hace balance de dos años de sanciones. Está en juego si la presión económica y la amenaza militar empujan a una negociación que La Habana rechaza sobre su sistema político.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-presion-washington-dialogo/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-presion-washington-dialogo/02.jpg)
 
-*Washington y La Habana hablan, pero no negocian, según la versión cubana.*
+*El presidente de Cuba, Miguel Díaz-Canel, en una foto de 2018.*
 
-Ilustración generada con IA
+Foto: Servicio de Prensa de la Presidencia de Rusia / Kremlin.ru / Wikimedia Commons (CC BY 4.0)
 
 Donald Trump, presidente de Estados Unidos por el Partido Republicano, la fuerza conservadora que gobierna en Washington, aseguró el viernes 4 de diciembre que Cuba «pronto será libre» y que el gobierno cubano busca un acuerdo por la falta de recursos. «Va a suceder. Se están quedando sin recursos. Están llamando todo el tiempo. Quieren llegar a un acuerdo», dijo en el Foro de Defensa Nacional Reagan, en Simi Valley, California, según la traducción de EFE y Europa Press. No dio detalles de esos contactos ni anunció medidas nuevas.
 

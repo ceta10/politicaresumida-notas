@@ -4,11 +4,11 @@
 
 **El gobierno de Noboa mueve reclusos, señalados como integrantes de una banda, para cortar el mando desde las prisiones tras los motines de octubre. Organizaciones de derechos humanos alertan del hacinamiento récord. Está en juego si más cárceles bastan para frenar las muertes bajo custodia.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-carceles-traslados-hacinamiento/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-carceles-traslados-hacinamiento/02.jpg)
 
-*Las prisiones ecuatorianas tienen cerca de 12.000 internos más que plazas, según una organización de derechos humanos.*
+*La construcción de la cárcel El Encuentro, en Santa Elena, que el presidente Daniel Noboa recorrió el 4 de octubre de 2024.*
 
-Ilustración generada con IA
+Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público)
 
 El Servicio Nacional de Personas Privadas de la Libertad y Adolescentes Infractores (SNAI), el organismo que administra las cárceles de Ecuador, trasladó el viernes 4 de diciembre a 160 presos señalados por las autoridades como integrantes de Los Lobos, una de las dos bandas centrales de la crisis de seguridad ecuatoriana, desde la cárcel de El Inca, en Quito, hasta la de Turi, en la provincia de Azuay, informó el portal Primicias. Es el segundo traslado de ese tipo desde ese penal en menos de un mes: el 19 de noviembre otros 200 presos fueron enviados a Cotopaxi. Según el SNAI, en el último mes se hicieron 29 operativos de traslado en distintas provincias.
 

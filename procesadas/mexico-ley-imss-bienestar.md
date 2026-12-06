@@ -4,11 +4,11 @@
 
 **La Cámara de Diputados aprobó la ley que da rango legal al organismo federal que atiende gratis a la población sin seguridad social. Está en juego quién paga ese sistema: los estados adheridos deberán aportar fondos y, si no cumplen, se les descontarán de sus transferencias federales.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-ley-imss-bienestar/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-ley-imss-bienestar/02.jpg)
 
-*La nueva ley define cómo se financiará la atención gratuita en 24 estados.*
+*Un hospital del IMSS-Bienestar en Tlaxcala, en una foto de noviembre de 2025.*
 
-Ilustración generada con IA
+Foto: Isaacvp / Wikimedia Commons (CC0)
 
 La Cámara de Diputados de México aprobó el miércoles 2 de diciembre la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar, conocido como IMSS-Bienestar, el organismo federal que presta atención médica, hospitalaria y medicamentos gratuitos a las personas que no tienen seguridad social por empleo formal. La norma, enviada el 25 de noviembre por la presidenta Claudia Sheinbaum, de Morena (partido de gobierno, de centroizquierda a izquierda), reemplaza el decreto que creó el organismo en 2022 y fija cómo se financiará. La minuta ya está en el Senado.
 
