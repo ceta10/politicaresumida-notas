@@ -4,11 +4,11 @@
 
 *Un sondeo para la televisión pública alemana le da el 28% a la extrema derecha, siete puntos por encima de los conservadores que encabezan el gobierno. Con estos números, la coalición del canciller Friedrich Merz no reuniría hoy una mayoría en el Parlamento, y siete de cada diez consultados rechazan uno de sus planes más discutidos: terminar con la jubilación anticipada sin descuentos.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-encuesta-ultraderecha-primera/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-encuesta-ultraderecha-primera/foto1.jpg)
 
-*El edificio del Reichstag, en Berlín, sede del Bundestag, el Parlamento federal alemán.*
+*Alice Weidel y Tino Chrupalla, colíderes de la AfD, en septiembre de 2021.*
 
-Foto: Jörg Braukmann / Wikimedia Commons (CC BY-SA)
+Foto: Sandro Halank / Steffen Prößdorf / Wikimedia Commons (CC BY 4.0)
 
 La extrema derecha conserva el primer lugar en las preferencias de los alemanes y el partido que encabeza el gobierno sigue perdiendo terreno. Según el Politbarometer, la encuesta periódica que el instituto Forschungsgruppe Wahlen realiza para el canal público ZDF, si este domingo hubiera elecciones para el Bundestag, el Parlamento federal, Alternativa para Alemania (AfD) obtendría el 28% de los votos, la misma cifra que hace dos semanas. La alianza conservadora del canciller Friedrich Merz quedaría segunda, con el 21%, un punto menos que en la medición anterior. Es la segunda caída consecutiva de la Unión.
 

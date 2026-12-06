@@ -4,11 +4,11 @@
 
 *Varios hinchas del Levski Sofía, un club búlgaro, resultaron heridos antes de un partido de la Liga Europa en Marsella; seis fueron trasladados al hospital, según la fiscalía, y la agencia AFP, presente en el estadio, atribuye el ataque a seguidores del club local. La justicia francesa abrió dos investigaciones, una por las agresiones y otra por saludos nazis atribuidos a hinchas visitantes. Macron prometió que no habrá impunidad y Bulgaria envió una nota diplomática.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-violencia-velodromo-levski/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-violencia-velodromo-levski/foto1.jpg)
 
-*El estadio Vélodrome de Marsella, escenario de los incidentes del jueves antes del partido de la Liga Europa, en una imagen de archivo de 2015.*
+*Hinchas del Olympique de Marsella con bengalas en el Stade Vélodrome, en noviembre de 2019 (archivo).*
 
-Foto: Hombrey / Wikimedia Commons (CC BY-SA 4.0)
+Foto: V13NRV / Wikimedia Commons (CC BY-SA 4.0)
 
 Lo que debía ser una noche de fútbol europeo terminó en un incidente diplomático. El jueves 26 de noviembre, unos diez minutos antes del inicio del partido entre el Olympique de Marsella y el Levski Sofía, uno de los clubes más populares de Bulgaria, cientos de hinchas locales corrieron desde la tribuna Sur, la de los hinchas más fervorosos, hacia una tribuna lateral donde se encontraban decenas de seguidores búlgaros. Hubo golpes, carreras y bengalas. Según la fiscalía de Marsella, seis heridos fueron trasladados a hospitales de la ciudad, algunos con lesiones graves, y el viernes al mediodía dos seguían internados; el número total de víctimas todavía se estaba evaluando.
 

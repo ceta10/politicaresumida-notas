@@ -4,11 +4,11 @@
 
 *El Instituto Internacional de Estudios Estratégicos, un centro de análisis con sede en Londres, contó un aumento del 16% en los sabotajes vinculados a Moscú en el último año y una duplicación de los ataques con fuego y explosivos. Los investigadores consideran "muy probable" que los dos países, claves para abastecer a Ucrania, sigan siendo los más atacados, y advierten que un atentado con muchas víctimas es posible.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estudio-sabotaje-rusia-polonia/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estudio-sabotaje-rusia-polonia/foto1.jpg)
 
-*Un tren militar cargado con vehículos blindados. Según el estudio, el transporte y la logística son blancos centrales del sabotaje.*
+*Boris Pistorius, hoy ministro de Defensa de Alemania, en el Parlamento de Baja Sajonia, en febrero de 2018.*
 
-Foto: Tobias Nordhausen / Wikimedia Commons (CC BY)
+Foto: Olaf Kosinsky / Wikimedia Commons (CC BY-SA 3.0)
 
 Rusia lleva adelante en Europa una guerra que no se libra con tanques sino con incendios intencionales, explosivos caseros, drones de espionaje y cables cortados. Y sus blancos principales son Alemania y Polonia. Esa es la conclusión central de un informe publicado esta semana por el Instituto Internacional de Estudios Estratégicos (IISS, por sus siglas en inglés), uno de los centros de análisis militar más influyentes del mundo, con sede en Londres.
 

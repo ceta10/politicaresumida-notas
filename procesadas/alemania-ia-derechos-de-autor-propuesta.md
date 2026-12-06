@@ -4,11 +4,11 @@
 
 *El gobierno alemán envió a la Comisión Europea una propuesta para cobrarles a los proveedores de inteligencia artificial generativa, como los que escriben textos o componen música, cuando sus productos compitan con los de escritores, músicos o cineastas. El dinero se repartiría a través de las sociedades de gestión de derechos. No es una ley: es una posición en una consulta, y Bruselas recién presentaría su proyecto en 2027.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-ia-derechos-de-autor-propuesta/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-ia-derechos-de-autor-propuesta/foto1.jpg)
 
-*El edificio Berlaymont, sede de la Comisión Europea, en Bruselas.*
+*Wolfram Weimer, hoy ministro de Estado de Cultura y Medios de Alemania, en 2013.*
 
-Foto: Benoit Brummer / Wikimedia Commons (CC BY)
+Foto: blu-news.org / Wikimedia Commons (CC BY-SA 2.0)
 
 ¿Quién debe cobrar cuando una inteligencia artificial escribe una novela, compone una canción o produce un video? El gobierno alemán tiene una respuesta: los autores humanos cuyos trabajos compiten con esas creaciones. En un documento enviado a la Comisión Europea, el órgano ejecutivo de la Unión Europea, Berlín propone crear un nuevo sistema de pagos por el que los proveedores de inteligencia artificial generativa tendrían que abonar una compensación cada vez que sus programas generen contenidos que compitan con obras creadas por personas.
 

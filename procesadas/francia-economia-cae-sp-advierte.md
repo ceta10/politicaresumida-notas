@@ -4,11 +4,11 @@
 
 *El instituto oficial de estadística informó que el producto de Francia retrocedió 0,2% entre julio y septiembre, después de un segundo trimestre de estancamiento (0,0%). Horas después, la agencia estadounidense Standard & Poor's mantuvo la calificación de la deuda francesa, pero advirtió que podría bajarla. Lo que está en juego es el plan del gobierno para reducir el déficit y cuánto le cuesta al Estado endeudarse.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-economia-cae-sp-advierte/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-economia-cae-sp-advierte/foto1.jpg)
 
-*Grúas y contenedores en el puerto de Le Havre, el principal puerto de comercio exterior de Francia. Las exportaciones cayeron 1,6% en el tercer trimestre.*
+*Roland Lescure, hoy ministro de Economía de Francia, en el Senado, en noviembre de 2022.*
 
-Foto: Alexandre Prevot / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Llisluk / Wikimedia Commons (CC BY-SA 4.0)
 
 El viernes 27 de noviembre trajo dos malas noticias para las cuentas públicas francesas. Por la mañana, el Instituto Nacional de Estadística y Estudios Económicos, conocido como Insee, publicó los resultados detallados del tercer trimestre: el producto interno bruto cayó 0,2% entre julio y septiembre, el doble de lo que había estimado en su primer cálculo, de fines de octubre. Horas después, la calificadora Standard & Poor's (S&P), una de las tres grandes agencias de riesgo del mundo, cambió de "estable" a "negativa" la perspectiva de la deuda francesa, aunque mantuvo la nota en A+.
 

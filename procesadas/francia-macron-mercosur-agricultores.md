@@ -4,11 +4,11 @@
 
 *El presidente francés dijo a las organizaciones agrícolas que la oposición al tratado de libre comercio con el Mercosur, el bloque comercial sudamericano, "fue el combate del año" y celebró la suspensión de las importaciones europeas de carne de Brasil, que calificó de "dopada". El gobierno brasileño calificó sus dichos de "desinformación". El acuerdo se aplica de forma provisional desde mayo, a la espera de un fallo judicial europeo.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-macron-mercosur-agricultores/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-macron-mercosur-agricultores/foto1.jpg)
 
-*El Palacio del Elíseo, residencia oficial del presidente francés en París, donde Macron recibió a las organizaciones agrícolas.*
+*Emmanuel Macron en un encuentro con jóvenes agricultores, el 9 de septiembre de 2022.*
 
-Foto: Leynadmar / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Richard Pichet / Wikimedia Commons (CC BY-SA 4.0)
 
 "Estoy orgulloso del combate que hemos dado". Con esa frase, Emmanuel Macron abrió el miércoles 25 de noviembre, en el Palacio del Elíseo, una reunión con los representantes de las principales organizaciones agrícolas de Francia. El presidente reafirmó su oposición al acuerdo comercial entre la Unión Europea y el Mercosur, el bloque comercial sudamericano en el que Brasil es la mayor economía, y lo presentó como una de las grandes batallas de su gestión en el último año.
 

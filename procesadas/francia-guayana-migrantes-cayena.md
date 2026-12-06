@@ -4,11 +4,11 @@
 
 *Decenas de solicitantes de asilo llegados de Medio Oriente a través de Brasil acampan en el centro de la capital de la Guayana Francesa, el único territorio de Francia en América del Sur, que no tiene ningún centro de acogida. Sus dirigentes viajaron a París a pedir dos centros y respuestas urgentes, pero volvieron sin compromisos por escrito.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-guayana-migrantes-cayena/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-guayana-migrantes-cayena/foto1.jpg)
 
-*La catedral Saint-Sauveur de Cayena, capital de la Guayana Francesa. A su alrededor se instaló desde hace semanas un grupo de solicitantes de asilo.*
+*Gabriel Serville, político de la Guayana Francesa, en París, en 2017 (foto de archivo).*
 
-Foto: Don-vip / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Jean-Luc Hauser / Wikimedia Commons (CC BY-SA 4.0)
 
 A más de 7000 kilómetros de París, en el norte de América del Sur, la Guayana Francesa enfrenta una crisis migratoria que sus dirigentes consideran abandonada por el Estado. Desde hace varias semanas, decenas de solicitantes de asilo, la mayoría llegados de Medio Oriente, acampan en los alrededores de la catedral Saint-Sauveur de Cayena, la capital del territorio. Esta semana, los representantes locales aprovecharon el congreso anual de alcaldes de Francia, en París, para golpear las puertas del gobierno.
 

@@ -4,11 +4,11 @@
 
 *El gobierno de Friedrich Merz discute si se mantiene la posibilidad de retirarse hasta dos años antes, sin descuentos, tras 45 años de aportes. El ministro de Trabajo, socialdemócrata, presentó un borrador que la conserva pero deja afuera a cerca de un cuarto de quienes hoy podrían usarla; los conservadores dicen que no fue consensuado y ofrecen otra fórmula, y la juventud del propio partido del ministro rechaza cualquier recorte. Está en juego cuándo y con cuánto se jubilarán millones de trabajadores, y la estabilidad de la coalición.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-jubilacion-anticipada-coalicion/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-jubilacion-anticipada-coalicion/foto1.jpg)
 
-*Edificios del Seguro Alemán de Pensiones en Berlín, el organismo que paga las jubilaciones del sistema público.*
+*Firma del acuerdo de coalición del Gobierno alemán, en Berlín, el 5 de mayo de 2025.*
 
-Foto: Gunnar Klack / Wikimedia Commons (CC BY-SA)
+Foto: Sandro Halank / Wikimedia Commons (CC BY-SA 4.0)
 
 La jubilación se convirtió en el conflicto más serio dentro del gobierno alemán, y en las últimas 48 horas se movió en tres frentes a la vez. El jueves 26 de noviembre por la noche, según la agencia dpa, los principales dirigentes de la coalición entre los conservadores del canciller Friedrich Merz y los socialdemócratas se reunieron en la Cancillería sin resultados conocidos. El viernes, el Ministerio de Trabajo puso sobre la mesa su primer borrador de reforma. Y ese mismo fin de semana, la juventud socialdemócrata convirtió su congreso nacional en un plebiscito contra cualquier recorte.
 
