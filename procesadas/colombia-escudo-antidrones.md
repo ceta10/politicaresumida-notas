@@ -4,11 +4,11 @@
 
 **Según varios recuentos, los ataques con drones explosivos ya superan los de todo 2025. El presidente Abelardo de la Espriella prometió un escudo antidrones y culpó al gobierno anterior por el retraso, pero admitió que todavía no tiene el dinero. Está en juego la protección de las tropas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-escudo-antidrones/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-escudo-antidrones/02.jpg)
 
-*Los grupos armados usan drones comerciales adaptados para lanzar explosivos sobre bases y estaciones de policía.*
+*Soldados del Ejército Nacional de Colombia, en las inmediaciones del embalse del Sisga, en Cundinamarca, en una foto de archivo de 2012.*
 
-Ilustración generada con IA
+Foto: Petruss / Wikimedia Commons (CC BY-SA 3.0)
 
 El lunes 30 de noviembre, un dron cargado con explosivos cayó sobre la base militar San Lucas, en el municipio de Montecristo, en el sur del departamento de Bolívar, y mató a los soldados Kevin Harvey Pacheco Ramos y Jaider Vergel Páez, según la Presidencia y el diario El Tiempo. Cuatro días después, explosivos lanzados desde otro dron hirieron a cinco policías en una subestación de Santa Cecilia, en Pueblo Rico, Risaralda, informaron la Policía Nacional, El Tiempo y El Espectador.
 

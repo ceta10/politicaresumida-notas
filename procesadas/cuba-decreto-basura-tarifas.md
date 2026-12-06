@@ -4,11 +4,11 @@
 
 **Un decreto cubano, que entrará en vigor el martes 8 de diciembre, trasladará a los municipios y a los hogares parte del costo de los servicios comunales. Está en juego si las familias, con un salario mínimo de 3.210 pesos, podrán pagar lo que el Estado no financie solo.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-decreto-basura-tarifas/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/cuba-decreto-basura-tarifas/02.jpg)
 
-*Con camiones averiados y contenedores escasos, la basura se acumula en las calles de varias ciudades cubanas.*
+*Recolección de basura en Baracoa, Cuba, en una foto de archivo de 2019.*
 
-Ilustración generada con IA
+Foto: Sarang / Wikimedia Commons (dominio público)
 
 El gobierno de Cuba publicó el martes 1 de diciembre en la Gaceta Oficial el Decreto 180 de 2026, una norma que reorganiza los servicios comunales: la limpieza de calles, la recogida de basura, los parques, el alumbrado público, el agua distribuida en camiones cisterna y los servicios funerarios. El texto fue firmado el 8 de septiembre por el primer ministro, Manuel Marrero Cruz, miembro del Partido Comunista de Cuba, el único partido legal, de ideología marxista-leninista, aunque la Gaceta lo publica casi tres meses después, según el diario digital 14ymedio, un medio independiente crítico del gobierno. Entrará en vigor siete días después de su publicación, el martes 8 de diciembre, según la propia Gaceta. Eso no implica que el cobro empiece ese día en todos los municipios.
 

@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/guatemala-elecciones-2027-previa/02.jpg)
 
-*El edificio del Congreso de la República de Guatemala, en el centro de la capital (foto de archivo de 2010).*
+*El presidente de Guatemala, Bernardo Arévalo, en una conferencia de prensa el 5 de febrero de 2025.*
 
-Foto: Arielaasturias / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Presidencia de Guatemala / Wikimedia Commons (dominio público)
 
 La fecha sigue en pie. El Tribunal Supremo Electoral (TSE), el órgano que organiza y fiscaliza los comicios, mantiene el domingo 27 de junio de 2027 para la primera vuelta de las elecciones generales y el 22 de agosto para una eventual segunda vuelta. Así figura en el cronograma preliminar que el tribunal presentó en junio y que Plaza Pública difundió el 2 de diciembre y Chapín TV, el 4. El calendario quedará firme con el decreto de convocatoria, previsto para el 22 de enero.
 

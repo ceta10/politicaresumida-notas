@@ -4,11 +4,11 @@
 
 **El gobierno defendió ante el tribunal de paz sus recortes, y una ministra dijo que la antigua guerrilla y sus disidencias «terminan siendo lo mismo». Está en juego con qué recursos funcionará el tribunal en 2027, tras un recorte de unos 170.000 millones de pesos, según La Silla Vacía.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-jep-choque-gobierno/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-jep-choque-gobierno/02.jpg)
 
-*El tribunal de paz entregó su sede para ahorrar recursos, según sus magistrados.*
+*Abelardo de la Espriella, el día de su asunción como presidente de Colombia, el 7 de agosto de 2026, junto al presidente de Ecuador, Daniel Noboa.*
 
-Ilustración generada con IA
+Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público)
 
 Una audiencia convocada para revisar cómo protege el Estado la búsqueda de personas desaparecidas en el conflicto armado colombiano terminó convertida en un pulso político entre el gobierno de Abelardo de la Espriella, presidente desde agosto por el partido Defensores de la Patria, de derecha populista (EFE y CNN califican al presidente de ultraderechista), y la Jurisdicción Especial para la Paz. Ese tribunal, nacido del acuerdo de paz firmado en 2016 con la guerrilla de las Fuerzas Armadas Revolucionarias de Colombia (FARC), investiga y juzga a exguerrilleros, militares y civiles que participaron en la guerra.
 

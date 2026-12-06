@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-elecciones-2027-previa/02.jpg)
 
-*Javier Milei, presidente de Argentina, en la cumbre del Mercosur en Foz de Iguazú, el 20 de diciembre de 2025.*
+*El Congreso de la Nación, durante la asunción de Javier Milei, el 10 de diciembre de 2023.*
 
-Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)
+Foto: Mario Mosca / Comunicación Senado / Wikimedia Commons (dominio público)
 
 El Código Electoral Nacional fija las elecciones generales para el cuarto domingo de octubre, por lo que la primera vuelta será el domingo 24 de octubre de 2027, según La Nación (3 de diciembre) y Clarín. Un eventual balotaje debe celebrarse dentro de los 30 días siguientes; la fecha prevista, según La Nación y los parámetros de la Cámara Nacional Electoral —el tribunal que supervisa los comicios, aún sin cronograma oficial—, sería el domingo 21 de noviembre. Quien gane asumirá el 10 de diciembre de 2027.
 

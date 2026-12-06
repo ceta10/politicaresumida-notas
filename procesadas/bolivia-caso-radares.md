@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/bolivia-caso-radares/02.jpg)
 
-*El edificio del Ministerio de Defensa de Bolivia, en la plaza Abaroa de La Paz, en una fotografía de 1948.*
+*El Palacio de Justicia de La Paz, sede de la justicia boliviana, en una foto de archivo de 2018.*
 
-Foto: Comité pro cuarto centenario de la fundación de La Paz / Wikimedia Commons (dominio público)
+Foto: Issagahan / Wikimedia Commons (CC BY-SA 4.0)
 
 La investigación por la compra de un sistema de radares para vigilar el espacio aéreo de Bolivia sumó esta semana a dos exministros de Defensa del expresidente Evo Morales. Javier Zavaleta cumple cuatro meses de detención preventiva en la cárcel de San Pedro, en La Paz. Reymi Ferreira, aprehendido el jueves, obtuvo el viernes medidas cautelares que los medios describen de forma distinta.
 

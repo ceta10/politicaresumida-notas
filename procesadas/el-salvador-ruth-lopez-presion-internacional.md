@@ -4,11 +4,11 @@
 
 **La Fiscalía la acusa de enriquecimiento ilícito en un expediente bajo reserva; no fue juzgada ni condenada y su familia rechaza los cargos. Está en juego si la Justicia fija la audiencia que decidirá si va a juicio o queda libre, y cómo se atiende su salud en prisión.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-ruth-lopez-presion-internacional/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-ruth-lopez-presion-internacional/02.jpg)
 
-*El expediente de la abogada permanece bajo reserva total desde junio de 2025.*
+*Nayib Bukele, presidente de El Salvador, durante un discurso en el Palacio Nacional, en enero de 2026.*
 
-Ilustración generada con IA.
+Foto: Casa Presidencial de El Salvador / Wikimedia Commons (CC0)
 
 El caso de Ruth Eleonora López, abogada salvadoreña y una de las críticas más conocidas del gobierno del presidente Nayib Bukele, volvió esta semana a la agenda internacional. El miércoles 2 de diciembre, en la 22.ª Conferencia Internacional Anticorrupción, celebrada en Punta Cana, en la República Dominicana, la presidenta de la Oficina en Washington para Asuntos Latinoamericanos (WOLA), Carolina Jiménez Sandoval, pidió su liberación. «Quisiera señalar el caso de Ruth López, quien está en la cárcel en El Salvador, detenida arbitrariamente, desde mayo de 2025 (...) debemos pedir su incondicional e inmediata liberación», dijo, según la agencia EFE. WOLA es una organización no gubernamental con sede en Estados Unidos que promueve los derechos humanos en América Latina.
 

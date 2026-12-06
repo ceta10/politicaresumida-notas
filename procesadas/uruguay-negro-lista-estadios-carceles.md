@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-negro-lista-estadios-carceles/02.jpg)
 
-*Una reunión del Consejo de Ministros de Uruguay, el 11 de agosto de 2026.*
+*El Estadio Centenario, en Montevideo, en una foto aérea de archivo de 2017.*
 
-Foto: Emiliano Arostegui y Martín Pérez / Presidencia de la República de Uruguay / Wikimedia Commons (CC BY 2.0)
+Foto: Marcelo Campi / Wikimedia Commons (CC BY-SA 2.0)
 
 El ministro del Interior de Uruguay, Carlos Negro, del gobierno del Frente Amplio que preside Yamandú Orsi, de izquierda, anunció el viernes 4 de diciembre que el Ejecutivo prepara un proyecto de ley contra la violencia en el deporte, según El Observador y Montevideo Portal. Crearía una lista de personas impedidas de entrar a espectáculos deportivos, administrada por el Ministerio del Interior, e incluiría a los deudores de pensión alimenticia. Negro lo dijo en el programa Doble Click, de Del Sol FM, un día después del asesinato de un hincha de Nacional. Pretende que la norma sea ley y no decreto, según explicó en esa entrevista.
 
