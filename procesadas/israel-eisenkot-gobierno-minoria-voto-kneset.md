@@ -1,6 +1,6 @@
 **ISRAEL · CÓMO SE FORMA UN GOBIERNO**
 
-# ÚLTIMO MOMENTO: Eisenkot anunció un gobierno de minoría y la Knéset lo votará con una regla que no exige 61 votos
+# Eisenkot anunció un gobierno de minoría y la Knéset lo votará con una regla que no exige 61 votos
 
 **Gadi Eisenkot avisó al presidente que armó un gobierno de 47 bancas, pero todavía no es primer ministro. Le falta la votación de confianza en el Parlamento, que no exige 61 votos sino más apoyos que rechazos. Qué dice la ley, qué pasa si fracasa y qué enseñan los antecedentes.**
 

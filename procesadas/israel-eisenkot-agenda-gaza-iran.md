@@ -1,6 +1,6 @@
 **ISRAEL · LA AGENDA DEL NUEVO GOBIERNO**
 
-# ÚLTIMO MOMENTO: Gaza, Irán y el servicio militar, la carpeta que recibe Eisenkot antes de jurar
+# Gaza, Irán y el servicio militar, la carpeta que recibe Eisenkot antes de jurar
 
 **Gadi Eisenkot anunció un gobierno que todavía debe ser votado y jurar para reemplazar a Benjamin Netanyahu. Qué prometió sobre Gaza, Líbano, Irán, Cisjordania, la reforma judicial y el reclutamiento de ultraortodoxos, qué se conoce de los acuerdos y qué sigue siendo una promesa de campaña.**
 

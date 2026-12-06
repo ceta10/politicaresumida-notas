@@ -1,6 +1,6 @@
 **ISRAEL · PERFIL DE GADI EISENKOT**
 
-# ÚLTIMO MOMENTO: Quién es Gadi Eisenkot, el exjefe del Ejército que anunció su gobierno y espera el voto para desplazar a Netanyahu
+# Quién es Gadi Eisenkot, el exjefe del Ejército que anunció su gobierno y espera el voto para desplazar a Netanyahu
 
 **Hijo de inmigrantes marroquíes, criado lejos del poder y con 41 años de uniforme, Gadi Eisenkot anunció que tiene armado un gobierno y espera el voto del Parlamento. Llega con un partido de poco más de un año, apoyos frágiles y promesas que ya tuvo que matizar para lograrlo.**
 

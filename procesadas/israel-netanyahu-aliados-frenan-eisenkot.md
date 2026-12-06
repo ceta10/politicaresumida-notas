@@ -1,6 +1,6 @@
 **ISRAEL · LA OPOSICIÓN A EISENKOT**
 
-# ÚLTIMO MOMENTO: Netanyahu y sus aliados, con 46 bancas, salen a frenar el gobierno anunciado por Eisenkot
+# Netanyahu y sus aliados, con 46 bancas, salen a frenar el gobierno anunciado por Eisenkot
 
 **El Likud, el partido de derecha de Benjamin Netanyahu, y sus socios ultraortodoxos y de extrema derecha acusan al gobierno anunciado de depender de "enemigos del Estado" y presionan a los diputados indecisos antes del voto en el Parlamento. Las encuestas muestran un país partido.**
 
