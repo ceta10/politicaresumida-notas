@@ -42,7 +42,7 @@ Eisenkot lo llamó "gobierno de emergencia". Según Ynet, su bloque minoritario 
 
 *Las 120 bancas del Parlamento israelí, con las posiciones anunciadas al 6 de diciembre.*
 
-Gráfico: Política Resumida
+Crédito: Gráfico: Política Resumida
 
 ## Gobiernos de rotación
 

@@ -47,7 +47,7 @@ Netanyahu y sus aliados suman 46 escaños, según Reuters. **Judaísmo Unido de 
 
 *Las 120 bancas del Parlamento israelí, con las posiciones anunciadas al 6 de diciembre.*
 
-Gráfico: Política Resumida
+Crédito: Gráfico: Política Resumida
 
 ## Rechazo de la derecha y dudas propias
 
