@@ -1,45 +1,53 @@
 **ECUADOR · OPOSICIÓN**
 
-# La Fiscalía pide prolongar la suspensión del partido de Correa, que teme su desaparición legal
+# Un juez electoral extiende por 15 meses la suspensión de Revolución Ciudadana, que podría durar hasta marzo de 2028
 
-**A dos días de cumplirse los nueve meses de la medida que impidió a Revolución Ciudadana, la principal fuerza opositora, competir con su nombre en las elecciones locales, la Fiscalía pidió extenderla. Está en juego si el partido del expresidente Rafael Correa conserva su registro o queda fuera del sistema.**
+**Joaquín Viteri accedió al pedido de la Fiscalía por la investigación previa conocida como Caja Chica y rechazó el escrito del partido del expresidente Rafael Correa, que pedía darla por vencida. Se alcanza el máximo legal de 24 meses, salvo que la Fiscalía retire el pedido o la investigación concluya.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-suspension-revolucion-ciudadana/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/ecuador-suspension-revolucion-ciudadana/01.jpg)
 
-*Rafael Correa, expresidente de Ecuador y líder de la Revolución Ciudadana, en una foto de marzo de 2023.*
+*Cierre de campaña de Revolución Ciudadana en Cuenca, el 8 de abril de 2025, con Luisa González como candidata presidencial.*
 
-Foto: Ministerio de Cultura de la Nación / Wikimedia Commons (CC BY-SA 2.0)
+Foto: Martin.Vasco593 / Wikimedia Commons (CC BY 4.0)
 
-La Fiscalía General de Ecuador pidió el viernes 4 de diciembre al Tribunal Contencioso Electoral, la máxima instancia judicial en materia electoral, que mantenga la suspensión de Revolución Ciudadana, el partido de izquierda fundado en torno al expresidente Rafael Correa (2007-2017) y principal fuerza de oposición al gobierno de Daniel Noboa, presidente desde 2023 y líder del partido de derecha Acción Democrática Nacional. La solicitud llegó dos días antes de que la medida, dictada el 6 de marzo, cumpliera los nueve meses fijados, el domingo 6 de diciembre, según los portales Primicias y La República.
+Joaquín Viteri Llanga, juez del Tribunal Contencioso Electoral (TCE), dispuso la tarde del sábado 5 de diciembre extender por quince meses más la suspensión provisional de Revolución Ciudadana (RC, lista 5) en el registro de organizaciones políticas del Consejo Nacional Electoral (CNE), según El Universo, Primicias y Ecuavisa. RC es el partido de izquierda fundado en torno al expresidente Rafael Correa (2007-2017) y la principal fuerza opositora al presidente Daniel Noboa, líder del partido de centroderecha Acción Democrática Nacional (ADN). Noboa fue reelegido en abril de 2025 ante Luisa González, candidata presidencial de RC, por 55,63 % a 44,37 % de los votos válidos, según el CNE.
 
-El oficio fue enviado por el fiscal general encargado, Carlos Alarcón, según Primicias, El Diario y la revista Vistazo. La Fiscalía no precisó por cuánto tiempo pide prolongar la suspensión, coinciden los medios. Ese mismo viernes, Revolución Ciudadana presentó su propio escrito para pedir que se levante la medida y recuperar sus derechos de participación electoral, según confirmó su presidenta, Gabriela Rivadeneira, a la agencia EFE, en declaraciones recogidas por el diario El Comercio.
+El auto es de un juez y no del Pleno; esta redacción no tuvo el texto y las citas son de los medios que lo reproducen.
+
+## Cómo se cuenta el plazo
+
+La suspensión inicial fue por nueve meses. Empezaron a correr el 11 de marzo de 2026, cuando el CNE informó que había aplicado la medida, y vencían el 10 de diciembre, según El Universo, Primicias y Ecuavisa. Los quince meses nuevos se cuentan desde ese vencimiento. Así se llega al máximo de 24 meses que permite el artículo 374 del Código de la Democracia, y la medida podría durar hasta marzo de 2028 si no se levanta antes, según Ecuavisa.
+
+## Qué pidió la Fiscalía y qué resolvió el juez
+
+Lo pidió la Fiscalía General del Estado, que dirige de forma encargada Carlos Alarcón. En un oficio, informó que la investigación previa por presunta delincuencia organizada con fines de lavado de activos sigue en curso y bajo reserva, y que «no se han cumplido las circunstancias establecidas para su levantamiento», según El Universo. Primicias data el oficio el 4 de diciembre; Ecuavisa, el 3.
+
+Un día antes del fallo, la presidenta de RC, Gabriela Rivadeneira, presentó un escrito para que el juez no revisara la medida, la diera por «vencida y concluida» y el CNE la levantara, según El Universo y Ecuavisa. Viteri lo rechazó: «No concurren las circunstancias previstas en el auto de admisión de 06 de marzo de 2026 para el levantamiento de la medida, toda vez que la investigación fiscal continúa en curso», escribió, según Ecuavisa. Aclaró también: «La medida se concibió como temporal, instrumental y revisable, sin que ello implique pronunciamiento sobre el delito investigado», según el mismo medio.
+
+La suspensión se levantará si la Fiscalía retira su pedido o si la investigación concluye, se archiva o cesa. Mientras tanto, deberá informar cada 30 días. El CNE tiene tres días desde la notificación para informar al TCE sobre el cumplimiento de la disposición, según Ecuavisa.
 
 ## El caso Caja Chica
 
-La suspensión se dictó en el marco de la investigación conocida como Caja Chica, abierta por presunta delincuencia organizada con fines de lavado de activos. La Fiscalía indaga una supuesta financiación irregular, con dinero que, según la Fiscalía, procedía de Venezuela, de la campaña presidencial de 2023 de Luisa González y Andrés Arauz, los candidatos correístas en aquellas elecciones anticipadas. Entre enero y febrero de 2026 hubo allanamientos en viviendas de militantes y en la sede del partido en Quito, según Primicias y El Diario.
+La Fiscalía indaga una presunta financiación irregular, con dinero que habría llegado desde Venezuela, de la campaña presidencial de 2023 de Luisa González y Andrés Arauz, candidata a presidenta y candidato a vicepresidente por RC. Entre los notificados figuran los dos excandidatos, el propio Correa y varios exministros de su gobierno, según El Universo. La investigación sigue en fase previa y bajo reserva, sin acusación formal.
 
-Entre los investigados figuran los dos excandidatos, el propio Correa, el asambleísta correísta Patricio Chávez y varios exministros. Casi nueve meses después, el caso sigue en investigación previa, sin cargos conocidos y bajo reserva, sin noticias públicas relevantes desde el 29 de mayo, cuando el tribunal electoral rechazó un pedido del correísmo para levantar ese secreto, según Primicias. En julio, la Corte Constitucional rechazó un recurso del partido y mantuvo la suspensión, según El Diario.
+Según Ecuavisa, la sede del partido fue allanada el 28 de febrero, el juez admitió la denuncia el 6 de marzo, Viteri negó en mayo levantar la reserva y la Corte Constitucional rechazó en julio un recurso del movimiento.
 
-En su providencia de marzo, el juez electoral Joaquín Viteri estableció que la medida «podrá ser revisada sin exceder el plazo máximo de veinticuatro meses», el límite que fija la ley electoral, y ordenó a la Fiscalía informar sobre el estado de la investigación cada 30 días, de acuerdo con el texto citado por Primicias y El Diario. Será ese mismo juez quien deba analizar ahora el pedido de la Fiscalía, según Vistazo; hasta el 5 de diciembre no se conocía su decisión.
+González está en prisión preventiva por otro expediente, el caso Laberinto, que investiga el presunto lavado de activos en la financiación de la misma campaña, según El Universo y Ecuavisa. No está presa por Caja Chica.
 
-## El efecto en las urnas
+## La voz de Revolución Ciudadana
 
-La consecuencia más visible de la suspensión fue que Revolución Ciudadana no pudo presentarse con su número, su nombre y sus colores en las elecciones locales del 29 de noviembre. Sus militantes tuvieron que buscar el respaldo de otras formaciones: el Partido Socialista Ecuatoriano, Unidad Popular y el movimiento indígena Pachakutik, todos de izquierda, y Sociedad Patriótica, fundada por el expresidente Lucio Gutiérrez, de corte populista, según Primicias.
+Correa reaccionó en X: «Suspenden por quince meses más a la Revolución Ciudadana. ¿A alguien le puede quedar duda de que vivimos en dictadura? Todo es trampa, arbitrariedad, corrupción», escribió, según la agencia EFE. Rivadeneira había dicho que, si se extendía la medida, el partido agotaría las apelaciones nacionales y acudiría a la Organización de los Estados Americanos, a la Comisión Interamericana de Derechos Humanos y al Comité de Derechos Humanos de Naciones Unidas, según El Comercio.
 
-Con esas alianzas, los candidatos correístas ganaron 43 alcaldías y tres prefecturas, según Primicias; otros recuentos van de 42 a 45, y todos son preliminares. Entre ellas están la alcaldía de Quito, donde fue reelegido Pabel Muñoz, y las de Cuenca y Manta. En Guayaquil, la ciudad más poblada, el correísmo reclama la revisión de unas 1.300 actas en un conteo preliminar en el que la candidata oficialista lidera por menos de 4.000 votos. El partido de Noboa logró siete de las 23 prefecturas.
+## El efecto en las urnas y el temor a la cancelación
 
-## El temor a la cancelación
+La suspensión impidió a RC presentarse con su número y sus siglas en las elecciones locales del 29 de noviembre de 2026. Sus candidatos participaron con otras organizaciones, como el Partido Socialista Ecuatoriano y Unidad Popular, ambos de izquierda; Pachakutik, el movimiento indígena de izquierda; y Sociedad Patriótica, de corte populista, según Primicias. Con esas alianzas ganaron más de 40 alcaldías —43, según Primicias; El País habló de 45—, entre ellas la de Quito, donde fue reelegido el alcalde Pabel Muñoz, de Revolución Ciudadana, según El Comercio.
 
-El problema de fondo para el correísmo es otro. Una reforma aprobada en 2025 por la Asamblea Nacional, con votos del propio movimiento, exige a las organizaciones políticas obtener al menos el 5 % de los votos válidos en una elección para conservar su existencia legal. Como los votos logrados por los correístas fueron para otras siglas, no pueden adjudicarse a Revolución Ciudadana, explican Primicias y El Diario.
+Una reforma de 2025 exige el 5 % de los votos válidos en una elección para que un partido conserve su existencia legal. Esos votos, al ir a otras siglas, no se adjudican a RC, explicaron Primicias y El Diario. El abogado del partido, Gabriel Rivera, sostiene que ese umbral no puede exigirse a una organización que no participó por fuerza mayor, y dijo a EFE que no hay avances en la investigación. El CNE dijo a Primicias que medir ese desempeño corresponderá a su pleno, en su momento.
 
-El abogado del partido, Gabriel Rivera, sostiene que ese umbral no puede exigirse a una organización que no participó por fuerza mayor y no por voluntad propia. A su juicio, la suspensión perseguía dos objetivos: impedir que el movimiento compitiera en las elecciones locales, algo que ya ocurrió, y eliminarlo después del registro de organizaciones políticas. Rivera aseguró a EFE que no existe ningún avance en la investigación y afirmó que la Fiscalía no ha justificado la prórroga.
+## Dos lecturas opuestas
 
-El Consejo Nacional Electoral, consultado por Primicias, respondió que cualquier decisión sobre si cabe medir el desempeño del correísmo con los resultados de estas elecciones corresponderá a su pleno, en su momento.
+Tras las elecciones, el presidente Noboa presentó la jornada como prueba de que Ecuador vive en una democracia plena, mientras que el analista Oswaldo Moreno consideró que el proceso estuvo marcado por la proscripción de la principal fuerza opositora, según El País.
 
-Rivadeneira calificó de ilegal la suspensión, aseguró que el partido no ha sido notificado de su vinculación a un proceso judicial y advirtió del riesgo de una prórroga o incluso de la cancelación de la organización, según El Comercio. Si el tribunal extiende la medida, anunció que el partido agotará las apelaciones nacionales y acudirá a la Organización de los Estados Americanos, a la Comisión Interamericana de Derechos Humanos y al Comité de Derechos Humanos de Naciones Unidas.
+## Qué viene
 
-## Un contexto judicial cargado
-
-El pedido se suma a otros procesos que afectan a dirigentes correístas. Luisa González permanece en prisión preventiva en Riobamba desde finales de octubre por el caso Laberinto, que investiga un presunto lavado de activos en la financiación de su campaña, y el alcalde de Guayaquil, Aquiles Álvarez, está detenido desde febrero por otras causas. Las lecturas sobre ese clima son opuestas. Tras las elecciones, Noboa presentó la jornada como prueba de que Ecuador vive en una democracia plena, mientras que el analista Oswaldo Moreno consideró que el proceso estuvo marcado por la proscripción de la principal fuerza opositora, según recogió el diario español El País.
-
-La decisión del juez Viteri, y después la del Consejo Nacional Electoral sobre el umbral de votos, determinará si la principal fuerza opositora de Ecuador llega como partido a las próximas elecciones generales.
+Siguen los informes de la Fiscalía cada 30 días y la decisión del CNE sobre el umbral del 5 %, de la que depende si RC llega como partido a las próximas generales.
