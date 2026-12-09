@@ -1,53 +1,51 @@
 **MÉXICO · CRIMEN Y POLÍTICA**
 
-# Detienen a una alcaldesa del partido gobernante y la ofensiva contra autoridades locales presuntamente ligadas al crimen suma 138 detenidos
+# Vinculan a proceso a la alcaldesa morenista de Valle de Bravo por extorsión agravada y seguirá presa, en una ofensiva que suma 138 detenidos
 
-**La detención de cuatro alcaldes del Estado de México, entre ellos una de Morena, el partido de centroizquierda a izquierda de la presidenta Sheinbaum, eleva a 138 los servidores públicos detenidos por presuntos vínculos con el crimen, seis meses antes de las elecciones legislativas del 6 de junio de 2027.**
+**Un juez de control vinculó a proceso a Michelle Núñez, de Morena, tras más de 11 horas de audiencia, y mantuvo su prisión preventiva. Según Milenio, hay tres meses de investigación complementaria. Ella conserva la presunción de inocencia y enfrenta otro expediente, distinto, por secuestro exprés.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/mexico-operacion-enjambre-alcaldesa-morena/02.jpg)
 
-*Omar García Harfuch, secretario de Seguridad y Protección Ciudadana, durante una conferencia de prensa en enero de 2026.*
+*Claudia Sheinbaum y Omar García Harfuch, que encabezan la ofensiva, en enero de 2026.*
 
 Foto: Eneas De Troya / Wikimedia Commons (CC BY 4.0)
 
-Fuerzas federales y la Fiscalía del Estado de México detuvieron esta semana a 28 funcionarios y exfuncionarios, entre ellos cuatro alcaldes en funciones, en la fase más reciente de la Operación Enjambre, la ofensiva contra autoridades locales sospechadas de proteger o colaborar con grupos criminales. El 3 de diciembre, Omar García Harfuch, secretario de Seguridad y Protección Ciudadana del gobierno de Sheinbaum, informó de 13 capturas hechas entre el 2 y el 3 de diciembre, por extorsión, secuestro y abuso de autoridad. Harfuch se afilió a Morena en septiembre de 2023, según Infobae y Milenio; no se verificó si permanece afiliado. Según Excélsior, con datos de la Secretaría de Seguridad, y el portal Rotativo, la cifra subió después a 28: 13 ya están en penales estatales y 15 esperan traslado. Todos conservan la presunción de inocencia.
+Un juez de control del Poder Judicial del Estado de México vinculó a proceso a Michelle Núñez Ponce, presidenta municipal de Valle de Bravo por Morena —el partido gobernante, de centroizquierda a izquierda y discurso nacionalista—, por extorsión agravada contra un comerciante, dueño de una tlapalería, según Milenio, N+ e Infobae. La audiencia duró más de 11 horas. Los primeros reportes se publicaron en la madrugada del miércoles 9 de diciembre, hora de Ciudad de México. La vinculación a proceso no es una condena: significa que el juez halló indicios suficientes para continuar el caso. Núñez es imputada y conserva la presunción de inocencia.
 
-El 4 de diciembre, la presidenta, de Morena —el partido gobernante, de centroizquierda a izquierda y discurso nacionalista—, presentó el balance desde el inicio del operativo, el 22 de noviembre de 2024: "138 servidores y ex servidores públicos detenidos", según citaron Expansión y Excélsior. El último corte oficial, del 8 de septiembre, hablaba de 111.
+## Qué se resolvió
 
-## El caso de Valle de Bravo
+Según Infobae, el juez le ratificó la prisión preventiva oficiosa, y N+ informó que seguirá en el penal de Santiaguito, en Almoloya de Juárez. Esa medida se aplica de forma automática a ese delito y no implica un juicio sobre su culpabilidad. Según Milenio, la autoridad judicial fijó tres meses de investigación complementaria, a petición del Ministerio Público, con vencimiento el 4 de marzo de 2027: es el plazo en que la Fiscalía puede seguir reuniendo pruebas.
 
-La detención más resonante fue la de Michelle Núñez Ponce, alcaldesa de Valle de Bravo por Morena, elegida en 2021 y reelegida en 2024, que conserva la presunción de inocencia. El municipio es un destino de descanso de las élites de la capital, según El País.
+La defensa, encabezada por el abogado Jesús Bastida Blanquel, intentó desvirtuar la imputación. Milenio cuenta tres testigos, entre ellos el chofer de la alcaldesa, y cuatro peritos; N+ habla de siete testigos y afirma que sus argumentos «no prosperaron». Según Infobae, funcionarios municipales declararon que Núñez estaba en actos oficiales en las fechas que la Fiscalía señala para los cobros.
 
-La detención llegó un día después de que el diario británico Financial Times publicara una investigación sobre el control que, según testimonios de vecinos y empresarios, ejerce sobre la economía local La Nueva Familia Michoacana, organización criminal que opera en la zona limítrofe con Michoacán y Guerrero. Núñez había calificado ese reportaje de difamatorio en sus redes sociales.
+La acusación, según lo expuesto por la Fiscalía del Estado de México en audiencia y recogido por Infobae, sostiene que el 6 de agosto la alcaldesa citó al comerciante en el palacio municipal, ante policías, y le exigió 2.000 pesos quincenales y el 20 % de sus ventas de cable bajo amenaza de cierre. La denuncia formal es del 30 de noviembre, tras la agresión a un trabajador del negocio. Es la versión de la acusación.
 
-El 4 de diciembre, un juez le dictó prisión preventiva oficiosa por extorsión agravada, y seguirá en el penal de Santiaguito, en Almoloya de Juárez. Esa medida cautelar se aplica de forma automática a ese delito y no implica un juicio sobre su culpabilidad. En la audiencia, según Excélsior, un comerciante relató que en una reunión en el ayuntamiento se impuso a los dueños de ferreterías una cuota quincenal y un porcentaje de sus ganancias, y que después recibió amenazas de presuntos integrantes del grupo criminal. Es la versión de la acusación.
+## El camino hasta el fallo
 
-Núñez se reservó su derecho a declarar, informaron El Universal y El Monitor del Estado de México. Su abogado, Jesús Bastida Blanquel, dijo que respeta la decisión del juez pero no la comparte, que confía en el debido proceso y que analiza apelar la prisión preventiva, según Milenio y Meganoticias. La defensa pidió además ampliar el plazo constitucional para reunir pruebas.
+Núñez fue detenida el 2 de diciembre, un día después de que el Financial Times publicara una investigación sobre el control que, según vecinos y empresarios, ejerce sobre la economía local La Nueva Familia Michoacana, organización criminal de la zona limítrofe con Michoacán y Guerrero. Núñez calificó ese reportaje de difamatorio.
 
-La Silla Rota y Excélsior recordaron además que la Auditoría Superior de la Federación, el órgano del Congreso que fiscaliza el gasto público, había denunciado penalmente en junio a la administración de Núñez por un presunto daño al erario de unos 40,7 millones de pesos. La secretaria del ayuntamiento, Velia Rebeca Reyes Estrada, asumió como alcaldesa interina.
+El viernes 4 de diciembre, tras la audiencia inicial, un juez de control le dictó la prisión preventiva; la defensa pidió duplicar a 144 horas el plazo para resolver la vinculación, según Infobae. El lunes 7 la diligencia se suspendió porque la defensa alegó que un perito psicólogo no tenía acceso completo a la carpeta de investigación, y se reanudó el martes 8, según Infobae. Según El Universal, el juez dio a la Fiscalía 12 horas más para entregar documentos que pidió la defensa.
 
-## Alcaldes de distintos colores
+Excélsior y La Silla Rota recordaron que la Auditoría Superior de la Federación, órgano del Congreso que fiscaliza el gasto, denunció en junio a su administración por un presunto daño al erario de unos 40,7 millones de pesos, otro asunto aparte.
 
-Los otros tres alcaldes detenidos, que también conservan la presunción de inocencia, llegaron al cargo por distintas vías, según Infobae. Raziel Eugenio Chavarría, de Jilotzingo, y Carlos Rogel Guadarrama, de Villa Guerrero, militan en el Partido Verde Ecologista de México, de discurso ecologista, ubicado en la centroizquierda y aliado de Morena. Jesús Mercado Escobar, de Texcaltitlán, ganó en 2024 con la coalición opositora del Partido Acción Nacional, de derecha y tradición democristiana, el Partido Revolucionario Institucional —que hoy se ubica entre el centro y la centroderecha— y el Partido de la Revolución Democrática, y se pasó a Morena en septiembre de 2026. El exalcalde detenido, Roberto Cabañas Poblete, de Malinalco, gobernó entre 2019 y 2021 por el Partido de la Revolución Democrática, una fuerza de centroizquierda que perdió su registro nacional en 2024.
+## Un expediente distinto
 
-Los recuentos de alcaldes difieren y las fuentes no explican por qué. Según Expansión, Sheinbaum habló de 26 alcaldes en funciones y 11 exalcaldes detenidos. Excélsior, con la lista de la Secretaría de Seguridad, cuenta 27 en funciones en siete estados. Infobae, con su propia lista, registra 19.
+Núñez enfrenta además una segunda causa, independiente, por secuestro exprés con fines de extorsión. La Fiscalía General de Justicia del Estado de México cumplimentó esa orden de aprehensión el lunes 7, y según Infobae el juez impuso también prisión preventiva oficiosa. Su vinculación a proceso en ese expediente se resolverá el viernes 11 de diciembre, según Infobae y El Universal.
 
 ## Las reacciones
 
-Sheinbaum dijo que recibió personalmente denuncias de empresarios afectados por la extorsión en Valle de Bravo y que las presentó ante el Gabinete de Seguridad. Negó que exista un área del Gobierno dedicada a investigar a políticos: "No es un asunto de voluntad, es un asunto de la investigación que realiza la Fiscalía General de la República", afirmó, según Milenio y Expansión. También sostuvo que ningún partido puede servir de paraguas para delinquir, según La Razón y El Independiente.
+Hasta la madrugada del miércoles 9 de diciembre, hora de Ciudad de México, no se conocían reacciones posteriores al fallo de la defensa, de la Fiscalía del Estado de México, de Morena ni de la oposición. Lo que sigue son posturas anteriores, de los días de la detención.
 
-La presidenta nacional de Morena, Ariadna Montiel, pidió el 3 de diciembre a la comisión interna de ética del partido que inicie la expulsión de Núñez, a la que acusó de traicionar los principios del movimiento. El coordinador de los diputados de Morena, Ricardo Monreal, llamó en cambio a respetar la presunción de inocencia y el debido proceso, según Excélsior.
+La defensa dijo el 4 de diciembre que respeta la decisión de imponer la prisión preventiva pero no la comparte, y que usará los medios de impugnación, según Milenio. La presidenta Claudia Sheinbaum, de Morena, dijo que recibió personalmente denuncias de empresarios afectados por la extorsión en Valle de Bravo y las presentó ante el Gabinete de Seguridad, según Milenio y Expansión. También sostuvo que ningún partido puede servir de paraguas para delinquir.
 
-Desde la oposición, el Partido Acción Nacional del Estado de México exigió investigar quién protegió a estas redes, según Excélsior.
+La presidenta nacional de Morena, Ariadna Montiel, pidió el 3 de diciembre a la Comisión Nacional de Honestidad y Justicia, el órgano disciplinario del partido, que inicie la expulsión de Núñez, a la que acusó de traicionar los principios del movimiento. El coordinador de los diputados de Morena, Ricardo Monreal, llamó en cambio a respetar la presunción de inocencia, según Excélsior. Desde la oposición, el Partido Acción Nacional del Estado de México, de derecha, exigió investigar quién protegió a estas redes, según Excélsior.
 
-El embajador de Estados Unidos, Ronald Johnson, dijo que las detenciones son solo un paso, según Excélsior.
+## El contexto
 
-## El trasfondo
+La Operación Enjambre es la ofensiva contra autoridades locales sospechadas de proteger o colaborar con grupos criminales. El 4 de diciembre la presidenta presentó el balance desde noviembre de 2024: «138 servidores y ex servidores públicos detenidos», según Expansión y Excélsior. La última fase sumó 28 detenidos, entre ellos cuatro alcaldes en funciones, según Excélsior y Rotativo.
 
-Para El País, el operativo, conducido casi en exclusiva por García Harfuch, envía una señal de firmeza a Washington en plena negociación de un acuerdo comercial paralelo al tratado comercial de América del Norte. Es una lectura de ese diario; el gobierno atribuye las detenciones a denuncias ciudadanas.
-
-El mismo medio recuerda que la extorsión creció casi un 30 % desde 2019, según cifras oficiales.
+Los otros tres alcaldes, que también conservan la presunción de inocencia, son Raziel Eugenio Chavarría, de Jilotzingo, y Carlos Rogel Guadarrama, de Villa Guerrero, del Partido Verde Ecologista de México, de centroizquierda y aliado de Morena, y Jesús Mercado Escobar, de Texcaltitlán, elegido en 2024 por la coalición opositora del Partido Acción Nacional (derecha), el Partido Revolucionario Institucional (centro a centroderecha) y el Partido de la Revolución Democrática (centroizquierda), que se pasó a Morena en septiembre de 2026, según Infobae.
 
 ## Qué sigue
 
-El lunes 7 de diciembre a las 9:00 (hora de Ciudad de México), un juez decidirá si vincula a proceso a Núñez. García Harfuch advirtió que las investigaciones continúan. Todas las personas detenidas conservan la presunción de inocencia hasta que exista una sentencia.
+Corre el plazo de investigación complementaria, que vence el 4 de marzo de 2027, según Milenio. El viernes 11 se define la vinculación en la causa por secuestro exprés, y la defensa había anunciado que impugnará la prisión preventiva. Todas las personas detenidas conservan la presunción de inocencia hasta que exista una sentencia.
