@@ -30,6 +30,12 @@ Las proyecciones de la prensa israelí ya contaban con la posibilidad de que Ben
 
 Con los datos de los medios, la aritmética es esta. El bloque de Eisenkot tiene 47 bancas; descontadas la de Elyasaf Peretz, diputado de Yashar que anunció su voto en contra, y la de Sharon Sharabi, de Israel Beitenu (derecha laica), que según The Times of Israel se abstendría, quedan 45. Se suman cinco de los siete diputados de Judaísmo Unido de la Torá y los ocho de Ra'am, partido islamista conservador que, según su líder Mansour Abbas a Ynet, votará a favor sin entrar al gobierno. Eso da 58. En contra están los 46 del bloque de Netanyahu, Peretz, Eliakim Stark, de Judaísmo Unido de la Torá, y ahora Bennett: 49, o 50 si también vota en contra Meir Porush, el otro diputado ultraortodoxo que no firmó el acuerdo. La Lista Conjunta, con 11 bancas, tiende a abstenerse, según su presidente Yousef Jabareen, y decidirá hoy. Es una cuenta propia con datos de la prensa; el resultado real dependerá de los votos de la sesión.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-bennett-voto-en-contra-gabinete-seguridad-eisenkot/02.jpg)
+
+*Foto de archivo de junio de 2026: Gadi Eisenkot, jefe del partido Yashar, que busca formar gobierno en Israel.*
+
+Foto: Yahav Trudler (Yahav Studio) / Wikimedia Commons (CC BY-SA 3.0).
+
 Sobre Porush hay versiones distintas. El Jerusalem Post informó hoy que seguía esperando la decisión de sus rabinos. El canal 14 dijo de madrugada que sus rabinos le ordenaron votar en contra; Haaretz, en su cobertura de este jueves, menciona a Stark y a Peretz como los dos que votarán en contra, sin dar a Porush por decidido.
 
 El Post planteó otra lectura: un "no" de Porush dejaría al gobierno con una mayoría judía "extremadamente estrecha", o sin ella si otro diputado se ausenta o se abstiene. Ese cálculo es del Post; la ley exige solo más votos a favor que en contra.

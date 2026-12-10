@@ -36,6 +36,12 @@ El 24 de noviembre, Lustemberg fue interpelada, es decir, convocada a la Cámara
 
 Casaretto sostiene que la ministra debió renunciar tras no conseguir respaldo parlamentario en la interpelación, y que su actuación «reabrió la herida de la familia Barrera» y «metió al presidente» en un tema que debía resolver ella. En la Asamblea General afirmó, según la diaria, que «falta la censura política porque la censura social ya está». En Diputados la acusó de «mentirle al Parlamento» al decir que la rebaja se apoyaba en casos similares, según recogió Montevideo Portal.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-parlamento-empata-65-censura-ministra-lustemberg/02.jpg)
+
+*Foto de archivo del 24 de noviembre de 2026: la ministra de Salud Pública, Cristina Lustemberg, durante su interpelación en el Parlamento.*
+
+Foto: Departamento de Fotografía del Parlamento del Uruguay / Wikimedia Commons (CC BY 2.0).
+
 Tras la votación, la bancada de la Coalición Republicana, con diputados y senadores, emitió una declaración. En ella sostiene que «la revocación de una resolución administrativa no extingue la responsabilidad política de quien la adoptó» y que la falta de respaldo parlamentario «constituye grave perjuicio» para el desempeño de la ministra, según citó El Observador. Casaretto aseguró a Búsqueda que seguirán «machacando» con el tema.
 
 **La defensa del oficialismo**

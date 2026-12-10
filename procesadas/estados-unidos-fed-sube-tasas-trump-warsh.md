@@ -36,6 +36,12 @@ Según CNBC, el Nasdaq, el índice de acciones tecnológicas, cayó cerca de 1% 
 
 El domingo 6 de diciembre, Trump escribió en su red social Truth Social: "No necesitamos un recorte pequeño, necesitamos uno gigante". En el mismo mensaje afirmó que "no hay inflación real, hay deflación", según NBC News. NBC contrastó esa frase con los datos: los precios al consumidor subieron 0,6% en septiembre y 0,4% en octubre, ambos respecto del mes anterior.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-fed-sube-tasas-trump-warsh/02.jpg)
+
+*Foto de archivo del 22 de mayo de 2026, en la Casa Blanca: Kevin Warsh jura como presidente de la Reserva Federal ante el juez Clarence Thomas.*
+
+Foto: Daniel Torok / Casa Blanca / Wikimedia Commons (dominio público).
+
 El martes 8, Trump publicó otro mensaje dirigido a los "miembros de la Junta de la Reserva Federal". CNBC informó, citando a dos personas con conocimiento del correo que no se identificaron, que Natalie Harp, asistente de Trump, había enviado ese mismo texto a los gobernadores el fin de semana. Un funcionario de la Casa Blanca, que pidió no ser identificado, dijo a CNBC que "la Fed es totalmente política" y que "deberían conocer los hechos". No hay una ley que prohíba el contacto entre el presidente y la Fed, pero históricamente es poco frecuente, señaló la cadena.
 
 Tras la decisión, Trump escribió que la Reserva Federal "está haciendo todo lo posible para matar la economía potencialmente más grande de la historia de Estados Unidos" y que debería bajar las tasas para reducir los intereses de la deuda pública, según Fox Business. NBC señaló que la deuda ronda los 40 millones de millones de dólares y que especialistas dudan de cuánto ayudaría un recorte a bajar las tasas de los bonos del Estado. En el mensaje del domingo no mencionó a Warsh; NBC agregó que el presidente suele evitar nombrarlo cuando critica a la Fed.

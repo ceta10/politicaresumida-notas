@@ -34,6 +34,12 @@ Thune quería reunir en un solo vehículo legislativo la financiación provisori
 
 El obstáculo fue Irán. Los demócratas condicionaron su apoyo a una cláusula que prohíba usar fondos para operaciones militares ofensivas contra ese país, con excepciones para la defensa y la evacuación de estadounidenses. La impulsa la senadora Tammy Duckworth (demócrata, centroizquierda, por Illinois), quien lideró la negociación por su bancada. Otro punto de fricción es el bloqueo naval a puertos iraníes: según el New York Post, el borrador de Duckworth lo considera una operación ofensiva, lo que le quitaría fondos. Roll Call y The Hill informaron además de diferencias sobre cuánto dinero de emergencia darle al Pentágono y si debía acompañarse con aumentos para programas civiles.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-senado-financiamiento-cierre-gobierno-iran/02.jpg)
+
+*Foto de archivo del 24 de febrero de 2026: Mike Johnson, presidente de la Cámara de Representantes, junto al mazo de George Washington.*
+
+Foto: Oficina del presidente de la Cámara de Representantes / Wikimedia Commons (dominio público).
+
 Duckworth había hablado el martes por la noche de un «acuerdo tentativo» con la Casa Blanca. El miércoles dijo que la administración no había vuelto a comunicarse: «Dijeron que se sentarían con nosotros y repasarían punto por punto, y que harían un acuerdo escrito. Y todavía no volvieron», declaró, según Roll Call. El secretario de Estado, Marco Rubio (republicano, conservador), dijo a periodistas que no cree que la Casa Blanca apoye un texto que limite «la obligación constitucional» del presidente de defender al país, y agregó: «Muchas veces, la manera de defenderse de una amenaza es anticiparse».
 
 Esa noche, Trump escribió en su red Truth Social: «Estamos en proceso de ganar la guerra con Irán y los demócratas exigen que traigamos de vuelta a las tropas y abandonemos. Pero no podemos hacerlo, porque Irán nunca puede tener un arma nuclear, ¡y no la tendrá!». La Casa Blanca no respondió a la consulta de Politico sobre el estado de las conversaciones.

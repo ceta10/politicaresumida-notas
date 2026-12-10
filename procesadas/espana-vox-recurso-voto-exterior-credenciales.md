@@ -32,6 +32,12 @@ En A Coruña, según la resolución que recoge El Constitucional, el PP fue la l
 
 La Junta Electoral Central es el organismo superior de la administración electoral. La componen ocho magistrados del Tribunal Supremo y cinco catedráticos propuestos por los partidos con representación en el Congreso. La ley electoral le da un plazo corto: tras oír a las partes durante un máximo de dos días, debe resolver al día siguiente, y las juntas proclaman después a los electos dentro del día siguiente. Fuentes del organismo citadas por EFE prevén resolver los recursos que lleguen entre el viernes 11 y el martes 15 de diciembre. Hasta la madrugada del jueves 10, según La Vanguardia y RTVE, la Junta no se había pronunciado y la reapertura de la oficina del Congreso estaba prevista para las 9:30.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-vox-recurso-voto-exterior-credenciales/02.jpg)
+
+*Foto de archivo del 30 de enero de 2026, en Zagreb: Alberto Núñez Feijóo, presidente del Partido Popular, en la reunión de líderes del Partido Popular Europeo.*
+
+Foto: Partido Popular Europeo / Flickr (CC BY 4.0).
+
 Si Vox quiere seguir, le queda el recurso contencioso-electoral ante la Sala de lo Contencioso-Administrativo del Tribunal Supremo, que debe presentarse en los tres días siguientes a la proclamación. Aun si se probaran irregularidades en alguna mesa, la ley dispone que no hay nueva votación cuando su resultado no altera la atribución de escaños en la circunscripción.
 
 Los diputados tienen hasta el 22 de diciembre para entregar la credencial y sus declaraciones de bienes, actividades e intereses. Las Cortes Generales, el Parlamento formado por el Congreso y el Senado, se constituyen el 23 de diciembre. Los medios consultados coinciden en que el recurso no debería afectar a esa fecha.
@@ -49,4 +55,3 @@ La primera consecuencia es práctica. Una mayoría de juntas tenía paralizada l
 PP y Vox suman 184 de los 350 escaños, ocho por encima de la mayoría absoluta de 176; con los dos de Unión del Pueblo Navarro, aliado regional del PP, suman 186. Para ser presidente del Gobierno, Feijóo necesita ser investido por el Congreso: mayoría absoluta en una primera votación, o más votos a favor que en contra en una segunda, 48 horas después. Según EFE, las conversaciones con Vox se mantienen con discreción. El lunes 14 de diciembre a las 10:00, Feijóo se reunirá en La Moncloa con Pedro Sánchez, presidente del Gobierno en funciones, que dimitió como secretario general del PSOE el 30 de noviembre, para empezar el traspaso de poderes.
 
 Queda abierto qué resolverá la Junta Electoral Central, si Vox llevará el caso al Supremo y qué alcance tendrá la comisión de investigación anunciada por el PP y Vox. Y queda un desacuerdo de fondo sobre la clasificación de Vox. Varios de los principales medios españoles lo llaman ultraderecha o extrema derecha. La politóloga Astrid Barrio, profesora de la Universitat de València, sostuvo el 27 de noviembre en El Periódico que encaja mejor como «derecha radical populista»: acepta la democracia electoral, pero cuestiona algunos principios liberales.
-

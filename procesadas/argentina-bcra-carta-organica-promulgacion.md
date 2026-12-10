@@ -38,6 +38,12 @@ La Nación contó que en la ceremonia convivieron las banderas de dos agrupacion
 
 El Congreso sancionó la reforma el 26 de noviembre. La Cámara de Diputados aceptó los cambios que había introducido el Senado: votaron a favor 141 de los 257 miembros, nadie en contra y hubo 99 abstenciones, según el acta oficial de la Cámara. Como informó Cadena 3, la oposición se abstuvo en lugar de rechazar para impedir que el oficialismo insistiera con su texto original, que exigía dos tercios para remover a los directores.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-bcra-carta-organica-promulgacion/02.jpg)
+
+*Foto de archivo del 28 de julio de 2025: el presidente Javier Milei, la secretaria general de la Presidencia, Karina Milei, y el ministro de Economía, Luis Caputo.*
+
+Foto: Gobierno argentino (argentina.gob.ar) / Wikimedia Commons (CC BY 4.0).
+
 El Senado había aprobado el proyecto el 24 de septiembre por 46 votos contra 22, con el apoyo de la Unión Cívica Radical (UCR, partido de centro fundado en 1891), del PRO (centroderecha, fundado por el expresidente Mauricio Macri) y de bloques provinciales, según elDiarioAR. A cambio, el oficialismo aceptó que la remoción exija mayoría absoluta, es decir 37 votos, y no los dos tercios previstos en la versión de Diputados.
 
 **Las críticas**

@@ -32,6 +32,12 @@ El 15 de octubre, Mahmood dio a Eritrea un ultimátum: aceptar retornos o perder
 
 La embajada de Eritrea en Londres rechazó esa versión «categóricamente». Dijo que su Gobierno «no acepta el retorno forzoso de sus ciudadanos», acusó al Reino Unido de no mostrar interés en un diálogo «significativo y apropiado» y calificó la amenaza de «un mero ardid político» (en el original, «perfunctory political gimmick»). Añadió que Londres no había emitido «ni una sola visa» a un funcionario eritreo desde 2023. El Ministerio del Interior lo niega: según la BBC, concedió en agosto una exención de control migratorio a un funcionario eritreo. Este jueves, según The Guardian, un funcionario de la embajada dijo no estar al tanto de la medida y no hizo más comentarios.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/reino-unido-suspende-visas-visita-eritreos-mahmood/02.jpg)
+
+*Foto de archivo del 29 de octubre de 2026, en Moscú: el presidente de Eritrea, Isaias Afwerki, saluda al de Guinea Ecuatorial, Teodoro Obiang.*
+
+Foto: Oficina Ejecutiva de la Presidencia de Rusia (kremlin.ru) / Wikimedia Commons (CC BY 4.0).
+
 Mahmood respondió con el comunicado de este jueves: «En octubre le di un ultimátum al Gobierno eritreo: aceptar los retornos o perder el acceso a las visas del Reino Unido. Lo descartaron como un “ardid político”. Hoy demuestra que no era una amenaza vacía, y no dudaré en tomar las medidas necesarias para restaurar el orden y la equidad en nuestro sistema migratorio». Y agregó: «Que esto sirva de advertencia a otros países. Si no aceptan de vuelta a los criminales de su país, o a quienes están aquí ilegalmente, perderán el privilegio de entrar en nuestro país».
 
 **Por qué Eritrea**

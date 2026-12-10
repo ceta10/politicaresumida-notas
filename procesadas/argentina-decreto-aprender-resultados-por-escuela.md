@@ -38,6 +38,12 @@ La Corte sostuvo que identificar escuelas no equivale automáticamente a estigma
 
 El tema no es nuevo. Según Infobae, la primera versión de la Ley Bases, el paquete de reformas con que el Gobierno llegó al Congreso en diciembre de 2023, ya incluía cambiar este artículo. El 2 de noviembre, Pettovello planteó la necesidad de reformarlo en una reunión de Milei con la organización Argentinos por la Educación, según informó el Gobierno.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-decreto-aprender-resultados-por-escuela/02.jpg)
+
+*Foto de archivo del 3 de noviembre de 2025: el presidente Javier Milei encabeza una reunión con su nuevo gabinete.*
+
+Foto: Gobierno argentino (argentina.gob.ar) / Wikimedia Commons (CC BY 4.0).
+
 El decreto invoca además los resultados de Aprender 2025, aplicada a sexto grado de la primaria. Respecto de la última medición comparable, la proporción de alumnos en niveles satisfactorio o avanzado subió 10,5 puntos porcentuales en Lengua y 3,5 en Matemática, según el propio Gobierno. Son cifras oficiales, que coinciden con las que publicó Argentinos por la Educación a partir de los datos de la Secretaría de Educación; el decreto atribuye parte del avance al Plan Nacional de Alfabetización. El texto también admite que «persisten desafíos».
 
 **Los argumentos a favor**

@@ -34,6 +34,12 @@ El martes 8 de diciembre, la Confederación Nacional de Pequeña Minería y Mine
 
 La Superintendencia de Transporte Terrestre (Sutran) informó el miércoles de interrupciones del tránsito en La Libertad, Ica, Ayacucho y Arequipa. En Ayacucho, según El Comercio, pasajeros varados chocaron con mineros que cortaban la ruta Interoceánica. En Lima, entre 200 y 300 manifestantes marcharon por la avenida Abancay y la Policía montó una doble barrera para impedirles llegar al Congreso.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-senado-comision-defensa-reinfo/02.jpg)
+
+*Foto de archivo de agosto de 2026: la presidenta de Perú, Keiko Fujimori, con la banda presidencial.*
+
+Foto: Presidencia de la República del Perú / Wikimedia Commons (CC BY 3.0).
+
 Shinno dijo que de los gremios "lo que buscan es la protección legal" para no ser denunciados por actividades ilícitas. Confemin atribuye a la viceministra de Minas, Mayra Figueroa, presuntos actos de corrupción y pide su renuncia; los reportes periodísticos no muestran pruebas de esa acusación.
 
 **El Senado y el reloj**

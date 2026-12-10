@@ -26,6 +26,12 @@ Lo que se negocia sigue siendo un misterio. Ambos partidos mantienen hermetismo.
 
 El miércoles 9, la Fundación Disenso publicó un editorial que defiende una «coalición bien entendida» y pide al PP «no anteponer el egoísmo de partido al interés nacional», según Europa Press. El texto sostiene que Vox, a diferencia de las alianzas de Sumar y Podemos con el PSOE, «tiene un cuerpo doctrinal propio». elDiario.es lo leyó como una petición de que Vox entre en el Gobierno.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-vox-critica-pacto-ppe-socialistas-bruselas/02.jpg)
+
+*Foto de archivo de enero de 2026: Santiago Abascal, presidente de Vox.*
+
+Foto: Vox España / Wikimedia Commons (CC0).
+
 Vox matizó ese mensaje este jueves. José María Figaredo, portavoz económico del partido, dijo a Telecinco, según La Vanguardia, que el texto es «un análisis teórico» y que «no da por hecho» ni un acuerdo ni un Gobierno. Sobre su presencia en el Ejecutivo dijo que están «dispuestos a todo»: «si hay que formar parte, se forma. Si no hay que formar parte, no se forma». Ainhoa García, portavoz de Vox en la negociación, pidió, según RTVE, que, si finalmente hay coalición, se respete el «peso de cada partido»: «Vox no irrumpe para cambiar caras y asientos, lo hace para cambiar políticas».
 
 Hay un precedente. A lo largo de 2026, el PP pactó con Vox en Extremadura, Aragón, Castilla y León y Andalucía, donde no alcanzó la mayoría absoluta; el último acuerdo, el andaluz, se cerró el 2 de julio. Según RTVE y El País, en las cuatro comunidades dio a Vox puestos en el Gobierno regional, entre ellos una vicepresidencia, y los pactos incluyen el principio de «prioridad nacional». No todos usan esa etiqueta: en una columna de El Periódico del 27 de noviembre, la profesora de Ciencia Política Astrid Barrio sitúa a Vox en la «derecha radical populista», una categoría que, a su juicio, acepta la democracia electoral aunque cuestiona principios liberales.

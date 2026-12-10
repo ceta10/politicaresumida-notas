@@ -37,6 +37,12 @@ Hasta las 12:20 de este jueves en la costa este de Estados Unidos, las búsqueda
 
 En su discurso, el presidente centró el mensaje en la crítica a los demócratas. «Su política ha sido piedad para los despiadados, simpatía para los menos simpáticos e indulgencia sin fin para quienes no han mostrado remordimiento», dijo, según The Washington Times, que también registró que habló de un «impuesto del delito» que pagan las familias que se mudan o viajan más lejos para vivir en zonas seguras.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-trump-orden-pacto-nacional-delito-violento/02.jpg)
+
+*Retrato oficial de 2026 del fiscal general de Estados Unidos, Todd Blanche.*
+
+Foto: Ryan M. Biller / Wikimedia Commons (dominio público).
+
 Trump dijo que el pacto se activaría a pedido de los gobernadores y puso como ejemplo a Illinois, gobernado por un demócrata: «Si el gobernador de Illinois llamara y dijera: "Señor, Chicago está fuera de control. ¿Podría enviar a la gente adecuada?", lo arreglaríamos», afirmó, según NBC News, y agregó que en cinco o seis meses habría «muy poco delito». «Todo lo que tienen que hacer es llamar», dijo. También anunció que pedirá al Congreso fondos para una fuerza de tareas federal de seguridad pública en 25 grandes ciudades. Eso sí necesita aprobación legislativa y, desde enero, los demócratas controlarán la Cámara de Representantes tras ganar la mayoría en las elecciones de medio término de noviembre, según AP.
 
 Sobre la justicia juvenil, citó el ataque en el subte de Nueva York y reclamó reformas para permitir penas de cadena perpetua a menores en los casos más graves. Según CBS News, usó la palabra «animales» para referirse a los atacantes. Los tres menores acusados gozan de la presunción de inocencia: ninguno ha sido condenado.

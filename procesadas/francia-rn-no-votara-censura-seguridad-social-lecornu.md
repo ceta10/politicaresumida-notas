@@ -32,6 +32,12 @@ Según el sitio de la Asamblea, el 10 de diciembre la RN tenía 120 diputados; e
 
 Lecornu sucedió a un primer ministro caído en una votación de confianza. Dimitió el 6 de octubre de 2025, horas después de anunciar su primer Gobierno, y Macron lo volvió a nombrar el 10 de octubre. Había prometido no recurrir al 49.3 para favorecer los acuerdos entre grupos. Aprobó la Seguridad Social de 2026 con apoyo socialista, pero no logró un texto de consenso para el presupuesto del Estado y lo usó tres veces. El 2 de febrero de 2026 se rechazaron las últimas mociones: la de la izquierda sin socialistas reunió 260 votos de los 289 necesarios y la de la RN y sus aliados, 135. El PS, que se abstuvo en gran parte, salvó al Gobierno.
 
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-rn-no-votara-censura-seguridad-social-lecornu/02.jpg)
+
+*Retrato de archivo de julio de 2020 de Sébastien Lecornu, hoy primer ministro de Francia.*
+
+Foto: Gautier Gadriot / Wikimedia Commons (CC BY-SA 4.0).
+
 Esta vez los socialistas presentaron su propia moción: 60 de sus 67 diputados la firmaron, según Les Echos, que cuenta unos diez poco entusiastas con la censura. Raphaël Glucksmann, eurodiputado de Place publique (movimiento socialdemócrata) y candidato presidencial apoyado por el PS, dijo que él «no la habría votado», porque hace falta «una forma de estabilidad que garantice la posibilidad de una elección presidencial».
 
 **El conflicto de los jubilados**
