@@ -32,7 +32,7 @@ El 15 de octubre, Mahmood dio a Eritrea un ultimátum: aceptar retornos o perder
 
 La embajada de Eritrea en Londres rechazó esa versión «categóricamente». Dijo que su Gobierno «no acepta el retorno forzoso de sus ciudadanos», acusó al Reino Unido de no mostrar interés en un diálogo «significativo y apropiado» y calificó la amenaza de «un mero ardid político» (en el original, «perfunctory political gimmick»). Añadió que Londres no había emitido «ni una sola visa» a un funcionario eritreo desde 2023. El Ministerio del Interior lo niega: según la BBC, concedió en agosto una exención de control migratorio a un funcionario eritreo. Este jueves, según The Guardian, un funcionario de la embajada dijo no estar al tanto de la medida y no hizo más comentarios.
 
-![](https://upload.wikimedia.org/wikipedia/commons/a/ae/Isaias_Afwerki_shaking_hands_with_Teodoro_Obiang_Nguema_Mbasogo_at_the_Third_Russia%E2%80%93Africa_Summit_%28October_2026%29.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/reino-unido-suspende-visas-visita-eritreos-mahmood/02.jpg)
 
 *Foto de archivo del 29 de octubre de 2026, en Moscú: el presidente de Eritrea, Isaias Afwerki, saluda al de Guinea Ecuatorial, Teodoro Obiang.*
 

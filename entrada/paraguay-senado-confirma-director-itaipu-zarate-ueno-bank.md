@@ -38,7 +38,7 @@ La confirmación no se votó en la sesión ordinaria del miércoles, que termin�
 
 La oposición había propuesto reservar 10 millones de dólares de esa suma para los municipios afectados. El jefe de la bancada de Honor Colorado, Natalicio Chase, argumentó que el monto era excesivo: la Secretaría de Emergencia Nacional tiene un presupuesto anual de 42.000 millones de guaraníes y la propuesta pedía 63.000 millones para un solo evento. Dijo que no iban a permitir «dilapidar dinero público». El presidente del Congreso, Basilio «Bachi» Núñez, también de Honor Colorado, expresó su rechazo. Filizzola y Amarilla criticaron que se negaran 10 millones para la emergencia justo después de aprobar una deuda mayor.
 
-![](https://upload.wikimedia.org/wikipedia/commons/a/a9/20.09.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_do_Paraguai%2C_Santiago_Pe%C3%B1a_-_53203491605.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-senado-confirma-director-itaipu-zarate-ueno-bank/02.jpg)
 
 *Foto de archivo del 20 de septiembre de 2023, en Nueva York: Lula da Silva, presidente de Brasil, y Santiago Peña, entonces presidente de Paraguay.*
 

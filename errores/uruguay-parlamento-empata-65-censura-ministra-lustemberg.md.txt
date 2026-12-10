@@ -1,5 +1,0 @@
-No se pudo publicar uruguay-parlamento-empata-65-censura-ministra-lustemberg.md.
-
-Motivo: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)
-
-Corregí el archivo y volvé a subirlo a la carpeta entrada.

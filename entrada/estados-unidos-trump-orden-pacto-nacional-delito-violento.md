@@ -37,7 +37,7 @@ Hasta las 12:20 de este jueves en la costa este de Estados Unidos, las búsqueda
 
 En su discurso, el presidente centró el mensaje en la crítica a los demócratas. «Su política ha sido piedad para los despiadados, simpatía para los menos simpáticos e indulgencia sin fin para quienes no han mostrado remordimiento», dijo, según The Washington Times, que también registró que habló de un «impuesto del delito» que pagan las familias que se mudan o viajan más lejos para vivir en zonas seguras.
 
-![](https://upload.wikimedia.org/wikipedia/commons/9/99/AG_Todd_Blanche_Official_Portrait.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-trump-orden-pacto-nacional-delito-violento/02.jpg)
 
 *Retrato oficial de 2026 del fiscal general de Estados Unidos, Todd Blanche.*
 
