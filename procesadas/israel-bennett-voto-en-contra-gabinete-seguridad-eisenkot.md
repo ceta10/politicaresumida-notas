@@ -8,7 +8,7 @@ Horas antes de la votación de confianza en la Knéset, el ex primer ministro Na
 
 *Naftali Bennett, ex primer ministro, en una foto de archivo de abril de 2021.*
 
-Foto: Shlomi Amsalem / Archivo de la Knéset / Wikimedia Commons (CC BY-SA 4.0), recortada
+Foto: Shlomi Amsalem / Archivo de la Knéset / Wikimedia Commons (CC BY-SA 4.0)
 
 Dos novedades de este jueves 10 de diciembre cambian el panorama previo a la sesión de la Knéset, el Parlamento israelí, que empieza a las 17:30 hora local. En la mañana, Naftali Bennett, ex primer ministro y único diputado de Biyajad, partido de derecha, anunció que votará en contra del gobierno de Gadi Eisenkot, exjefe del Ejército y candidato a primer ministro. Más tarde, Yashar, el partido de Eisenkot, que la BBC describe como de centroderecha, publicó la lista de los ocho ministros que integrarán el gabinete de seguridad. La votación todavía no se realizó: esta nota no da por hecho ni su resultado ni la jura del gobierno.
 

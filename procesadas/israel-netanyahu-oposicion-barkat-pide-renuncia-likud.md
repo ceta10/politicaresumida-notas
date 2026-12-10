@@ -8,7 +8,7 @@
 
 *Foto de archivo del 14 de noviembre de 2022: Gadi Eisenkot, exjefe del Ejército israelí y jefe del partido Yashar, que busca asumir como primer ministro.*
 
-Foto: Ronen Horesh / Archivo de la Knéset / Wikimedia Commons (CC BY-SA 4.0), recortada.
+Foto: Ronen Horesh / Archivo de la Knéset / Wikimedia Commons (CC BY-SA 4.0).
 
 La sesión especial de la Knéset, el Parlamento israelí, empezó este jueves 10 de diciembre a las 17:30 hora local. Su objetivo es votar la confianza al gobierno de Gadi Eisenkot, jefe de Yashar, partido de centroderecha según la BBC y con 27 de las 120 bancas. Hasta la última actualización verificable en los medios consultados, a las 19:54 hora de Israel, la votación nominal no había terminado. Los medios israelíes la esperaban para alrededor de las 21:00, y The Times of Israel advertía que podía extenderse hasta la noche. Por eso esta nota no informa el resultado: las cifras de votos que circulan son proyecciones. Lo que sí está confirmado es lo que pasó en el pleno y dentro del Likud.
 

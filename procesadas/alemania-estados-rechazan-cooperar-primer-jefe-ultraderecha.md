@@ -8,7 +8,7 @@
 
 *Foto de archivo del 28 de julio de 2026: Ulrich Siegmund, entonces candidato principal de Alternativa para Alemania, en un acto de campaña en Magdeburgo, capital de Sajonia-Anhalt.*
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0), recortada.
+Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0).
 
 Dos días después de ser elegido, Ulrich Siegmund se sentó este jueves 10 de diciembre en Berlín en la conferencia de jefes de gobierno de los estados, la reunión periódica en la que los jefes de gobierno de los 16 estados federados de Alemania se coordinan entre sí y con el canciller, el jefe del Gobierno federal. Es la primera vez que participa un integrante de Alternativa para Alemania (AfD), un partido cuya sección en ese estado el servicio de inteligencia interior regional clasifica como «extremista de derecha comprobada». Según participantes citados por la agencia dpa, no intervino en la deliberación con todos los colegas. Estos, de partidos de centroderecha y de centroizquierda, dejaron claro que no habrá cooperación política con él.
 

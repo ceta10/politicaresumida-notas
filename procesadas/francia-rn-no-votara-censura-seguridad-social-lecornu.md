@@ -4,11 +4,11 @@
 
 **La Agrupación Nacional, de extrema derecha según varios medios, no votará el viernes las mociones de censura (votos para derribar al Gobierno) de la izquierda. Amenaza con hacerlo contra el presupuesto del Estado si el primer ministro, Sébastien Lecornu, no cede en un impuesto a los jubilados.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-rn-no-votara-censura-seguridad-social-lecornu/01.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/1/16/Marine_Le_Pen_in_2026.jpg)
 
 *Foto de archivo de marzo de 2026, en Budapest: Marine Le Pen, diputada y candidata de la Agrupación Nacional a la presidencia de Francia, en un acto de partidos europeos aliados.*
 
-Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0), recortada.
+Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0).
 
 El primer ministro de Francia, Sébastien Lecornu, tiene un respiro, pero corto. Este jueves 10 de diciembre, el diputado Jean-Philippe Tanguy, encargado de los temas presupuestarios de la Agrupación Nacional (RN, de extrema derecha según varios medios), confirmó que su grupo no votará las dos mociones de censura que la izquierda presentó contra el Gobierno por el presupuesto de la Seguridad Social. Se debaten el viernes 11 a las 9 de la mañana (hora de París). Sin los votos de la RN, el grupo con más diputados de la Asamblea Nacional, no pueden prosperar. Pero el partido deja abierta la posibilidad de apoyar las siguientes, ligadas al presupuesto del Estado, si el Gobierno no retira una medida que afecta a los jubilados.
 

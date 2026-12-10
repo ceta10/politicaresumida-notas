@@ -4,11 +4,11 @@
 
 **El movimiento armado yemení de los hutíes, aliado de Irán, hirió a 13 personas, según las autoridades saudíes, al golpear la Torre del Reino, un rascacielos emblemático de Riad. Medios hutíes denuncian bombardeos saudíes en Yemen, y Washington reafirmó su respaldo a Arabia Saudita.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/arabia-saudita-hutis-torre-del-reino-riad-bombardeos-yemen/01.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/0/02/2025_Crown_Prince_and_Prime_Minister_Mohammed_bin_Salman_Al_Saud_of_Saudi_Arabia_on_November_18_%28cropped%29.jpg)
 
 *Foto de archivo del 18 de noviembre de 2025, en el Despacho Oval de Washington: Mohammed bin Salman, príncipe heredero y primer ministro de Arabia Saudita.*
 
-Foto: Daniel Torok / Casa Blanca / Wikimedia Commons (dominio público), recortada
+Foto: Daniel Torok / Casa Blanca / Wikimedia Commons (dominio público)
 
 En la madrugada del miércoles 9 de diciembre, hora de Riad, un proyectil lanzado desde Yemen golpeó la Torre del Reino, un edificio de 99 pisos y unos 300 metros en el barrio de Olaya, en pleno centro de la capital saudí. La Defensa Civil del reino, el organismo estatal de emergencias, informó de 13 heridos —siete saudíes y seis residentes extranjeros— y de daños materiales; la BBC, AP y el diario The National recogieron la misma cifra, atribuida a las autoridades. Los hutíes, cuyo nombre oficial es Ansar Allah, reivindicaron el ataque. Al día siguiente, medios hutíes informaron de nuevos bombardeos de la coalición que lidera Arabia Saudita sobre territorio yemení, versión que no pudo verificarse de forma independiente.
 
