@@ -8,7 +8,7 @@ El Senado de Paraguay otorgó el miércoles 9 de diciembre el acuerdo constituci
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f0/Secretary_Rubio_Meets_with_Paraguayan_Vice_President_%2855441608552%29.jpg)
 
-*Foto de archivo del 4 de agosto de 2026, en Washington: Pedro Alliana, hoy presidente de Paraguay y quien propuso a Hugo Zárate para dirigir Itaipú, cuando todavía era vicepresidente, junto al secretario de Estado de Estados Unidos, Marco Rubio.*
+*Foto de archivo del 4 de agosto de 2026: Pedro Alliana, entonces vicepresidente y hoy presidente de Paraguay, junto al secretario de Estado de Estados Unidos, Marco Rubio.*
 
 Foto: Freddie Everett / Departamento de Estado de Estados Unidos / Wikimedia Commons (dominio público)
 
