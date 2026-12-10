@@ -28,6 +28,12 @@ Antes de votar, el relator retiró además del texto los dispositivos que modifi
 
 En la noche del miércoles 9, la Cámara de Diputados aprobó el proyecto de ley de recaudación por 361 votos contra 122, según Valor Económico. Crea una contribución de 5 % sobre los ingresos brutos en Brasil de las grandes empresas tecnológicas y sube del 20 % al 25 % el impuesto a las ganancias de los bancos desde abril de 2027, informó la Agencia Senado.
 
+![](https://upload.wikimedia.org/wikipedia/commons/5/5e/26.10.2026_-_Davi_Alcolumbre_e_Hugo_Motta_-_55614489969.jpg)
+
+*Foto de archivo del 26 de octubre de 2026: Lula da Silva con los presidentes del Senado, Davi Alcolumbre, y de la Cámara, Hugo Motta, en Brasilia.*
+
+Foto: Ricardo Stuckert / Lula Oficial / Wikimedia Commons (CC BY-SA 4.0).
+
 El relator, el diputado Claudio Cajado, del Partido Progresistas (centroderecha), eliminó un impuesto mínimo a los productores rurales de altos ingresos, que el gobierno estimaba en 6.000 millones de reales, según la Agencia Cámara. Cajado estimó que la recaudación pasaría de 18.000 a 31.000 millones de reales, según Valor. Los diputados también rechazaron legalizar los cigarrillos electrónicos, que el relator había incluido. El Senado aprobó a las 12:57 el régimen de urgencia para tratar ese proyecto, según el registro de la sesión.
 
 **Quién apoya y quién se opone**

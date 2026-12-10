@@ -28,6 +28,12 @@ El Ministerio de Capital Humano, a cargo de Sandra Pettovello, de La Libertad Av
 
 El ministro de Desregulación del gabinete de Milei, Federico Sturzenegger, dijo que pidió a Salvia las bases de datos, los formularios y los puntos de muestreo, y que este aceptó enviarlos, pero que el sábado le avisó que, por las declaraciones del Presidente, no sentía tener garantías para hacerlo. Sturzenegger calificó de «inapropiado» que una universidad no haga públicos esos datos. También el economista Juan Carlos de Pablo, en una entrevista con TN que Milei difundió, afirmó que la UCA debió advertir que había cambiado la metodología e incluir períodos anteriores en el informe.
 
+![](https://upload.wikimedia.org/wikipedia/commons/6/69/Javier_Milei_in_2026.jpg)
+
+*Foto de archivo de marzo de 2026: el presidente Javier Milei, en la conferencia conservadora CPAC Hungría.*
+
+Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0).
+
 Milei fue más allá de la discusión técnica. Según los medios que reprodujeron sus mensajes, llamó a Salvia «delincuente», «embustero» y «manipulador de datos político», y preguntó quién estaba «detrás» del informe. Las fuentes consultadas no mencionan ninguna denuncia penal contra el investigador, y los dichos del Presidente sobre motivaciones políticas no fueron acompañados de pruebas, según informó MDZ. Este miércoles, el vocero presidencial, Adrián Ravier, dijo en conferencia de prensa que las declaraciones del arzobispo de Buenos Aires, Jorge García Cuerva, sobre el Gobierno fueron «injustas», aunque evitó responsabilizarlo por el estudio.
 
 **Qué dijo Salvia y qué verificó Chequeado**

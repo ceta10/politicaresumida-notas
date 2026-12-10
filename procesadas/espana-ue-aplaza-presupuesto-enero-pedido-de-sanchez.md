@@ -26,6 +26,12 @@ El llamado Marco Financiero Plurianual fija cuánto gastará la Unión durante s
 
 Los países se dividen en dos bloques, según Euronews, que es la única fuente de esta clasificación. Siete contribuyentes netos, entre ellos Alemania, los Países Bajos y Suecia, quieren recortar aún más. Diecisiete «Amigos de la Cohesión», entre ellos España, Italia y Polonia, rechazan reducir el gasto agrícola y regional. El secretario de Estado español para la Unión Europea, Fernando Sampedro, dijo el 19 de noviembre, según la agencia EFE, que España no aceptaría recortes. En juego están, entre otras partidas, la Política Agraria Común, que paga ayudas a los agricultores, y los fondos regionales, además de lo que cada país aporta.
 
+![](https://upload.wikimedia.org/wikipedia/commons/1/16/Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_welcomes_the_President_of_the_European_Council%2C_Mr._Ant%C3%B3nio_Costa_and_the_President_of_the_European_Commission%2C_Ms._Ursula_von_der_Leyen.jpg)
+
+*Foto de archivo del 27 de enero de 2026: António Costa (presidente del Consejo Europeo), Narendra Modi (primer ministro indio) y Ursula von der Leyen.*
+
+Foto: Oficina del Primer Ministro de la India / Wikimedia Commons (GODL-India).
+
 Feijóo, líder del Partido Popular (PP, de centroderecha), ganó las elecciones del 29 de noviembre y negocia con Vox, de extrema derecha, la formación de Gobierno. Su programa dice que no se «levantará de la mesa sin un buen acuerdo para España en el próximo Presupuesto europeo». Con el aplazamiento, será previsiblemente él, y no Sánchez, quien lo defienda.
 
 **El reloj de Francia**

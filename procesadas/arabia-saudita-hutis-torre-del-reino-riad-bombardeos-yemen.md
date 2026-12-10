@@ -42,6 +42,12 @@ Todo esto ocurre dentro de la guerra regional que desató el ataque de Estados U
 
 El jueves 10, medios hutíes —la agencia Saba y la cadena Al Masirah— informaron de bombardeos de la coalición sobre Saná, el puerto de Hodeida, Taiz y Dhamar. Entre ellos, dijeron, un laboratorio veterinario de la Universidad de Saná. Anees al-Asbahi, portavoz del Ministerio de Salud del gobierno hutí, dijo que había víctimas, sin cifras, una afirmación sin verificar. Arabia Saudita no había respondido de inmediato a esos informes, según The Hindu.
 
+![](https://upload.wikimedia.org/wikipedia/commons/5/5a/Crown_Prince_of_Saudi_Arabia_Mohammed_bin_Salman_Al_Saud_in_2026.jpg)
+
+*Foto de archivo del 8 de abril de 2026, en Yeda: Mohammed bin Salman, príncipe heredero y primer ministro de Arabia Saudita.*
+
+Foto: Simon Dawson / 10 Downing Street / Wikimedia Commons (OGL v3.0).
+
 El miércoles, el gobierno yemení reconocido internacionalmente afirmó que se realizaron 133 ataques aéreos contra posiciones hutíes en Saná en 24 horas, entre ellos contra una instalación en la zona de Beit Baws que, según ese gobierno, sirve para producir combustible de misiles y ensamblar drones. Es una afirmación de una sola parte, difundida por Al Jazeera. Saree, por su lado, habló de 68 ataques saudíes en nueve provincias en el mismo lapso. Las cifras de ambos bandos no pudieron verificarse de forma independiente.
 
 También son afirmaciones de una sola parte, no verificadas de forma independiente, las bajas que reportan los hutíes: según la BBC, medios hutíes hablaron de al menos 12 muertos y 51 heridos por un ataque saudí contra una central eléctrica en el distrito de Sabaín, en Saná. Otro parte del Ministerio de Salud hutí, difundido por el medio chino China Daily, hablaba de 16 muertos y 95 heridos en tres provincias en un día; tampoco hay confirmación independiente de esa cifra. La BBC señala que Riad no comenta públicamente todos los ataques que se le atribuyen en Yemen.

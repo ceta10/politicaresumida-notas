@@ -26,6 +26,12 @@ La sesión fue áspera. Ynet contó que los diputados del Likud Almog Cohen, Ofi
 
 El hecho político más llamativo del día ocurrió en el Likud. Nir Barkat, ministro de Economía saliente y diputado de ese partido de derecha, le dijo a Netanyahu en la reunión de la bancada que «tiene que asumir la responsabilidad por el resultado de las elecciones» y le pidió renunciar a la jefatura del Likud para que otro diputado conduzca al partido y negocie un gobierno de unidad. Lo citan N12 y The Jerusalem Post, además de Haaretz en su cobertura en vivo. «Es injusto que se descarte de antemano a un campo entero, pero ahora no se trata de tener razón sino de ser inteligente», agregó, según N12.
 
+![](https://upload.wikimedia.org/wikipedia/commons/4/47/Prime_Minister_of_Israel%2C_Mr._Benjamin_Netanyahu_in_the_Knesset_on_the_occasion_of_the_address_by_the_Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi.jpg)
+
+*Foto de archivo del 25 de febrero de 2026: el primer ministro de Israel, Benjamin Netanyahu, en el pleno de la Knéset.*
+
+Foto: Oficina del Primer Ministro de la India / Wikimedia Commons (GODL-India).
+
 La respuesta interna fue dura. El diputado Erez Tadmor, del Likud, le dijo a Barkat, según el Post: «No representás a nadie. Nadie te eligió». Y Eli Goldschmidt, también del Likud, escribió, según N12, que Barkat «dice adiós al Likud» y que ni en los peores días de la rivalidad Peres-Rabin vio algo parecido. En el mismo mensaje, Goldschmidt dijo que la bancada del Likud «combatirá con determinación» lo que llamó «gobierno del odio y el engaño» y buscará «su rápido reemplazo». No hay, en las fuentes consultadas, ningún otro diputado del Likud que haya acompañado públicamente el pedido de Barkat.
 
 **El resto de los votos: lo que se sabe y lo que no**

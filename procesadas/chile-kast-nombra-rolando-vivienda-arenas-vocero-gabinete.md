@@ -40,6 +40,12 @@ El Diario Financiero añade otros frentes: la reconstrucción de zonas afectadas
 
 El cambio llega con el Gobierno en uno de sus peores momentos de opinión pública. En la encuesta Plaza Pública de Cadem, realizada online el 4 de diciembre con 1.001 casos, el 29 % aprueba la gestión de Kast y el 68 % la desaprueba. Además, el 70 % cree que el Gobierno va resolviendo sobre la marcha, sin un plan claro, frente a un 23 % que piensa que sabe hacia dónde va. Cadem aplica una muestra no probabilística, es decir, que no se elige al azar. El Centro de Estudios Públicos, un instituto privado, había medido un 21 % de aprobación en un sondeo hecho entre el 9 de octubre y el 17 de noviembre y publicado el 1 de diciembre.
 
+![](https://upload.wikimedia.org/wikipedia/commons/9/91/Presidente_Jos%C3%A9_Antonio_Kast_en_marzo_de_2026.jpg)
+
+*Foto de archivo de marzo de 2026: José Antonio Kast, presidente de Chile, con la banda presidencial.*
+
+Foto: Gobierno de Chile / Wikimedia Commons (CC BY 3.0 CL).
+
 El desempleo, que según La Tercera está en 10 %, y la economía estancada dominan la preocupación; en la misma encuesta, Cadem informó que los chilenos calificaron al país con nota 3,0 en 2026. Los cambios anteriores fueron la salida de las ministras de Seguridad, Trinidad Steinert, y de Gobierno, Sedini, el 19 de mayo, a solo 69 días del inicio del mandato, el más rápido desde el retorno a la democracia, según La Tercera, y la de la ministra del Deporte, Natalia Duco, el 14 de agosto, según Radio Universidad de Chile. La misma emisora cuenta 11 desvinculaciones de subsecretarios en los primeros 273 días del Gobierno.
 
 **Las reacciones**
