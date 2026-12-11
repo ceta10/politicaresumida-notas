@@ -1,18 +1,23 @@
 **ARGENTINA · POBREZA Y UNIVERSIDAD**
 
-**Milei presiona a la Universidad Católica para apartar al director del estudio que midió 43,4 % de pobreza**
+**La UCA respalda al investigador que midió 43,4 % de pobreza tras el pedido de Milei de sancionarlo**
 
-**El presidente Javier Milei acusa de «delincuente» al sociólogo Agustín Salvia, cuyo observatorio calculó que más de cuatro de cada diez argentinos son pobres, once puntos más que la cifra oficial. El consejo directivo de la universidad se reúne desde hoy y definiría su postura el viernes.**
+**El Consejo Superior de la universidad defendió la libertad académica y al sociólogo Agustín Salvia, a quien el presidente Javier Milei llamó «delincuente» y pidió sancionar. Aclaró que no se considera infalible y que sigue abierto a la crítica sobre su medición, once puntos por encima de la oficial.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/8/85/Despedida_Milei_Le%C3%B3n_XIV.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-uca-salvia-informe-pobreza-consejo-superior/01.jpg)
 
-*Foto de archivo del 11 de noviembre de 2026: Milei y el papa León XIV, en Ezeiza, semanas antes del conflicto con la UCA, una universidad de la Iglesia católica.*
+Foto de archivo del 11 de noviembre de 2026: Milei y el papa León XIV, en Ezeiza, semanas antes del conflicto con la UCA, una universidad de la Iglesia católica.
 
 Foto: Gobierno de la República Argentina / Wikimedia Commons (CC BY 4.0)
 
-La discusión sobre cuántos pobres hay en la Argentina llegó este jueves a su punto más tenso. El Consejo Superior de la Universidad Católica Argentina (UCA), la máxima instancia de gobierno académico de esa casa de estudios, comienza a sesionar a las 15 y seguirá mañana, con un pedido del presidente Javier Milei sobre la mesa: que la institución tome medidas contra Agustín Salvia, el sociólogo que dirige su Observatorio de la Deuda Social, por un informe que estimó la pobreza en 43,4 %. La universidad había anticipado que el tema se trataría el viernes y que habría novedades al terminar la reunión.
+La discusión sobre cuántos pobres hay en la Argentina tuvo este jueves una respuesta institucional. El Consejo Superior de la Universidad Católica Argentina (UCA), la máxima instancia de gobierno académico de esa casa de estudios, aprobó una declaración titulada «En defensa de la libertad académica» en la que brinda «su respaldo institucional» al Observatorio de la Deuda Social, a su director, el sociólogo Agustín Salvia, y a todo su equipo. El presidente Javier Milei había pedido que la universidad tomara medidas contra Salvia por un informe que estimó la pobreza en 43,4 %.
 
-Milei, líder de La Libertad Avanza (espacio de derecha libertaria que gobierna desde 2023), volvió a la carga en su cuenta de X. Preguntó si la universidad «utiliza con fines políticos el observatorio social para sabotear a gobiernos que no son peronistas» y anticipó que «el viernes sabremos si es una universidad o un movimiento político disfrazado de universidad», según reprodujo el diario Clarín.
+El texto, aprobado en plenario por el rector, Miguel Ángel Schiavone, los tres vicerrectores, los decanos de las 16 facultades y los representantes de los profesores, sostiene que en una sociedad democrática las controversias deben resolverse «mediante el diálogo abierto, la argumentación rigurosa y el contraste de evidencias», y «nunca a través de ataques, presiones o intentos de condicionamiento dirigidos a silenciar la labor científica». La declaración afirma que el Observatorio ganó credibilidad por mantenerse independiente de «los vaivenes políticos», aunque eso haya resultado «inconveniente para las distintas administraciones».
+
+Al mismo tiempo, el Consejo dejó abierta la discusión técnica: «Quienes formamos parte de la comunidad universitaria no nos consideramos infalibles y por lo tanto estamos abiertos a la crítica», señala el texto, que promete seguir aplicando instancias académicas para asegurar «la calidad de la información» y estar atento a las opiniones sobre el tema. La declaración cita a Juan Pablo II, a Francisco y un pedido del papa León XIV a los universitarios durante su reciente gira para ser «pensadores libres». Además, se remitirá al arzobispo de Buenos Aires, Jorge García Cuerva, gran canciller de la UCA.
+
+Milei, líder de La Libertad Avanza (espacio de derecha libertaria que gobierna desde 2023), había escrito antes de la reunión que «el viernes sabremos si es una universidad o un movimiento político disfrazado de universidad», según reprodujo Clarín. Hasta el cierre de esta actualización no se conocía una respuesta del Presidente ni del Gobierno a la declaración.
+
 
 **Qué midió la UCA y qué midió el INDEC**
 
@@ -28,9 +33,9 @@ El Ministerio de Capital Humano, a cargo de Sandra Pettovello, de La Libertad Av
 
 El ministro de Desregulación del gabinete de Milei, Federico Sturzenegger, dijo que pidió a Salvia las bases de datos, los formularios y los puntos de muestreo, y que este aceptó enviarlos, pero que el sábado le avisó que, por las declaraciones del Presidente, no sentía tener garantías para hacerlo. Sturzenegger calificó de «inapropiado» que una universidad no haga públicos esos datos. También el economista Juan Carlos de Pablo, en una entrevista con TN que Milei difundió, afirmó que la UCA debió advertir que había cambiado la metodología e incluir períodos anteriores en el informe.
 
-![](https://upload.wikimedia.org/wikipedia/commons/6/69/Javier_Milei_in_2026.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-uca-salvia-informe-pobreza-consejo-superior/02.jpg)
 
-*Foto de archivo de marzo de 2026: el presidente Javier Milei, en la conferencia conservadora CPAC Hungría.*
+Foto de archivo de marzo de 2026: el presidente Javier Milei, en la conferencia conservadora CPAC Hungría.
 
 Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0).
 
@@ -54,8 +59,8 @@ La UCA es una universidad pontificia que depende de la Conferencia Episcopal Arg
 
 El episodio llega un mes después de la visita del papa León XIV al país, del 8 al 11 de noviembre, que había expresado un acercamiento entre el Gobierno y la Iglesia. Perfil recordó, además, que antes de ser candidato Milei había llamado «representante del maligno» al papa Francisco, con quien después se reconcilió.
 
-**Qué se espera**
+**Qué sigue**
 
-Según Infobae y MDZ, que citan fuentes de la universidad, existe consenso para emitir un pronunciamiento a favor de la independencia académica y de la trayectoria del Observatorio —que mide la pobreza desde 2004—, sin cerrar la discusión sobre la metodología. Hasta el cierre de esta nota no había una resolución.
+La universidad finalmente se pronunció un día antes de lo que había anticipado: la reunión empezó el jueves a las 15 y el texto quedó aprobado esa misma jornada, según la copia certificada que difundió la propia institución. Lo que queda abierto es la discusión metodológica: el Gobierno sostiene que la muestra, el diseño y la fecha de relevamiento impiden comparar el 43,4 % con años anteriores, y el ministro Federico Sturzenegger reclamó acceso a las bases de datos del estudio.
 
 El debate tiene también peso electoral. Perfil informó que Milei ya habló de iniciar su campaña de reelección para 2027. En las legislativas del 26 de octubre de 2025, según el escrutinio definitivo que cita el sitio Política Electoral, La Libertad Avanza obtuvo cerca del 40,7 % de los votos afirmativos a diputados, frente al 23,93 % de Fuerza Patria, la coalición peronista de centroizquierda. En ese escenario, la evolución de la pobreza y la discusión sobre quién tiene autoridad para medirla ocupan un lugar central en el debate público.
