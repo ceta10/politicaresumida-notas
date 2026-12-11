@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-conclave-oposicion-bachelet-boric-cut/01.jpg)
 
-Gabriel Boric (centro) y Michelle Bachelet (segunda desde la derecha), con otras autoridades, en un acto por los derechos humanos en diciembre de 2022.
+Gabriel Boric y Michelle Bachelet, con otras autoridades, en el Centro Cultural La Moneda, en Santiago, en diciembre de 2022.
 
 Foto: Vocería de Gobierno de Chile / Wikimedia Commons (CC BY-SA 2.0)
 

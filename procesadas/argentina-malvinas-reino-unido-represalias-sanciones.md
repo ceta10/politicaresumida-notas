@@ -66,4 +66,4 @@ Las sanciones tienen respaldo social, pero con dudas. Una encuesta online de Opi
 
 **Qué está en juego**
 
-La pelea suma ahora un frente económico: hasta aquí el costo de las sanciones lo calculaban las empresas; si Londres activa su ley, también podría recaer sobre quienes las apliquen. Según Clarín, Milei y Burnham coincidirán el 14 y 15 de diciembre en la cumbre del G20 en Miami. Dos días después, Diputados podría definir si la Argentina endurece su régimen de sanciones, la condición que Londres fijó para poner en marcha el suyo.
+La pelea suma ahora un frente económico: hasta aquí el costo de las sanciones lo calculaban las empresas; si Londres activa su ley, también podría recaer sobre quienes las apliquen. Según Clarín, Milei y Burnham coincidirán el 14 y 15 de diciembre en la cumbre del G20 en Miami. El miércoles 16, Diputados podría definir si la Argentina endurece su régimen de sanciones, la condición que Londres fijó para poner en marcha el suyo.

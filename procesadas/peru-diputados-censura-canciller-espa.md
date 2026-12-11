@@ -42,7 +42,7 @@ Sobre el Escudo, el canciller sostuvo que el Perú se sumó mediante una decisi�
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-diputados-censura-canciller-espa/02.jpg)
 
-Carlos Espá, Keiko Fujimori, Marco Rubio y el embajador estadounidense Bernie Navarro, en el Palacio de Gobierno de Lima, el 10 de septiembre de 2026.
+Carlos Espá, Keiko Fujimori, Marco Rubio y el embajador Bernie Navarro, en Lima, el 10 de septiembre de 2026.
 
 Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público)
 
