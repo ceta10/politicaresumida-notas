@@ -6,7 +6,7 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/3/38/Donald_Trump_with_Republican_House_Leadership_%28March_9%2C_2026%29_01.jpg)
 
-Desde la izquierda, Lisa McClain, Steve Scalise, Donald Trump, Mike Johnson y Tom Emmer, en un encuentro de la cúpula republicana el 9 de marzo de 2026.
+Trump con la cúpula republicana de la Cámara, marzo de 2026.
 
 Foto: Oficina del presidente de la Cámara, Mike Johnson (dominio público).
 
@@ -34,7 +34,7 @@ Adam Smith, representante por Washington del Partido Demócrata (centroizquierda
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Andy_Harris_%288566546692%29.jpg/1920px-Andy_Harris_%288566546692%29.jpg)
 
-Andy Harris, representante republicano por Maryland y hoy presidente del Freedom Caucus, durante un discurso en la conferencia conservadora CPAC en marzo de 2013.
+Andy Harris, republicano por Maryland, en la CPAC de 2013.
 
 Foto: Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0).
 

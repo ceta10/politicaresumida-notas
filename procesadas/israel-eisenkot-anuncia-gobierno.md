@@ -1,6 +1,6 @@
 **ISRAEL · NUEVO GOBIERNO**
 
-# ÚLTIMO MOMENTO: Eisenkot anuncia un “gobierno de emergencia” para desplazar a Netanyahu y ahora se lo juega en el Parlamento
+# Eisenkot anuncia un “gobierno de emergencia” para desplazar a Netanyahu y ahora se lo juega en el Parlamento
 
 **Gadi Eisenkot, el exjefe del Ejército encargado de formar gobierno, comunicó al presidente Isaac Herzog que logró armar un gobierno. Es un gobierno en minoría, sin socios ultraortodoxos, que necesitará el apoyo o la abstención de los partidos árabes para reemplazar al primer ministro interino Benjamin Netanyahu.**
 

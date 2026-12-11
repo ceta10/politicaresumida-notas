@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-presupuesto-2027-acuerdo-universidades-senado/01.jpg)
 
-Patricia Bullrich, hoy jefa de los senadores de La Libertad Avanza, en mayo de 2025, cuando era ministra de Seguridad.
+Patricia Bullrich, jefa del bloque de senadores de La Libertad Avanza.
 
 Foto: Garijovalentin (CC0)
 
@@ -32,7 +32,7 @@ Fuentes del Gobierno citadas por Infobae sostienen que el monto acordado es un 5
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-presupuesto-2027-acuerdo-universidades-senado/02.jpg)
 
-Manifestantes con una bandera de los trabajadores no docentes de la Universidad Nacional Guillermo Brown, en la Marcha Federal Universitaria del 12 de mayo de 2026 en Buenos Aires.
+Marcha Federal Universitaria en Buenos Aires, mayo de 2026.
 
 Foto: Crazychubut (CC0)
 

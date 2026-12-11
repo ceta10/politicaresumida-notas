@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/israel-eisenkot-primer-dia-traspaso-renuncias-nombramientos-1.jpg)
 
-Avigdor Liberman, nuevo ministro de Defensa de Israel, en la Conferencia de Seguridad de Múnich de 2017.
+Avigdor Liberman, ministro de Defensa, en Múnich, 2017.
 
 Foto: Preiss / MSC / Wikimedia Commons (CC BY 3.0 DE)
 
@@ -30,7 +30,7 @@ Después, Liberman tuvo su primera reunión de trabajo con el teniente general E
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/israel-eisenkot-primer-dia-traspaso-renuncias-nombramientos-2.jpg)
 
-Eyal Zamir, jefe del Estado Mayor del Ejército israelí, en una foto oficial de 2022.
+Eyal Zamir, jefe del Estado Mayor del Ejército, en 2022.
 
 Foto: Vocería del Ministerio de Defensa de Israel / Wikimedia Commons (CC0)
 

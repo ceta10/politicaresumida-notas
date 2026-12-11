@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-andalucia-pp-acepta-vox-impuestos-verdes-ong/01.jpg)
 
-De izquierda a derecha, Antonio Maíllo (Por Andalucía), María Jesús Montero (PSOE de Andalucía), Manuel Gavira (Vox), Juanma Moreno (Partido Popular) y José Ignacio García (Adelante Andalucía), en el debate de RTVE previo a las elecciones andaluzas de mayo de 2026.
+Candidatos andaluces en el debate de RTVE, mayo de 2026.
 
 Foto: VOX Parlamento de Andalucía / Wikimedia Commons (CC0).
 
@@ -30,7 +30,7 @@ Vox, liderado en toda España por Santiago Abascal, es descrito por la mayoría 
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-andalucia-pp-acepta-vox-impuestos-verdes-ong/02.jpg)
 
-Paula Badanelli, hoy portavoz adjunta de Vox en el Parlamento andaluz, y Manuel Gavira, vicepresidente segundo de la Junta y líder de Vox en la comunidad, en un acto político en diciembre de 2025.
+Paula Badanelli y Manuel Gavira, de Vox, en diciembre de 2025.
 
 Foto: VOX Parlamento de Andalucía / Wikimedia Commons (CC0).
 
