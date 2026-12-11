@@ -2,9 +2,9 @@
 
 **Primer día de Eisenkot: traspaso sin ceremonia con Netanyahu, renuncias y primeros nombramientos**
 
-Un día después de jurar, el gobierno de minoría empezó a trabajar. Liberman se reunió con el jefe del Ejército y con la ministra de Finanzas por el presupuesto de defensa, renunciaron tres directores de ministerios y varios ministros salientes se negaron a hacer el traspaso.
+**Un día después de jurar, el gobierno de minoría empezó a trabajar. Liberman se reunió con el jefe del Ejército y con la ministra de Finanzas por el presupuesto de defensa, renunciaron tres directores de ministerios y varios ministros salientes se negaron a hacer el traspaso.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e0/Avigdor_Lieberman_MSC_2017.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/israel-eisenkot-primer-dia-traspaso-renuncias-nombramientos-1.jpg)
 
 Avigdor Liberman, nuevo ministro de Defensa de Israel, en la Conferencia de Seguridad de Múnich de 2017.
 
@@ -28,7 +28,7 @@ El movimiento más visible del día fue el de Avigdor Liberman, líder de Israel
 
 Después, Liberman tuvo su primera reunión de trabajo con el teniente general Eyal Zamir, jefe del Estado Mayor del Ejército. El Ministerio de Defensa no dio detalles, según The Times of Israel. Israel Hayom agregó que hablaron del reclutamiento de los ultraortodoxos y que todavía no se conoce la opinión de Zamir sobre el esquema de exenciones que se está armando. Es el tema que más tensiona a la coalición: Judaísmo Unido de la Torá, el partido ultraortodoxo askenazí que firmó el acuerdo con Eisenkot, exige preservar el estudio religioso, y Bennett lo usó como argumento para votar en contra.
 
-![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Eyal_Zamir_%28MoD_IL%29.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/israel-eisenkot-primer-dia-traspaso-renuncias-nombramientos-2.jpg)
 
 Eyal Zamir, jefe del Estado Mayor del Ejército israelí, en una foto oficial de 2022.
 
@@ -44,10 +44,13 @@ Según Israel Hayom, también anunciaron su salida los directores generales de l
 
 En la otra dirección, los nuevos ministros empezaron a nombrar a su gente. Haaretz informó que los ministros de Relaciones Exteriores y de Comunicaciones designaron nuevos directores generales. Según Israel Hayom, se trata de los siguientes:
 
-- **Relaciones Exteriores:** Yair Lapid, jefe de Yesh Atid, partido de centro, eligió a Yair Zivan, su asesor político de la última década.
-- **Comunicaciones:** Efrat Rayten, de Los Demócratas, partido de izquierda sionista, nombró a Yael Mazuz Harpaz, que venía de la Autoridad de Innovación. Dijo que trabajarán para "reparar los daños" sufridos por el sector en los últimos años.
-- **Turismo:** Merav Ben-Ari, de Yesh Atid, eligió a Neta Atias, administradora de la bancada de su partido.
-- **Seguridad Pública:** vuelve Tomer Lotan, que ocupó el cargo durante el gobierno de Bennett y Lapid y lo dejó cuando llegó Ben Gvir, en diciembre de 2022.
+En Relaciones Exteriores: Yair Lapid, jefe de Yesh Atid, partido de centro, eligió a Yair Zivan, su asesor político de la última década.
+
+En Comunicaciones: Efrat Rayten, de Los Demócratas, partido de izquierda sionista, nombró a Yael Mazuz Harpaz, que venía de la Autoridad de Innovación. Dijo que trabajarán para "reparar los daños" sufridos por el sector en los últimos años.
+
+En Turismo: Merav Ben-Ari, de Yesh Atid, eligió a Neta Atias, administradora de la bancada de su partido.
+
+En Seguridad Pública: vuelve Tomer Lotan, que ocupó el cargo durante el gobierno de Bennett y Lapid y lo dejó cuando llegó Ben Gvir, en diciembre de 2022.
 
 The Times of Israel agregó que Eisenkot debe cubrir otros dos cargos clave: su jefe de gabinete y el titular del Consejo de Seguridad Nacional.
 
