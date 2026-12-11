@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-lecornu-supera-censuras-49-3-presupuesto-estado/01.jpg)
 
-*Sébastien Lecornu, primer ministro de Francia (derecha), con la entonces ministra de Agricultura, Annie Genevard (izquierda), y el comisario europeo de Agricultura, Christophe Hansen, en París el 28 de octubre de 2025.*
+Sébastien Lecornu (derecha), con Annie Genevard y el comisario europeo Christophe Hansen, en París, el 28 de octubre de 2025.
 
 Foto: Thomas Padilla / Unión Europea (CC BY 4.0)
 
@@ -40,7 +40,7 @@ El RN, que depende de los jubilados como electorado, convirtió ese asunto en su
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-lecornu-supera-censuras-49-3-presupuesto-estado/02.jpg)
 
-*Jean-Philippe Tanguy, diputado de la Agrupación Nacional encargado del presupuesto, en un acto público en Belfort el 7 de febrero de 2026.*
+Jean-Philippe Tanguy, diputado de la Agrupación Nacional, en un acto en Belfort, el 7 de febrero de 2026.
 
 Foto: Thomas Bresson / Wikimedia Commons (CC BY 4.0)
 
