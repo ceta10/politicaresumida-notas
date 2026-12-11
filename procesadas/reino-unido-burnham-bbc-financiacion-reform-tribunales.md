@@ -1,4 +1,4 @@
-**REINO UNIDO · FINANCIACIÓN DE LA BBC**
+**REINO UNIDO · TELEVISIÓN PÚBLICA**
 
 **Laboristas piden al primer ministro Burnham frenar el plan para pagar la BBC; Reform UK amenaza con tribunales**
 
