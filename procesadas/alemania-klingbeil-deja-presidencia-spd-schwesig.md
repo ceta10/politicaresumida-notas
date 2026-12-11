@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-klingbeil-deja-presidencia-spd-schwesig/01.jpg)
 
-Lars Klingbeil, en el centro, entre manifestantes y periodistas en la protesta de Magdeburgo contra la elección de un jefe de gobierno de la ultraderecha, el 8 de diciembre de 2026.
+Lars Klingbeil (centro) en la protesta de Magdeburgo contra el nuevo jefe de gobierno de la AfD, el 8 de diciembre de 2026.
 
 Foto: Leonhard Lenz / Wikimedia Commons (CC0)
 

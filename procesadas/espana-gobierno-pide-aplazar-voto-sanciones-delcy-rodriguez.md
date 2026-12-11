@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-gobierno-pide-aplazar-voto-sanciones-delcy-rodriguez/01.jpg)
 
-El presidente del PP, Alberto Núñez Feijóo (izquierda), saluda al presidente del Partido Popular Europeo, Manfred Weber, en una cumbre del partido en Bruselas, el 23 de octubre de 2025.
+Alberto Núñez Feijóo (PP, izquierda) saluda a Manfred Weber, presidente del PPE, en Bruselas, el 23 de octubre de 2025.
 
 Foto: Partido Popular Europeo / Wikimedia Commons (CC BY 4.0).
 
@@ -36,7 +36,7 @@ El PP, ahora, le aplica el mismo razonamiento. Feijóo, presidente del PP desde 
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-gobierno-pide-aplazar-voto-sanciones-delcy-rodriguez/02.jpg)
 
-Delcy Rodríguez, entonces canciller de Venezuela y hoy presidenta encargada, en una reunión de cancilleres de la CELAC en San Salvador, el 2 de mayo de 2017.
+Delcy Rodríguez, entonces canciller de Venezuela, en una reunión de la CELAC en San Salvador, el 2 de mayo de 2017.
 
 Foto: Presidencia de El Salvador / Wikimedia Commons (CC0).
 
@@ -54,7 +54,7 @@ Moncloa citó también el caso del presidente ruso, Vladímir Putin, para sosten
 
 **El contexto político**
 
-España está en transición de poder. En las elecciones del 29 de noviembre el PP obtuvo 132 escaños (32,5 % de los votos, 9,2 millones) según RTVE y Europa Press; El Periódico cuenta 133. El PSOE logró 116 (28,9 %). Vox, que El País describe como de extrema derecha (algunos analistas prefieren «derecha radical»), subió de 33 a 52 con el 16,1 %. PP, Vox y la Unión del Pueblo Navarro (UPN), regionalista de centroderecha y aliada del PP, suman 186 de 350, diez más que la mayoría absoluta (176).
+España está en transición de poder. En las elecciones del 29 de noviembre el PP obtuvo 132 escaños (32,5 % de los votos, 9,2 millones), según el escrutinio del Ministerio del Interior recogido por RTVE. El PSOE logró 117 (28,9 %), uno más que en el recuento de la noche electoral, tras sumarse el voto de los residentes en el exterior. Vox, que El País describe como de extrema derecha (algunos analistas prefieren «derecha radical»), subió de 33 a 52 con el 16,1 %. PP, Vox y la Unión del Pueblo Navarro (UPN), regionalista de centroderecha y aliada del PP, suman 186 de 350, diez más que la mayoría absoluta (176).
 
 Tras las elecciones, Sánchez dimitió como secretario general del PSOE, que pasó a una gestora (dirección provisional), y no recogerá su acta de diputado, según RTVE. Sigue como presidente en funciones. PP y Vox negocian un acuerdo de Gobierno: Feijóo aspira a cerrarlo antes del 23 de diciembre, cuando se constituyen las Cortes (el Congreso y el Senado). Feijóo consideró «muy difícil» que la investidura sea antes del 6 de enero; Que.es la sitúa en la segunda o tercera semana de enero.
 

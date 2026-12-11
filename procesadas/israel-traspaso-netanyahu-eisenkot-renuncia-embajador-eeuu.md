@@ -6,7 +6,7 @@ El nuevo primer ministro y su antecesor se reunieron durante más de una hora y 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/69/Secretary_Rubio_Joins_Working_Level_Peace_Talks_with_Israel_and_Lebanon_%2855207667221%29.jpg)
 
-El embajador israelí Yechiel Leiter, con el secretario de Estado Marco Rubio y la embajadora libanesa Nada Hamadeh Moawad, en Washington, en abril de 2026.
+Yechiel Leiter, embajador israelí, con Marco Rubio y la embajadora libanesa Nada Hamadeh Moawad, en Washington, en abril de 2026.
 
 Foto: Departamento de Estado de EE. UU. / Wikimedia Commons (dominio público)
 
