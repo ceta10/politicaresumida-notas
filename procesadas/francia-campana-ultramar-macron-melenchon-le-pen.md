@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-campana-ultramar-macron-melenchon-le-pen/01.jpg)
 
-Marine Le Pen, candidata del Rassemblement National, durante un acto de los Patriotas por Europa en Madrid, el 8 de febrero de 2025.
+Marine Le Pen, en un acto de los Patriotas por Europa en Madrid, el 8 de febrero de 2025.
 
 Foto: Vox España (CC0)
 
@@ -27,6 +27,8 @@ Macron llegó el viernes a Martinica, su primera visita a la isla desde 2018, se
 El viernes por la tarde, en el fuerte Saint-Louis de Fort-de-France, anunció nuevos medios contra el narcotráfico: una antena de la unidad nacional de policía judicial de la gendarmería con competencia en todas las Antillas, una brigada náutica de la policía de fronteras, radares en el sur de Guadalupe, escáneres de gran capacidad en los puertos y un segundo avión de aduanas «en las próximas semanas». Según el propio presidente, las incautaciones en el mar alcanzaron 35 toneladas, a las que se suman siete en los últimos días.
 
 El sábado 12, en Guadalupe, inauguró un nuevo hospital universitario y admitió que sus compromisos de 2018 sobre la crisis del agua no dieron los efectos esperados, ya que persisten los cortes rotativos de suministro. Confirmó 20 millones de euros para el organismo público que asumirá el servicio el 1 de enero y citó a los cargos electos locales al Palacio del Elíseo el 15 de enero para cerrar un plan de financiación a veinte años. También confirmó un tercer plan contra los sargazos que duplica el presupuesto, de unos 107 millones de euros según Le Monde y AFP y 108 según Outre-mer La 1ère. La gira sigue el domingo en San Martín.
+
+[video-youtube: kOTJkKhvrb8 | Emmanuel y Brigitte Macron llegan a Guadalupe | AFP]
 
 **Mélenchon: el voto de protesta y la abstención**
 
