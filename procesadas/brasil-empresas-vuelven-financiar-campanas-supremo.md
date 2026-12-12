@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-empresas-vuelven-financiar-campanas-supremo/01.jpg)
 
-Paulo Paim, Hugo Motta, Davi Alcolumbre, Lula da Silva y Carlos Veras en la promulgación de otras dos enmiendas, en el Senado, el 16 de octubre de 2026.
+Lula da Silva, Davi Alcolumbre y Hugo Motta, entre otros, en un acto en el Senado, el 16 de octubre de 2026.
 
 Foto: Carolina Curi / Agência Senado, vía Wikimedia Commons (CC BY-SA 4.0)
 
@@ -36,7 +36,7 @@ La enmienda completa se aprobó en segunda vuelta por 362 votos contra 121 y dos
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-empresas-vuelven-financiar-campanas-supremo/02.jpg)
 
-El diputado Doutor Luizinho (izquierda), autor del cambio, y el senador Randolfe Rodrigues con la Copa Libertadores del Flamengo, en la Cámara, el 12 de noviembre de 2025.
+El diputado Doutor Luizinho (izquierda) y el senador Randolfe Rodrigues, en la Cámara, el 12 de noviembre de 2025.
 
 Foto: Vinicius Loures / Câmara dos Deputados, vía Wikimedia Commons (CC BY 3.0)
 

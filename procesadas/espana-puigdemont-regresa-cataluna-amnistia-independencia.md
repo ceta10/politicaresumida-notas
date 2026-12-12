@@ -6,7 +6,7 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/8d/Retorn_del_Molt_Honorable_President_Carles_Puigdemont_al_Parlament_02.jpg)
 
-*Seguidores de Carles Puigdemont, con banderas independentistas, esperan su llegada al parque de la Ciutadella, en Barcelona, el 12 de diciembre de 2026.*
+Seguidores de Puigdemont con banderas independentistas esperan su llegada a la Ciutadella, el 12 de diciembre de 2026.
 
 Foto: Aniol / Wikimedia Commons (CC0).
 
@@ -38,7 +38,7 @@ Con esa doctrina, el magistrado Pablo Llarena dejó sin efecto, de forma provisi
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e9/Retorn_del_Molt_Honorable_President_Carles_Puigdemont_al_Parlament_07.jpg)
 
-*La multitud, con teléfonos móviles en alto, ante el escenario instalado para recibir a Puigdemont en el parque de la Ciutadella, el 12 de diciembre de 2026.*
+La multitud ante el escenario instalado para recibir a Puigdemont en la Ciutadella, el 12 de diciembre de 2026.
 
 Foto: Aniol / Wikimedia Commons (CC0).
 

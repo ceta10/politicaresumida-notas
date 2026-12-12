@@ -8,7 +8,7 @@ Ulrich Siegmund, de 36 años, jefe del gobierno de ese estado del este de Aleman
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-afd-sajonia-anhalt-tratados-tv-publica-voto/01.jpg)
 
-*Ulrich Siegmund, de la AfD, hoy jefe de gobierno de Sajonia-Anhalt, en un acto de campaña en Magdeburgo, el 28 de julio de 2026.*
+Ulrich Siegmund (AfD), jefe de gobierno de Sajonia-Anhalt, en un acto en Magdeburgo, el 28 de julio de 2026.
 
 Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0).
 
@@ -52,7 +52,7 @@ El viernes 11, Steffen Meyer, vicevocero del gobierno federal, dijo que el plan 
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-afd-sajonia-anhalt-tratados-tv-publica-voto/02.jpg)
 
-*Norbert Himmler, director general del canal público ZDF, durante un debate sobre las cadenas públicas en el congreso re:publica, el 18 de mayo de 2026.*
+Norbert Himmler, director general del ZDF, en el congreso re:publica, el 18 de mayo de 2026.
 
 Foto: Stefanie Loos / re:publica, vía Wikimedia Commons (CC BY-SA 4.0).
 

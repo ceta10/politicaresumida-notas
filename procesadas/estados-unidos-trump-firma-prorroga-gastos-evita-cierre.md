@@ -6,7 +6,7 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cf/P20260624JB-0474_%2855358826224%29.jpg)
 
-Donald Trump y el líder de la mayoría del Senado, John Thune, caminan por el Capitolio el 24 de junio de 2026, antes de un almuerzo con la conducción republicana.
+Donald Trump y John Thune caminan por el Capitolio, el 24 de junio de 2026.
 
 Foto: Joyce N. Boghosian / Casa Blanca (dominio público), vía Wikimedia Commons.
 
@@ -40,7 +40,7 @@ Votaron en contra 14 senadores: diez demócratas (el Partido Demócrata es de ce
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/b7/Democratic_senators-elect_meet_with_Chuck_Schumer_in_November_2026.jpg)
 
-Chuck Schumer (centro), con once senadores electos demócratas, entre ellos Sherrod Brown, Roy Cooper y Abdul El-Sayed, durante la orientación para legisladores nuevos en noviembre de 2026.
+Chuck Schumer, con senadores electos demócratas, en la orientación a legisladores nuevos, en noviembre de 2026.
 
 Foto: Senado de EE. UU. (dominio público), vía Wikimedia Commons.
 
