@@ -5,7 +5,10 @@
 **Cerca de 20 partidos, desde liberales hasta la izquierda y los outsiders, rubricarán el 15 de diciembre un compromiso para presentar una sola fórmula presidencial. Buscan capitalizar la crisis del Partido Colorado, pero deberán superar rivalidades internas y casi ocho décadas de hegemonía oficialista.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-oposicion-pacto-candidato-unico-2028/01.jpg)
-*Soledad Núñez, intendenta de Asunción por la Alianza Juntos por Asunción, en un foro económico en 2019. Foto: World Economic Forum / Greg Beadle (CC BY 2.0).*
+
+Soledad Núñez, hoy intendenta de Asunción por la Alianza Juntos por Asunción, en un foro económico en 2019.
+
+Foto: World Economic Forum / Greg Beadle (CC BY 2.0).
 
 La oposición paraguaya prepara para el martes 15 de diciembre, a las 10:00, la firma de un "compromiso de unidad" para llegar a las elecciones generales de 2028 con una sola fórmula de presidente y vicepresidente. Lo confirmaron en los últimos días el senador Ever Villalba, del Partido Liberal Radical Auténtico (PLRA), y el presidente de ese partido, Alcides Riveros, y volvió a ratificarlo este sábado el gobernador del departamento Central, Ricardo Estigarribia, también liberal y precandidato presidencial.
 
@@ -32,7 +35,10 @@ La Asociación Nacional Republicana (ANR), el Partido Colorado, gobierna desde 1
 En las elecciones presidenciales de 2023, según el cómputo definitivo, Peña ganó con 43,93% de los votos, seguido por Efraín Alegre (28,25%), liberal y candidato de una coalición opositora, y por Paraguayo "Payo" Cubas (23,56%), de Cruzada Nacional. En el Senado, la ANR comenzó el período 2023-2028 con 23 de las 45 bancas.
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-oposicion-pacto-candidato-unico-2028/02.jpg)
-*Horacio Cartes, presidente del Partido Colorado, en un acto oficial durante su mandato como presidente del país. Foto: Cancillería del Ecuador (CC BY-SA 2.0).*
+
+Horacio Cartes, presidente del Partido Colorado, en un acto oficial durante su mandato como presidente del país.
+
+Foto: Cancillería del Ecuador (CC BY-SA 2.0).
 
 Hoy el oficialismo también atraviesa tensiones. Según El Nacional, el movimiento Honor Colorado, que lidera Cartes y llevó a Peña y a Alliana al poder, enfrenta diferencias sobre la conducción: Alliana fue instalado como precandidato presidencial, pero Cartes manifestó su preferencia por el ministro Juan Carlos Baruja. Además, un grupo de senadores colorados disidentes, entre ellos Colym Soroka, se reunió a comienzos de diciembre para explorar un bloque propio.
 
@@ -41,8 +47,11 @@ Aun así, el oficialismo conserva palancas en el Congreso. El 9 de diciembre, AB
 **Quiénes forman el bloque opositor**
 
 - **PLRA.** Fundado en 1887 y heredero del viejo Partido Liberal, es el mayor partido opositor. Se define liberal y suele ubicarse en el centro. Lo preside Riveros.
+
 - **Yo Creo.** Movimiento de Miguel Prieto, exintendente (alcalde) de Ciudad del Este, que promueve la renovación política y la lucha contra la corrupción. Obtuvo reconocimiento oficial como partido en 2025. La Cámara de Diputados destituyó a Prieto en agosto de 2025, por 47 votos contra 30, tras una intervención municipal que señaló presuntas irregularidades administrativas. La Política Online recogió que, incluso en el oficialismo, se admite que esa intervención lo catapultó como figura nacional.
+
 - **Cruzada Nacional.** Partido liderado por Cubas, de perfil antisistema y nacionalista. Tiene cinco senadores y confirmó en octubre la candidatura presidencial de la senadora Yolanda Paredes. Según Villalba, "el equipo de Yolanda Paredes" está entre los convocados.
+
 - **Frente Guasu y otros.** El Frente Guasu es la coalición de izquierda ligada a Lugo; Sixto Pereira, de su espacio, estuvo en la reunión previa. También participaron el Partido Democrático Progresista y Paraguay Pyahurã, entre otros.
 
 **Las cifras: qué dicen las urnas y qué dicen las encuestas**

@@ -2,7 +2,7 @@
 
 **Trump recibe el G20 en su club de Miami: cena con Xi, Sudáfrica excluida y pocas chances de grandes acuerdos**
 
-**Desde este lunes, Estados Unidos aloja la cumbre de las 20 mayores economías en un resort del presidente republicano Donald Trump. La Casa Blanca anticipa un pacto con Vietnam y una cena con el líder chino, pero ningún anuncio mayor, mientras su aprobación cae a mínimos y los demócratas se preparan para dominar el Congreso.**
+**Desde este lunes, Estados Unidos aloja la cumbre de las 20 mayores economías en un resort del presidente Donald Trump. La Casa Blanca anticipa un pacto con Vietnam y una cena con el líder chino, pero ningún anuncio mayor, mientras los demócratas se preparan para dominar el Congreso.**
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/43/P20261119DT-0349_%2855662747706%29.jpg)
 

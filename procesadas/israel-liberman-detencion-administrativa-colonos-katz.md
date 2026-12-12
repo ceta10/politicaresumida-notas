@@ -34,7 +34,7 @@ The Jerusalem Post citó a un ex funcionario del Shin Bet según el cual Zini in
 
 Desde la suspensión, el aparato de seguridad usó órdenes de restricción, como arrestos domiciliarios y prohibiciones de entrar a Cisjordania. Según datos del Ejército citados por el diario libanés An-Nahar, hay unas 45 vigentes contra israelíes.
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e8/Israel_Katz%2C_the_appointed_Minister_of_Defence_of_Israel_and_the_outgoing_minister%2C_Yoav_Galant%2C_November_2024._I.jpeg)
+![](https://upload.wikimedia.org/wikipedia/commons/a/a7/Israel_Katz%2C_the_appointed_Minister_of_Defence_of_Israel_and_the_outgoing_minister%2C_Yoav_Galant%2C_November_2024._II.jpeg)
 
 Israel Katz, entonces ministro de Defensa entrante, y su antecesor Yoav Galant, ambos del Likud, en el traspaso de noviembre de 2024.
 

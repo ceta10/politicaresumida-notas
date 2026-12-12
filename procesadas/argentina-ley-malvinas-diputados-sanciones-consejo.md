@@ -6,7 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-ley-malvinas-diputados-sanciones-consejo/01.jpg)
 
-*Martín Menem, presidente de la Cámara de Diputados, en su discurso tras ser elegido para el cargo, en diciembre de 2023. Foto: Cámara de Diputados de la Nación (dominio público).*
+Martín Menem, presidente de la Cámara de Diputados, en su discurso tras ser elegido para el cargo, en diciembre de 2023.
+
+Foto: Cámara de Diputados de la Nación (dominio público).
 
 La Cámara de Diputados se reunirá el miércoles 16 de diciembre, a las 12, para tratar la Ley de Defensa de la Soberanía Nacional, conocida como «ley Malvinas». El pedido de sesión especial lo firmó el jefe del bloque de La Libertad Avanza (LLA, el partido de Javier Milei, de derecha libertaria), Gabriel Bornoroni, el viernes 11, según La Nación. El temario incluye primero la reforma electoral que suspende las PASO (las primarias abiertas, simultáneas y obligatorias), segundo esta ley y tercero el nuevo régimen de biocombustibles, de acuerdo con Clarín e Infobae.
 
@@ -36,7 +38,9 @@ El bloque de Unión por la Patria (peronismo de centroizquierda) presentó un di
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-ley-malvinas-diputados-sanciones-consejo/02.jpg)
 
-*Germán Martínez, jefe del bloque de Unión por la Patria en Diputados, en una reunión de comisión en febrero de 2025. Foto: Cámara de Diputados de la Nación (dominio público).*
+Germán Martínez, jefe del bloque de Unión por la Patria en Diputados, en una reunión de comisión en febrero de 2025.
+
+Foto: Cámara de Diputados de la Nación (dominio público).
 
 **Las objeciones**
 
