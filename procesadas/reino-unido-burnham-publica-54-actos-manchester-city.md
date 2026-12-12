@@ -36,7 +36,7 @@ Al-Mubarak preside el club desde 2008, cuando el jeque Mansour bin Zayed Al Nahy
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/reino-unido-burnham-publica-54-actos-manchester-city/02.jpg)
 
-Khaldoon al-Mubarak, presidente del Manchester City, de traje oscuro y segundo desde la izquierda, en la Casa Blanca el 18 de marzo de 2025.
+Khaldoon al-Mubarak (segundo desde la izquierda), presidente del Manchester City, en la Casa Blanca, en marzo de 2025.
 
 Foto: Casa Blanca, vía Wikimedia Commons (dominio público)
 
