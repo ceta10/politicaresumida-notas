@@ -1,8 +1,9 @@
 {
- "fijas": {},
+ "fijas": {
+  "3": "cuba-protestas-calles-apagones-represion"
+ },
  "apertura": "cuba-trump-propuesta-lideres-exilio-turquia",
  "relacionadasApertura": [
-  "cuba-protestas-calles-apagones-represion",
   "cuba-crisis-politica-regimen-diaz-canel-poder"
  ]
 }
