@@ -54,7 +54,7 @@ The Observer, que cita fuentes anónimas, añade que el Gobierno se enfrió ante
 
 El obstáculo central son los sindicatos. Los sindicatos financian al laborismo, fundado en 1900 por el movimiento obrero: según la BBC le dieron casi 43 millones de libras desde 2020. Paul Nowak, secretario general de la central TUC, avisó a Politico que un tope podría ser «un paso atrás» si captura los aportes sindicales, que describió como la forma más transparente de financiación. Los dirigentes sindicales estaban divididos: Sharon Graham, de Unite, apoyó un límite, mientras Gary Smith, de GMB, dijo que algunas enmiendas le parecían «mal pensadas». El Instituto de Investigación de Políticas Públicas (IPPR), un centro de estudios, replica que no es lo mismo un multimillonario con un cheque que miles de trabajadores aportando unas libras. La diputada laborista Stella Creasy pide hoy un tope de 100.000 libras para todos los donantes. En septiembre retiró una enmienda propia, que eximía a los sindicatos, tras promesas del Gobierno.
 
-La oposición conservadora también cuestiona al laborismo. El lord conservador Johnson de Lainston le reprochó en septiembre un «doble rasero» por los sindicatos. Las fuentes consultadas no muestran una posición unificada del Partido Conservador, de centroderecha, sobre el tope.
+La oposición conservadora también cuestiona al laborismo. El lord conservador Johnson de Lainston le reprochó en septiembre un «doble rasero» por los sindicatos. Los medios consultados no muestran una posición unificada del Partido Conservador, de centroderecha, sobre el tope.
 
 **Qué piensa la gente y dónde está cada partido**
 
@@ -64,6 +64,6 @@ Eso no es lo mismo que el respaldo electoral. En las elecciones de 2024, el Part
 
 **Qué cambia y qué mirar**
 
-Si los lores aprueban un tope, el Gobierno puede rechazarlo en los Comunes, aunque con costo político: ONG, encuestas y varios laboristas empujan hacia el límite. Si no, el Gobierno apuesta a que el grupo de trabajo traiga una propuesta propia, quizá en una ley futura. Las fuentes consultadas no precisan si habrá votaciones el lunes.
+Si los lores aprueban un tope, el Gobierno puede rechazarlo en los Comunes, aunque con costo político: ONG, encuestas y varios laboristas empujan hacia el límite. Si no, el Gobierno apuesta a que el grupo de trabajo traiga una propuesta propia, quizá en una ley futura. Los medios consultados no precisan si habrá votaciones el lunes.
 
 Para el Gobierno el momento es delicado: el jueves presenta su plan a diez años. Para Reform, la forma final de la ley dirá si alguna donación queda alcanzada.

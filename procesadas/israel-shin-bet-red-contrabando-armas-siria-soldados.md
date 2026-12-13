@@ -38,11 +38,11 @@ La acusación sostiene que en julio ese hijo le contó a su padre lo que hacía 
 
 Según Ynet y JDN, el día después del noveno contrabando el hijo habría vendido a familiares tres armas largas por 52.000 séqueles. Los familiares fueron detenidos más tarde. La acusación afirma que, cuando los tres supieron que habían detenido a esos familiares, trasladaron las armas restantes a un terreno cercano en un auto y un cuatriciclo, con el fin de obstruir la investigación.
 
-El padre enfrenta cargos de importación ilegal de armas, ayuda al tráfico, tenencia, porte y transporte de armas, daño a la soberanía del Estado en las fronteras y obstrucción de la justicia, según Ynet. Los cargos concretos contra los hijos, que presentó la fiscalía militar, no se detallaron en las fuentes consultadas.
+El padre enfrenta cargos de importación ilegal de armas, ayuda al tráfico, tenencia, porte y transporte de armas, daño a la soberanía del Estado en las fronteras y obstrucción de la justicia, según Ynet. Los cargos concretos contra los hijos, que presentó la fiscalía militar, no se detallaron en los medios consultados.
 
 **Quiénes son los soldados investigados**
 
-Maariv informó que entre los detenidos hay cinco militares de carrera, de varias unidades de la División Bashan y de la brigada de montaña 810, y del batallón de artillería 334. El portal Report.az, citando a la fiscalía, ubicó a los dos hijos en la brigada 810, que opera en la zona del monte Hermón y el monte Dov, en la frontera con Siria y el Líbano. Ni el Ejército ni el Ministerio de Defensa publicaron en las fuentes consultadas una declaración propia sobre el caso.
+Maariv informó que entre los detenidos hay cinco militares de carrera, de varias unidades de la División Bashan y de la brigada de montaña 810, y del batallón de artillería 334. El portal Report.az, citando a la fiscalía, ubicó a los dos hijos en la brigada 810, que opera en la zona del monte Hermón y el monte Dov, en la frontera con Siria y el Líbano. Ni el Ejército ni el Ministerio de Defensa publicaron, según los medios consultados, una declaración propia sobre el caso.
 
 Kan agregó un dato de una sola fuente: un militar le dijo hace dos semanas, cuando empezaron las detenciones, que una de las brigadas del norte "quedó casi sin suboficiales porque todos fueron llevados a declarar o detenidos".
 

@@ -37,7 +37,9 @@ Foto: Tia Dufour / DHS / Wikimedia Commons (dominio público)
 En la primera ronda, el 1 de diciembre, el Consejo de la Judicatura anunció que las partes habían acordado resolver tres de los cuatro puntos pendientes. Según Shafaq News y Al-Araby Al-Jadeed, esos tres temas fueron:
 
 - los ingresos petroleros y no petroleros;
+
 - la gestión de los campos petroleros y de los pasos fronterizos, con el sistema aduanero automatizado ASYCUDA, respaldado por la ONU, y el cierre del contrabando;
+
 - la aceleración del presupuesto federal de 2027.
 
 El cuarto punto, el militar, quedó abierto. Barzani y Talabani propusieron reforzar con personal y equipo a los Guardias de Frontera, un cuerpo federal que ya está en el terreno, o crear una policía de frontera, en lugar de llevar tropas del Ejército, según esas fuentes. Según Al-Araby Al-Jadeed, Zaidi puso una condición: que la fuerza dependa directamente de él como comandante en jefe.
