@@ -45,8 +45,11 @@ Según el borrador que describió Ynet, el período empieza con el fin de la ope
 Esos detalles salen de un borrador que todavía pasa por revisión legal, según Ynet, así que podrían cambiar antes de la votación. Algo similar ocurre con otros puntos que publicó solo ese medio:
 
 - Amit nombraría al presidente y a otros cuatro miembros, y el gobierno le recomendaría consultar al vicepresidente de la Corte, Noam Sohlberg, al presidente del Estado, Isaac Herzog, jefe de Estado sin partido, y al presidente de la Knéset.
+
 - Los tribunales recibirían una partida única de 25 millones de séqueles y 25 puestos temporales.
+
 - Amit evalúa designar a dos jueces retirados de la Corte Suprema. Entre los candidatos a presidirla figuran la ex presidenta del tribunal Esther Hayut, el ex presidente interino Uzi Vogelman y los jueces retirados Elyakim Rubinstein, Meni Mazuz y Anat Baron. Es información de Ynet, sin confirmación de otros medios.
+
 - Algunos miembros serían figuras públicas, como militares retirados sin posiciones públicas en los últimos tres años.
 
 The Yeshiva World, un medio ultraortodoxo, agregó que el gobierno estudia permitir que la comisión determine la responsabilidad personal de funcionarios sin emitir recomendaciones sobre su futuro, para acortar la investigación. Es un dato de una sola fuente.
@@ -65,4 +68,4 @@ Había planes de realizar la reunión en el kibutz Nir Oz, en la frontera con Ga
 
 Si el gabinete aprueba la resolución, la decisión pasará a Amit, que deberá elegir al presidente y a los miembros. Eisenkot y Amit acordaron reunirse en las próximas semanas, según el comunicado del gobierno. Ynet precisó que el primer ministro no le pidió formalmente a Amit que arme la comisión, sino que le informó que esa responsabilidad le correspondería tras la resolución del gobierno.
 
-La oposición de derecha, que el sábado fue a la calle contra el nuevo gobierno, todavía no había reaccionado de manera pública a esta decisión en las fuentes consultadas.
+La oposición de derecha, que el sábado fue a la calle contra el nuevo gobierno, todavía no había reaccionado de manera pública a esta decisión en los medios consultados.

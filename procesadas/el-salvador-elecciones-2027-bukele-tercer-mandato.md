@@ -6,7 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-elecciones-2027-bukele-tercer-mandato/01.jpg)
 
-*El presidente Nayib Bukele, candidato de Nuevas Ideas a un tercer mandato, en un acto oficial en 2021. Foto: Casa Presidencial de El Salvador (CC0), vía Wikimedia Commons.*
+El presidente Nayib Bukele, candidato de Nuevas Ideas a un tercer mandato, en un acto oficial en 2021.
+
+Foto: Casa Presidencial de El Salvador (CC0), vía Wikimedia Commons.
 
 El Tribunal Supremo Electoral (TSE), el organismo que organiza y arbitra las elecciones en El Salvador, confirmó que las cinco fórmulas presidenciales que se presentaron están oficialmente inscritas. Las dos últimas en recibir la notificación fueron las del Frente Farabundo Martí para la Liberación Nacional (FMLN) y de Fraternidad Patriota Salvadoreña (FPS), el martes 8 de diciembre, según informó la agencia EFE. Con eso quedó cerrado el proceso para votar el 28 de febrero de 2027, en una sola jornada, a presidente y vicepresidente, 60 diputados y 44 concejos municipales, en total 582 cargos.
 
@@ -32,7 +34,9 @@ Antes, en 2023, la Asamblea había reducido de 84 a 60 los escaños y de 262 a 4
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-elecciones-2027-bukele-tercer-mandato/02.jpg)
 
-*Simpatizantes del FMLN frente al Tribunal Supremo Electoral el 17 de noviembre de 2026, cuando Rafael Aguirre presentó su candidatura presidencial. Foto: La Prensa Gráfica (CC BY 4.0), vía Wikimedia Commons.*
+Simpatizantes del FMLN frente al Tribunal Supremo Electoral el 17 de noviembre de 2026, cuando Rafael Aguirre presentó su candidatura presidencial.
+
+Foto: La Prensa Gráfica (CC BY 4.0), vía Wikimedia Commons.
 
 **Lo que dicen las urnas y las encuestas**
 

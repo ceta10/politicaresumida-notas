@@ -33,9 +33,13 @@ A los 132 diputados del PP se suman 2 de Unión del Pueblo Navarro (UPN), partid
 El origen del choque es un documento de diez páginas, titulado «Requerimientos del Partido Popular para el traspaso de poderes», que el equipo de Feijóo envió al de Sánchez. El Mundo lo publicó en exclusiva el 6 de diciembre y el PP lo difundió después. Según RTVE y El Mundo, pide al Gobierno en funciones, entre otras cosas, que:
 
 - no conceda indultos, una referencia al posible perdón al exfiscal general del Estado, Álvaro García Ortiz;
+
 - no adquiera gastos extraordinarios ni compromisos plurianuales, ni conceda subvenciones o publicidad institucional;
+
 - no haga nombramientos fuera del «despacho ordinario», en particular en las Fuerzas Armadas, la Policía, la Guardia Civil, el Centro Nacional de Inteligencia y las embajadas;
+
 - no realice operaciones empresariales a través de la Sociedad Estatal de Participaciones Industriales (SEPI), el holding público;
+
 - le entregue datos detallados de las cuentas públicas: déficit, deuda, gastos pendientes de pago y previsiones macroeconómicas.
 
 Según El Mundo, la mitad del texto —cinco páginas y 34 medidas— se dedica a pedir información económica. RTVE lo califica de «inédito» por su extensión en la historia de los traspasos de la democracia. La portavoz del PP en el Congreso, Ester Muñoz, acusó a Moncloa de «deslealtad absoluta» por la filtración, algo que el PP atribuye al Gobierno sin que las fuentes consultadas lo acrediten. Muñoz también anunció que el PP va a «levantar las alfombras» y revisar el gasto «euro a euro» cuando llegue al poder.
@@ -71,9 +75,13 @@ Onda Cero señala diferencias en inmigración, en política exterior y en la «p
 **Qué viene**
 
 - **15 de diciembre:** se conoce el dato definitivo de inflación, base para que el Gobierno en funciones apruebe la subida de pensiones de 2027, anunciada en un 3,5 %, según RTVE.
+
 - **17 y 18 de diciembre:** Consejo Europeo en Bruselas. Sin el debate presupuestario, tendrá poco contenido; El Debate señala que el Gabinete de Sánchez aún no confirmaba su asistencia.
+
 - **23 de diciembre:** se constituyen el Congreso y el Senado y se eligen sus presidencias.
+
 - **28 y 29 de diciembre:** fechas que se barajan para la ronda de consultas del Rey Felipe VI con los partidos, antes de proponer un candidato.
+
 - **Enero:** La Razón prevé la investidura el 7 u 8 de enero; Onda Cero habla de la segunda quincena. Feijóo, según La Razón, quiere tener el Gobierno en marcha el 15.
 
 **Por qué importa**

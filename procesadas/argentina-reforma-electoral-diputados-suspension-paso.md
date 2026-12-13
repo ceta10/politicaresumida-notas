@@ -4,11 +4,13 @@
 
 **El proyecto del Gobierno de Javier Milei suspende por un año las primarias obligatorias, un gasto que la Casa Rosada considera innecesario, e inhabilita a condenados en segunda instancia. La oposición lo objeta y Diputados lo vota el miércoles con los números ajustados.**
 
-El miércoles 16 de diciembre, a las 12, la Cámara de Diputados intentará convertir en ley la reforma electoral que el Gobierno de Javier Milei (presidente por La Libertad Avanza, fuerza libertaria de derecha) envió al Congreso en abril. Si el texto se aprueba tal como llegó del Senado, en 2027 no habrá primarias nacionales obligatorias —las llamadas PASO, siglas de Primarias Abiertas, Simultáneas y Obligatorias— y las personas condenadas en segunda instancia por delitos dolosos no podrán ser candidatas ni ocupar cargos en la administración nacional.
-
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-reforma-electoral-diputados-suspension-paso/01.jpg)
 
-*Martín Menem, presidente de la Cámara de Diputados por La Libertad Avanza, en el recinto durante la sesión preparatoria del 7 de diciembre de 2023. Foto: Cámara de Diputados de la Nación (dominio público).*
+Martín Menem, presidente de la Cámara de Diputados por La Libertad Avanza, en el recinto durante la sesión preparatoria del 7 de diciembre de 2023.
+
+Foto: Cámara de Diputados de la Nación (dominio público).
+
+El miércoles 16 de diciembre, a las 12, la Cámara de Diputados intentará convertir en ley la reforma electoral que el Gobierno de Javier Milei (presidente por La Libertad Avanza, fuerza libertaria de derecha) envió al Congreso en abril. Si el texto se aprueba tal como llegó del Senado, en 2027 no habrá primarias nacionales obligatorias —las llamadas PASO, siglas de Primarias Abiertas, Simultáneas y Obligatorias— y las personas condenadas en segunda instancia por delitos dolosos no podrán ser candidatas ni ocupar cargos en la administración nacional.
 
 **Qué cambia para los votantes**
 
@@ -17,10 +19,15 @@ La suspensión de las PASO es la medida más visible, pero rige solo para 2027: 
 El resto de los cambios es permanente, según el texto que describieron la Cámara de Diputados y el sitio especializado DePolítica:
 
 - **Ficha Limpia.** Queda inhabilitado quien tenga una condena de segunda instancia por un delito doloso, tanto para ser candidato como para ser ministro, secretario o integrante de organismos estatales. El recurso contra la condena no frena la inhabilitación.
+
 - **Boleta Única de Papel.** Se suma un casillero para votar con una sola marca a todos los candidatos de un mismo partido.
+
 - **Publicidad.** El espacio gratuito que los medios deben ceder a los partidos baja del 5% al 2,5% de su programación, y los avisos podrán difundirse también fuera del período de campaña.
+
 - **Debate presidencial.** Será obligatorio solo antes de una segunda vuelta.
+
 - **Veda.** Se elimina para comercios y espectáculos el día de la elección.
+
 - **Parlasur.** Los representantes argentinos en el Parlamento del Mercosur dejarían de elegirse por voto directo y serían designados por el Congreso.
 
 **El problema que dice resolver el Gobierno**
@@ -45,7 +52,9 @@ El peronismo, principal fuerza de oposición, votará en contra. La diputada Van
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-reforma-electoral-diputados-suspension-paso/02.jpg)
 
-*Germán Martínez, jefe del bloque de Unión por la Patria, habla en un plenario de comisiones de Diputados en febrero de 2025. Foto: Cámara de Diputados de la Nación (dominio público).*
+Germán Martínez, jefe del bloque de Unión por la Patria, habla en un plenario de comisiones de Diputados en febrero de 2025.
+
+Foto: Cámara de Diputados de la Nación (dominio público).
 
 Hay tres críticas centrales. La primera es política: La Nación e Infobae señalan que, sin primarias, al peronismo le costaría más definir su candidato presidencial, dado el enfrentamiento entre sus dirigentes, y que Karina Milei, secretaria general de la Presidencia, ganaría margen para armar las listas de La Libertad Avanza. El comunicado oficial no menciona ese efecto.
 
@@ -68,7 +77,9 @@ En las elecciones legislativas del 26 de octubre de 2025, La Libertad Avanza obt
 Sobre las PASO, las encuestas muestran más apoyo que rechazo, pero con fuerte sesgo partidario:
 
 - Pulso Research (7 al 16 de noviembre de 2026, 1.552 casos online): 45,5% a favor de eliminarlas y 37,1% en contra.
+
 - Synopsis Consultores (7 al 12 de julio): 49,1% a favor de que no haya PASO en 2027 y 38,7% en contra. Según La Nación, 82,5% de los votantes de La Libertad Avanza las apoya y 69,9% de los peronistas lo rechaza.
+
 - Isasi/Burdman (junio): 65% a favor de la eliminación y 25% en contra. Casa Tres (fines de junio): 44% y 39%.
 
 Son sondeos de opinión, no resultados, y anteriores a la versión final, que suspende en lugar de eliminar. La aprobación del Presidente, en cambio, es baja: 34% según la Universidad de San Andrés (4 al 12 de noviembre, 1.003 casos online) y 35,1% según Zuban Córdoba, en diciembre.

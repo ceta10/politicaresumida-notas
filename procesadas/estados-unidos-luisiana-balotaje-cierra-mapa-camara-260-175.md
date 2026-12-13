@@ -6,7 +6,7 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3d/Julia_Letlow_in_Tallulah%2C_Louisiana_05.jpg)
 
-La republicana Julia Letlow, hasta ahora diputada y electa senadora por Luisiana, en una visita a Tallulah, Luisiana, el 27 de octubre de 2026.
+La republicana Julia Letlow, diputada por el 5.º distrito de Luisiana y electa senadora, que respaldó a Gabe Firment, en una visita a Tallulah el 27 de octubre de 2026.
 
 Foto: Ktkvtsh / Wikimedia Commons (CC BY 4.0).
 
@@ -30,7 +30,7 @@ La legislatura de Luisiana, de mayoría republicana, rehízo el mapa en mayo. El
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jim_Jordan_%2855509441392%29.jpg/1920px-Jim_Jordan_%2855509441392%29.jpg)
 
-El republicano Jim Jordan, de Ohio, hablando en Las Vegas el 30 de agosto de 2026; fue elegido el 10 de noviembre jefe de la bancada republicana en la Cámara.
+El republicano Jim Jordan, de Ohio, que hizo campaña por Blake Miguez en Luisiana, habla en Las Vegas el 30 de agosto de 2026; el 10 de noviembre fue elegido jefe de la bancada republicana en la Cámara.
 
 Foto: Gage Skidmore / Wikimedia Commons (CC BY-SA 4.0).
 
@@ -38,7 +38,7 @@ Foto: Gage Skidmore / Wikimedia Commons (CC BY-SA 4.0).
 
 Gabe Firment (republicano, conservador) es legislador estatal y preside el comité de Seguros de la cámara baja de Luisiana. Hizo campaña con la promesa de asegurar la frontera, apoyar a los agricultores y defender el derecho a portar armas. Lo respaldaron Trump, la actual diputada Julia Letlow, el gobernador Jeff Landry y el senador John Kennedy, todos del Partido Republicano. Letlow dejó la banca porque ganó, por menos de dos puntos, la elección al Senado de noviembre.
 
-Blake Miguez (republicano) integra el Freedom Caucus de Luisiana, un grupo legislativo de línea dura conservadora. Primero quiso desafiar en la interna al senador Bill Cassidy; después pasó a la carrera por el 5.º distrito con el aval de Trump y finalmente se postuló por el 6.º cuando se redibujó el mapa. Contó con el apoyo del Club for Growth, una organización conservadora que defiende los recortes de impuestos y del gasto, que gastó millones en su favor, según Roll Call. Chauna Banks, su rival, es consejera en salud mental y fue concejal de Baton Rouge. La respaldó la exvicepresidenta demócrata Kamala Harris y, con dinero, el gobernador de Illinois, JB Pritzker, un posible candidato presidencial demócrata, según CBS.
+Blake Miguez (republicano) integra el Freedom Caucus de Luisiana, un grupo legislativo de línea dura conservadora. Primero quiso desafiar en la interna al senador Bill Cassidy; después pasó a la carrera por el 5.º distrito con el aval de Trump y finalmente se postuló por el 6.º cuando se redibujó el mapa. Contó con el apoyo del Club for Growth, una organización conservadora que gastó millones en su favor, según Roll Call. Chauna Banks, su rival, es consejera en salud mental y fue concejal de Baton Rouge. La respaldó la exvicepresidenta demócrata Kamala Harris y, con dinero, el gobernador de Illinois, JB Pritzker, un posible candidato presidencial demócrata, según CBS.
 
 Trump apoyó a los dos republicanos y los felicitó en su red Truth Social: «Qué orgulloso estoy de ellos. ¡Van a ser fantásticos nuevos miembros del Congreso!». El presidente de la Cámara, Mike Johnson (republicano por Luisiana, conservador), y Jordan hicieron campaña por Miguez.
 
