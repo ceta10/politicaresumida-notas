@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre/01.jpg)
 
 El presidente José Antonio Kast, con la banda presidencial, en una imagen de marzo de 2026.
+
 Foto: Gobierno de Chile (CC BY 3.0 CL).
 
 La disputa entre el Gobierno de Chile y el Senado por el ritmo de las leyes de seguridad sumó este domingo 13 de diciembre un nuevo cruce. El senador Vlado Mirosevic, del Partido Liberal (centro a centroizquierda), respondió en televisión que el presidente José Antonio Kast “faltó a la verdad” al responsabilizarlo por los retrasos. El mismo día, el ministro de Seguridad, Martín Arrau, del Partido Republicano (derecha), dijo en otro canal que en el Senado “no hay voluntad de avanzar”.
@@ -42,6 +43,7 @@ También anunció que el proyecto para ampliar el plazo de retención de migrant
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre/02.jpg)
 
 El senador Vlado Mirosevic, presidente de la Comisión de Constitución del Senado, en una foto de archivo de 2022.
+
 Foto: Cámara de Diputadas y Diputados de Chile (CC BY-SA 3.0 CL).
 
 **El nudo: la reforma sobre la detención de migrantes**

@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-ley-mape-cierre-reinfo-mineros-bloqueos/01.jpg)
 
 La presidenta Keiko Fujimori, de Fuerza Popular, en un acto oficial el 7 de octubre de 2026.
+
 Foto: Ministerio de la Producción del Perú (dominio público), vía Wikimedia Commons.
 
 El sábado 12 de diciembre, el Senado de Perú aprobó con 40 votos a favor, 13 en contra y dos abstenciones la Ley de la Pequeña Minería y Minería Artesanal, conocida como Ley MAPE. La norma pone fin el 31 de diciembre de 2026 al Registro Integral de Formalización Minera (Reinfo) y abre una etapa de adecuación de un año, durante todo 2027, para los mineros que mantengan su inscripción vigente. Según el diario Perú21, el texto quedó en manos del Poder Ejecutivo para su promulgación.
@@ -36,6 +37,7 @@ El apoyo vino de Fuerza Popular, el partido de la presidenta (derecha, fundado e
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-ley-mape-cierre-reinfo-mineros-bloqueos/02.jpg)
 
 Zona de minería ilegal de oro en Madre de Dios, en el sudeste de Perú, vista desde el aire en noviembre de 2019 (foto de archivo).
+
 Foto: Ministerio de Defensa del Perú (CC BY 2.0), vía Wikimedia Commons.
 
 **Una semana de bloqueos**
