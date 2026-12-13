@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-supremo-escala-5x2-aplazamiento-16-diciembre/01.jpg)
 
 El presidente Lula (izquierda) en la ceremonia de promulgación de la enmienda que pone fin a la escala 6x1, el 16 de octubre en el Senado.
+
 Foto: Ricardo Stuckert / Presidencia de la República (CC BY-SA 4.0), vía Wikimedia Commons.
 
 El miércoles 16 de diciembre debería comenzar en Brasil la primera etapa del fin de la llamada «escala 6x1», el régimen en que se trabajan seis días y se descansa uno. Desde esa fecha, el tope semanal baja de 44 a 42 horas, todos los empleados tienen derecho a dos días de descanso remunerado por semana y el salario no puede reducirse. El Supremo Tribunal Federal (STF), la máxima corte del país, empieza a juzgar el lunes 14 si mantiene esa fecha o la aplaza, a pedido de las patronales y con el respaldo del fiscal general.
@@ -40,6 +41,7 @@ El viernes 11 se sumó el procurador general de la República, Paulo Gonet, jefe
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-supremo-escala-5x2-aplazamiento-16-diciembre/02.jpg)
 
 El ministro Flávio Dino, relator de las demandas, durante una sesión del Supremo en septiembre de 2025.
+
 Foto: Gustavo Moreno/STF, vía Wikimedia Commons.
 
 **El voto de Dino y lo que decide el Supremo**
@@ -49,9 +51,13 @@ El relator de las cuatro acciones es el ministro Flávio Dino, exgobernador del 
 Este domingo 13, Dino adelantó su voto. Sostiene que no hay razones constitucionales para un aplazamiento general: son «deliberaciones válidas y legítimas del poder constituyente derivado», y solo cabría mover los plazos del Congreso si se demostrara una violación clara de la proporcionalidad. Admite que la enmienda tiene «contradicciones e insuficiencias» y propone reglas de transición:
 
 - Sin convenio colectivo, las empresas pueden repartir las 42 horas en cinco días de 8 horas y 24 minutos, sin pagar horas extras por esos 24 minutos, hasta el 15 de diciembre de 2027.
+
 - Las cláusulas de convenios incompatibles con la enmienda pierden efecto el 16 de diciembre, pero sindicatos y empresas tienen 90 días para renegociar contrapartidas.
+
 - Siguen válidos los regímenes especiales, como el de 12 horas de trabajo por 36 de descanso, si respetan los nuevos límites.
+
 - Los empleados de empresas contratadas por el Estado tienen el segundo descanso desde el 16 de diciembre, y el Estado debe responder en 180 días los pedidos de recomposición económica.
+
 - Pide al Congreso un trato diferenciado para micro y pequeñas empresas, sin eximirlas del régimen constitucional.
 
 Gonet y Dino coinciden en que la reforma es constitucional y se separan en el calendario y en el reparto de la jornada: para el fiscal, distribuir 42 horas en cinco jornadas de 8 h 24 min exige autorización colectiva; Dino lo permite aun sin acuerdo.

@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-kicillof-reeleccion-indefinida-intendentes/01.jpg)
 
 El gobernador bonaerense Axel Kicillof, con los brazos en alto en la Legislatura provincial, en el inicio de las sesiones de 2025.
+
 Foto: Cámara de Diputados de la Provincia de Buenos Aires (CC BY 4.0).
 
 El gobernador de la provincia de Buenos Aires, Axel Kicillof, un economista peronista reelegido en 2023 con el 44,94% de los votos según la Junta Electoral bonaerense, impulsa que la Legislatura provincial elimine el límite de dos mandatos consecutivos para los intendentes. La iniciativa volvió a la agenda esta semana en el Senado provincial, pero hasta este domingo 13 de diciembre no tenía dictamen —el informe de una comisión que habilita llevar un proyecto al recinto— ni fecha de votación, según Infobae y La Nación.
@@ -32,6 +33,7 @@ Fuentes del Ejecutivo bonaerense dijeron a Infobae que "no es importante quién 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-kicillof-reeleccion-indefinida-intendentes/02.jpg)
 
 Sergio Massa, líder del Frente Renovador, en una presentación oficial en abril de 2023, cuando era ministro de Economía.
+
 Foto: Kaloian / Ministerio de Cultura de la Nación (CC BY-SA 2.0).
 
 **Los votos que faltan**
