@@ -184,5 +184,16 @@
     "nota": "paraguay-oposicion-pacto-candidato-unico-2028",
     "fecha": "2026-12-12T21:13:36-03:00",
     "tipo": "feed"
+  },
+  {
+    "nota": [
+      "reino-unido-burnham-publica-54-actos-manchester-city",
+      "francia-campana-ultramar-macron-melenchon-le-pen",
+      "alemania-afd-sajonia-anhalt-tratados-tv-publica-voto",
+      "arabia-saudita-acuerdo-nuclear-trump-condicion-israel",
+      "uruguay-frente-amplio-agrupacion-gobierno-pereira"
+    ],
+    "fecha": "2026-12-12T21:14:55-03:00",
+    "tipo": "carrusel"
   }
 ]
