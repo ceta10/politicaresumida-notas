@@ -1,0 +1,19 @@
+// Botón "Me gusta" de las notas de politicaresumida.com.
+// Atiende en megusta.politicaresumida.com. Los contadores viven en un Durable Object con SQLite
+// (incluido en el plan gratis de Cloudflare): no hace falta crear ninguna base de datos a mano.
+{
+  "name": "megusta-pr",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "megusta.politicaresumida.com", "custom_domain": true }
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "CONTADOR", "class_name": "Contador" }]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Contador"] }
+  ]
+}
