@@ -44,7 +44,7 @@ Foto: Ministerio de Defensa del Perú (CC BY 2.0), vía Wikimedia Commons.
 
 La Confederación Nacional de Pequeña Minería y Minería Artesanal del Perú (Confemin) inició un paro nacional indefinido el martes 8 de diciembre, informó EFE. Hubo cortes en Ayacucho, Arequipa, Ica y La Libertad, y concentraciones diarias en Lima. Según RPP, el sábado había 21 puntos de la red vial interrumpidos y 13 con restricciones, y, según Infobae, la Policía de Arequipa desplazó a más de 400 efectivos. Gestión e Infobae contaron dos muertes de pasajeros varados, un hombre de 56 años en Ica y una docente en La Libertad; en el primer caso, el jefe del centro de salud local dijo que el traslado tardó cerca de 45 minutos y que el cuadro era compatible con un golpe de calor o un infarto.
 
-[video-youtube: iVgr6eaiVOw | RPP Noticias | Pasajeros varados se enfrentan a mineros que bloquean la Interoceánica en Ayacucho]
+[video-youtube: iVgr6eaiVOw | Pasajeros varados se enfrentan a mineros que bloquean la Interoceánica en Ayacucho | RPP Noticias]
 
 El video de RPP muestra a pasajeros varados en Lucanas, Ayacucho, intentando retirar una tela que los mineros colocaron en la Interoceánica; según Gestión, allí hubo luego un intercambio de piedras. Los mineros pidieron además la salida de Shinno: el dirigente Magno Palomino sostuvo que el ministro dijo que son «delincuentes y criminales», lo que consideró «falso y equivocado».
 
