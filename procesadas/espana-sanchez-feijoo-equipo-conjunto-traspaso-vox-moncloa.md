@@ -58,7 +58,7 @@ Sánchez preside el Gobierno desde junio de 2018. Dimitió el 30 de noviembre co
 
 Feijóo preside el PP desde 2022 y antes gobernó Galicia entre 2009 y 2022. El PP, nacido en 1989 como refundación de Alianza Popular, es un partido de centroderecha y forma parte del Partido Popular Europeo. Vox, creado en 2013 y presidido por Abascal, es calificado de extrema derecha por numerosos medios y por la mayoría de los analistas; el partido rechaza esa etiqueta.
 
-En las elecciones generales del 29 de noviembre, con el 99,99 % escrutado, el PP obtuvo 132 escaños (32,53 % de los votos), el PSOE 116 (28,87 %) y Vox 52 (16,10 %), 19 más que en 2023, según Europa Press y El País. Con los dos diputados de Unión del Pueblo Navarro (UPN), que concurrió en coalición con el PP, el bloque PP-UPN-Vox suma 186 de los 350 escaños; la mayoría absoluta es de 176. Sin Vox, el PP no llega a gobernar: por eso el pacto con Abascal es la llave de la investidura.
+En las elecciones generales del 29 de noviembre, el PP obtuvo 132 escaños (32,53 % de los votos) y Vox 52 (16,10 %), 19 más que en 2023. El PSOE quedó con 116 en el recuento del 99,99 % escrutado, pero el escrutinio del voto de los residentes en el extranjero le dio el último escaño de A Coruña, que había sido atribuido al BNG, y lo dejó en 117, según RTVE (5 de diciembre) y El País (4 de diciembre). Con los dos diputados de Unión del Pueblo Navarro (UPN), que concurrió en coalición con el PP, el bloque PP-UPN-Vox suma 186 de los 350 escaños; la mayoría absoluta es de 176. Sin Vox, el PP no llega a gobernar: por eso el pacto con Abascal es la llave de la investidura.
 
 **El telón de fondo de la reunión**
 
