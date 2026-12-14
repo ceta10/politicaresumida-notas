@@ -2,7 +2,7 @@
 
 **La Casa Blanca evalúa a puertas cerradas despedir a Lisa Cook del banco central, sin causa penal en su contra**
 
-**Un comité creado por el presidente Donald Trump celebra este lunes una audiencia inédita para decidir si hay "causa" para echar a Lisa Cook de la Reserva Federal por supuestas mentiras en dos hipotecas. Ella lo niega y no asistirá; la Casa Blanca admitió que no hay investigación penal en curso.**
+**Un comité creado por el presidente Donald Trump hace este lunes una audiencia inédita para definir si hay "causa" para echar a Lisa Cook de la Reserva Federal por supuestas mentiras en dos hipotecas. Ella lo niega y no asistirá; la Casa Blanca admitió que no hay investigación penal abierta.**
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/1280px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg)
 
