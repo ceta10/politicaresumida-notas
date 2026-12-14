@@ -23,7 +23,9 @@ El Ministerio de Defensa de Rusia formalizó la decisión en un comunicado difun
 El comunicado fija tres períodos, todos en hora de Moscú:
 
 - **Navidad (25 de diciembre):** desde las 00:01 del 24 de diciembre hasta las 00:01 del 26.
+
 - **Año Nuevo:** desde las 00:01 del 31 de diciembre hasta las 00:01 del 2 de enero.
+
 - **Navidad ortodoxa (7 de enero):** desde las 00:01 del 6 de enero hasta las 00:01 del 8.
 
 Durante esas pausas, según Moscú, "cesarán por completo" el fuego de artillería, los ataques con misiles, la aviación, las armas de precisión de largo alcance "de todo tipo de emplazamiento" y los drones "en todo el territorio de Ucrania".

@@ -29,9 +29,13 @@ La resolución se firmó el viernes 11 de diciembre y, según LM Neuquén y Los 
 La lista que difundió el Gobierno incluye:
 
 - Primer Comando de la Capital (PCC) y Comando Vermelho (CV), de Brasil. El Gobierno describe al PCC como la mayor organización criminal de Brasil y de América Latina, con más de 40.000 integrantes, y al CV como una de las más antiguas, con estructura descentralizada.
+
 - Cártel del Golfo y Cártel del Noreste, de México, a los que atribuye narcotráfico, tráfico de armas y de migrantes, secuestros y trata de personas.
+
 - Segunda Marquetalia y Clan del Golfo, de Colombia. La primera es una disidencia de las FARC surgida tras el acuerdo de paz de 2016.
+
 - Mara Salvatrucha (MS-13), pandilla surgida en los años ochenta entre inmigrantes salvadoreños en Estados Unidos.
+
 - Capítulo de Sudán de la Hermandad Musulmana, a la que el Gobierno atribuye vínculos con Hamas, Hezbollah y la Guardia Revolucionaria de Irán.
 
 Según Valor Econômico, las ocho ya estaban clasificadas como terroristas por Washington.

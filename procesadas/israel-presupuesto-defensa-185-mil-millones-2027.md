@@ -57,7 +57,9 @@ El Banco de Israel mantuvo la tasa en 3,25% el 23 de noviembre y informó que el
 Finanzas había presentado la semana pasada un plan para eliminar exenciones y beneficios por unos 30.000 millones de séqueles al año, uno de los más amplios en 15 años, según Israel Hayom, y a cambio bajar el impuesto a las ganancias. Entre las medidas:
 
 - Eliminar la exención del IVA a frutas y verduras, que recaudaría 5.500 millones; si se traslada todo al precio, subirían un 18%.
+
 - Terminar con la exención del IVA en Eilat, 2.700 millones.
+
 - Quitar créditos fiscales a mujeres, a padres de adolescentes y a residentes de zonas periféricas.
 
 Las simulaciones de Finanzas que cita Israel Hayom muestran que, aun si los 30.000 millones se devolvieran íntegros en rebajas del impuesto a las ganancias, ganarían sobre todo los de mayores ingresos: el 10% de trabajadores con mayores ingresos tendría 2.643 séqueles más por mes, antes de los aumentos de precios por el IVA, mientras que en el 30% de menores ingresos el impuesto directo pasaría de 85 a 351 séqueles mensuales. Según Globes, ese plan se publicó cuando el acuerdo con Liberman ya estaba cerrado, y funcionarios del gobierno estiman que ahora no habrá margen para esas rebajas, de modo que el público seguiría pagando más.

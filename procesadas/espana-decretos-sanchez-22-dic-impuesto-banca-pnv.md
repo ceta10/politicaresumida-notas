@@ -31,8 +31,11 @@ La sesión del día 22 será la quinta desde la disolución de las Cortes en la 
 Según el BOE, La Moncloa, el Ministerio de Hacienda y los medios consultados, son estos:
 
 - **Permisos laborales.** Amplía a diez días laborables el permiso por fallecimiento de un familiar cercano y sube de 19 a 20 semanas el permiso por nacimiento y cuidado de cada progenitor, a partir del 1 de marzo de 2027. También crea permisos vinculados a cuidados paliativos y a la ayuda para morir.
+
 - **Impuesto a la banca y autónomos.** Prorroga durante 2027 el impuesto sobre el margen de intereses y comisiones de los bancos y suma rebajas fiscales para trabajadores autónomos, que el Ministerio de Hacienda cifra en 465 millones de euros.
+
 - **Crédito al consumo.** Fija un tope provisional del 22 % de la tasa anual equivalente (TAE, el coste total del préstamo en un año) y regula los microcréditos.
+
 - **Transporte público.** Mantiene en 2027 los descuentos de Renfe y los autobuses estatales, entre ellos el abono único de 60 euros al mes, que baja a 30 para jóvenes, según el Gobierno.
 
 La subida de las pensiones del 3,5 % para 2027, que el Gobierno aprobaría el martes 15, podría incorporarse a la sesión del 22 o quedar para el nuevo Parlamento, según EFE.
@@ -70,6 +73,9 @@ PP y Vox votaron en contra del gravamen cuando se creó. Junto con UPN, partido 
 **Qué observar**
 
 - La posición del PNV, que no ha declarado su voto.
+
 - Si ERC respalda el decreto bancario: según El Confidencial, un voto negativo suyo provocaría la caída de la prórroga.
+
 - Si el decreto de pensiones entra en el orden del día del 22.
+
 - Si, tras la convalidación, bancos como CaixaBank cumplen su promesa de litigar.

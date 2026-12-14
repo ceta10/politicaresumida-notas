@@ -19,7 +19,9 @@ Kast, abogado, fundó en 2019 el Partido Republicano, de derecha radical y conse
 Un año después, las mediciones muestran un deterioro sostenido. Son sondeos de opinión, no resultados electorales, y cada uno tiene su propia metodología:
 
 - **Cadem (Plaza Pública, 13 de diciembre):** 22 % de aprobación (siete puntos menos que en la medición anterior) y 73 % de desaprobación. Es su nivel más bajo desde que asumió, según la consultora.
+
 - **Criteria (Agenda Criteria, 13 de diciembre):** 19 % de aprobación (tres puntos menos) y 72 % de rechazo, el mismo máximo que marcó el 15 de noviembre. Se hizo el 10 y el 11 de diciembre con 802 casos en un panel en línea, con muestreo no probabilístico. Su mejor semana había sido el 22 de marzo, con 50 %.
+
 - **Centro de Estudios Públicos (CEP, 1 de diciembre):** 21 % de aprobación y 69 % de desaprobación, según Diario Financiero.
 
 Cadem agrega un dato clave para el oficialismo: entre quienes votaron por Kast en la segunda vuelta, la aprobación cayó 13 puntos en un mes, hasta el 43 %; entre quienes se identifican con la derecha, bajó diez puntos, al 51 %. Un 72 % cree que el país va por mal camino. Entre quienes desaprueban, el 37 % menciona mala gestión o falta de avances, el 19 % la economía y el desempleo, y el 17 % promesas incumplidas.
