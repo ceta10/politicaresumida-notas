@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-ley-propiedad-privada-promulgada-desalojos/01.jpg)
 
 El ministro de Desregulación, Federico Sturzenegger (izquierda), y el senador Agustín Coto, en el debate del proyecto en el Senado, el 8 de abril de 2026.
+
 Foto: Cano y Díaz Azcue / Senado de la Nación (dominio público).
 
 El Gobierno de Javier Milei, presidente de la Nación y líder de La Libertad Avanza (partido libertario de derecha), promulgó este lunes 14 de diciembre la Ley 27.831 de Inviolabilidad de la Propiedad Privada. El Boletín Oficial publicó de madrugada el Decreto 1495/2026, con las firmas de Milei, del jefe de Gabinete, Diego Santilli, y del ministro de Justicia, Juan Bautista Mahiques. Según el artículo 40 de la ley, citado por El Cronista y TN, la mayor parte de las normas rige desde este martes 15 de diciembre; los cambios en los registros de la propiedad inmueble tienen 180 días para implementarse.
@@ -34,6 +35,7 @@ El texto fue obra del ministro de Desregulación y Transformación del Estado, F
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-ley-propiedad-privada-promulgada-desalojos/02.jpg)
 
 Senadores durante el tratamiento de la ley de Inviolabilidad de la Propiedad Privada, el 6 de agosto de 2026.
+
 Foto: Senado de la Nación (dominio público).
 
 **Qué problema dice resolver el Gobierno**

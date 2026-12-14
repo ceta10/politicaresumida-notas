@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/01.jpg)
 
 El presidente Abelardo de la Espriella, en una imagen de su campaña de 2026.
+
 Foto: Abelardo de la Espriella / Defensores de la Patria (CC0), vía Wikimedia Commons.
 
 El Congreso de Colombia entra en la semana decisiva para la reforma tributaria y de ajuste del gasto que impulsa el presidente Abelardo de la Espriella. El proyecto, llamado Ley de Rescate Económico, debía ser anunciado este lunes 14 de diciembre en las plenarias del Senado y de la Cámara de Representantes para empezar a debatirse el martes 15. Las sesiones ordinarias terminan el miércoles 16 y, según Caracol Radio y El Espectador, es muy probable que el Gobierno convoque sesiones extraordinarias para completar la votación.
@@ -22,6 +23,7 @@ En el Congreso, la coalición oficialista suma 58 de las 103 bancas del Senado y
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/02.jpg)
 
 El presidente De la Espriella con el secretario de Estado de EE. UU., Marco Rubio, en Colombia, el 8 de septiembre de 2026.
+
 Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público), vía Wikimedia Commons.
 
 El Gobierno tiene a Washington como socio: el 8 de septiembre recibió al secretario de Estado estadounidense, Marco Rubio, del Partido Republicano, de derecha, según el Departamento de Estado.
@@ -31,9 +33,13 @@ El Gobierno tiene a Washington como socio: el 8 de septiembre recibió al secret
 El Gobierno la presentó como un ejercicio de austeridad, pero el diario El País calculó que el recorte aporta solo uno de cada cuatro pesos del ajuste previsto para 2027, unos 12,4 billones. Un billón, en Colombia, equivale a un millón de millones de pesos. El resto sale de ingresos nuevos. Entre los cambios que aprobaron las comisiones económicas en primer debate:
 
 - **Empresas:** una sobretasa de cinco puntos en el impuesto de renta, que pasaría del 35 % al 40 % entre 2027 y 2030 para unas 6.000 compañías con renta gravable desde 38.000 unidades de valor tributario (cerca de 2.000 millones de pesos), según Portafolio y la Cámara.
+
 - **Patrimonio y dividendos:** se elimina el impuesto al patrimonio desde 2027 y, según El Tiempo, el de dividendos baja del 20 % al 10 %.
+
 - **Personas:** más aportes a salud para quienes ganan más de dos salarios mínimos, con tramos de hasta el 9 %, y una base más amplia de contribuyentes de renta. El ministro de Hacienda, Miguel Gómez, dijo que los declarantes pasarían de 8 a 15 de cada 100 trabajadores, según La República.
+
 - **IVA:** pasa del 5 % al 19 % en vinos y licores, y se grava con 19 % las compras internacionales por internet de menos de 200 dólares, la nube y algunos celulares y computadores baratos.
+
 - **Gasto:** reducción a la mitad del gasto en contratos de prestación de servicios y facultades para fusionar o suprimir entidades; la nómina estatal debería bajar 20 % en 2028.
 
 Quedaron afuera el IVA a la canasta básica y a los insumos agropecuarios. El 9 de diciembre, además, De la Espriella renunció a desmontar los subsidios al diésel y al seguro obligatorio de accidentes de tránsito (SOAT) de las motos, tras amenazas de paros de camioneros y de movilizaciones de motociclistas, según El País y El Tiempo. El Gobierno creó una mesa técnica de 90 días para definir el precio del diésel.
@@ -43,8 +49,11 @@ Quedaron afuera el IVA a la canasta básica y a los insumos agropecuarios. El 9 
 El proyecto pasó el primer debate el 3 de diciembre en las comisiones económicas conjuntas por 55 votos a 14, y el pedido de archivarlo fue rechazado por 19 votos contra 2, según El Heraldo. La mayoría oficialista, sin embargo, no es automática:
 
 - **Centro Democrático:** su bancada se reunió cinco horas el domingo con Uribe. El expresidente escribió que es «difícil conciliar» los ingresos inmediatos con los estímulos a la inversión y pidió más ahorro y un Estado más chico. Su bancada quiere reducir la sobretasa a las empresas, y la senadora María Clara Posada, del mismo partido, advirtió que persisten preocupaciones por el bolsillo de la clase media.
+
 - **Liberales, La U y Verdes:** según La Razón, piden bajar el IVA a los espectáculos culturales y aliviar a la clase media. La Alianza Verde dijo que podría votar en contra si no se revisan sus «puntos de honor».
+
 - **Empresarios:** la Asociación Nacional de Empresarios (ANDI) sostiene que una renta del 40 % superaría el promedio de 24,2 % de la OCDE, el club de países ricos, y que sumada a los dividendos la carga alcanzaría el 52 %.
+
 - **Oposición:** Cepeda dijo el 19 de noviembre que quieren «echar abajo» la reforma y que, sin diálogo, irán a un paro general. Sostuvo que impactaría a sectores de menores ingresos y clases medias. Sus ponencias alternativas, que mantenían el impuesto al patrimonio, fueron rechazadas en comisiones.
 
 **El agujero de recaudo**
