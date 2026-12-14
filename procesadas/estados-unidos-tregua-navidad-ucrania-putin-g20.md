@@ -23,9 +23,7 @@ El Ministerio de Defensa de Rusia formalizó la decisión en un comunicado difun
 El comunicado fija tres períodos, todos en hora de Moscú:
 
 - **Navidad (25 de diciembre):** desde las 00:01 del 24 de diciembre hasta las 00:01 del 26.
-
 - **Año Nuevo:** desde las 00:01 del 31 de diciembre hasta las 00:01 del 2 de enero.
-
 - **Navidad ortodoxa (7 de enero):** desde las 00:01 del 6 de enero hasta las 00:01 del 8.
 
 Durante esas pausas, según Moscú, "cesarán por completo" el fuego de artillería, los ataques con misiles, la aviación, las armas de precisión de largo alcance "de todo tipo de emplazamiento" y los drones "en todo el territorio de Ucrania".
@@ -62,9 +60,15 @@ Esa exigencia apunta al presidente ucraniano, **Volodymyr Zelensky**. Su mandato
 
 El viernes, Zelensky ya había respaldado los nueve días en discusión, incluido el período del 24 al 26 de diciembre. "Una tregua de Navidad puede ser el comienzo de la paz", dijo entonces. También sostuvo que la oportunidad es "otro ejemplo de cuánto puede pasar cuando Estados Unidos lo quiere".
 
-Hasta el cierre de esta nota no se encontró una reacción oficial de Kiev a la confirmación rusa de este lunes ni a las exigencias de Putin. Este lunes, Zelensky advirtió al G20 contra restablecer los lazos con Rusia mientras siga atacando la red eléctrica ucraniana, según AP y The Hill. Ucrania no fue invitada a la cumbre, algo que el presidente calificó como una oportunidad perdida, según la BBC. También denunció en sus redes que los interceptores antiaéreos "vuelven a demorarse", ahora no solo los de los sistemas Patriot sino también los Nasams.
+Por la noche del lunes, en su mensaje diario, Zelensky confirmó que Kiev cumplirá las tres pausas. "En el plano político, nuestro equipo negociador y los representantes estadounidenses acordaron los parámetros. En los próximos días esperamos acordar los parámetros militares. Se trata de un alto el fuego total, incluido el frente y los ataques con drones y misiles. Ucrania está dispuesta a garantizarlo de su parte", dijo, según DW y Anadolu. Agregó que "la parte estadounidense confirma la disposición de los rusos".
 
-La Unión Europea tampoco se pronunció todavía sobre la tregua ni sobre el contenido del discurso. Antes de la intervención, la presidenta de la Comisión Europea, **Ursula von der Leyen** (democristiana alemana), dijo al Financial Times: "Es revelador que no haya venido a discutir esto cara a cara, a enfrentarse a las consecuencias de su guerra de agresión". Ella y el presidente del Consejo Europeo, el socialista portugués **António Costa**, permanecieron en la sala durante el discurso.
+También le respondió a Putin: "Todos entienden que Rusia es la única causa de esta guerra y que Putin solo busca más motivos para prolongarla hasta el año próximo". Y, sobre la exigencia de legitimidad, ironizó: "Un día le falta legitimidad, otro día inventará otra cosa". Antes de la cumbre, a la que Ucrania no fue invitada, Zelensky había advertido al G20 contra restablecer los lazos con Rusia.
+
+El canciller ucraniano, **Andrii Sybiha**, diplomático de carrera designado por Zelensky en 2024, fue más duro. En la red X escribió que Putin "volvió a sus mentiras del nivel de 2022 y se alejó aún más de la paz" y que "cuanto más se normaliza a este criminal, más arrogante se vuelve". Ofreció sus "condolencias" a los líderes "que tuvieron que soportar este absurdo torrente de mentiras". Junto a una foto de Bajmut, ciudad de 70.000 habitantes arrasada por las bombas rusas, agregó que eso es lo que Putin "no invadió", según la agencia estatal Ukrinform.
+
+Desde la Unión Europea, la presidenta de la Comisión Europea, **Ursula von der Leyen** (democristiana alemana), había dicho al Financial Times antes del discurso: "Es revelador que no haya venido a discutir esto cara a cara, a enfrentarse a las consecuencias de su guerra de agresión". Ella y el presidente del Consejo Europeo, el socialista portugués **António Costa**, permanecieron en la sala. En el plenario, von der Leyen le habló directamente: "Alrededor de esta mesa escuchamos una y otra vez el llamado a la paz. Pero hay un miembro de este G20 que se interpone". Y agregó: "Presidente Putin, usted eligió empezar esta guerra. (...) Así que puede terminarla cualquier día. ¿Por qué no hoy?", según Ukrinform y el diario israelí Ynet. Hasta el cierre no hubo un pronunciamiento específico de la UE sobre la tregua navideña.
+
+La primera ministra italiana, **Giorgia Meloni** (Hermanos de Italia, derecha), sumó que "el golpe más duro al crecimiento y la paz mundiales de los últimos años vino precisamente de la decisión de Rusia de invadir injustamente Ucrania".
 
 El primer ministro británico, el laborista **Andy Burnham**, celebró los altos el fuego navideños, aunque marcó el límite: "Hay una sola persona que podría terminar con la matanza ahora y lograr un alto el fuego permanente, y es el presidente Putin".
 
