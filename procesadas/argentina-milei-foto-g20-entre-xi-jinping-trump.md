@@ -1,14 +1,14 @@
 **ARGENTINA · G20**
 
-# Milei, entre Trump y Xi en la foto del G20: qué dice su lugar y qué hay en juego para la Argentina
+**Milei, entre Trump y Xi en la foto del G20: qué dice su lugar y qué hay en juego para la Argentina**
 
 **El presidente argentino quedó en el centro de la segunda fila, detrás de los líderes de Estados Unidos y China. Los medios leen el lugar como una señal de cercanía con Donald Trump, pero el protocolo no lo explica del todo, y la Argentina depende a la vez de Washington, por el swap y el acuerdo comercial, y de Pekín, su segundo mayor comprador y socio de un swap de yuanes.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-foto-g20-entre-xi-jinping-trump-1.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg)
 
-*Milei, en la segunda fila, detrás de Trump y Xi Jinping, en la foto de familia del G20 en Doral.*
+Foto de familia de los líderes del G20 en el Trump National Doral, Miami, el 14 de diciembre de 2026: Javier Milei, en la segunda fila, detrás de Donald Trump y Xi Jinping.
 
-Foto: Oficina del Presidente de la Nación Argentina (@OPRArgentina), cuenta oficial en X
+Foto: Ricardo Stuckert / Presidência da República do Brasil / Wikimedia Commons (CC BY-SA 4.0).
 
 Javier Milei posó este lunes 14 de diciembre de 2026 en el centro de la segunda fila de la foto de familia de la cumbre del G20 en el Trump National Doral Miami, el club de golf del presidente estadounidense en Florida. Delante de él, en la primera fila, estaban Donald Trump, anfitrión, y el presidente chino, Xi Jinping. La Argentina integra el G20 desde su creación, en 1999, así que su presencia no es una invitación: la pregunta es qué significa el lugar que le tocó.
 
@@ -36,11 +36,11 @@ El martes 15 tiene previstas una exposición sobre "Abundancia energética" y el
 
 El 14 de octubre de 2025, en la Casa Blanca, Trump dijo sobre Milei: "Si gana, lo apoyaremos. Si no gana, nos iremos", según Infobae. El 20 de octubre, el Banco Central informó un acuerdo de estabilización cambiaria con el Tesoro de Estados Unidos por hasta US$20.000 millones, y el 9 de enero de 2026 comunicó que había cancelado en diciembre las operaciones del cuarto trimestre realizadas bajo ese esquema.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-foto-g20-entre-xi-jinping-trump-2.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/7/7f/President_Donald_Trump_participates_in_a_pull-aside_meeting_with_Javier_Milei%2C_President_of_Argentina%2C_at_the_United_Nations_Headquarters_%2854823862238%29.jpg)
 
-*Milei le entrega a Trump una carta con su nominación al Nobel de la Paz, en la Casa Blanca, el 14 de octubre de 2025.*
+Javier Milei y Donald Trump durante un encuentro bilateral al margen de la Asamblea General de la ONU, en Nueva York, el 23 de septiembre de 2025.
 
-Foto: Casa Blanca / Wikimedia Commons (dominio público)
+Foto: Daniel Torok / Casa Blanca / Wikimedia Commons (dominio público).
 
 El 5 de febrero de 2026 los dos países firmaron el Acuerdo de Comercio e Inversión Recíprocos. Según la Cancillería argentina, Estados Unidos eliminará los aranceles recíprocos para 1.675 productos argentinos y ampliará a 100.000 toneladas la cuota preferencial de carne vacuna; la Argentina eliminará aranceles para 221 posiciones y reducirá al 2% otras 20. El proyecto de ley llegó al Senado el 2 de diciembre, tuvo dictamen favorable el 10 y el oficialismo apunta a una sesión el 17, antes de pasar a Diputados, según Congreso AR.
 
