@@ -24,7 +24,7 @@ Feijóo, según fuentes del PP recogidas por EFE y El Mundo, pedirá a Sánchez 
 
 **El mapa que dejó el 29 de noviembre**
 
-Con el escrutinio casi completo (99,99 %), según Europa Press, el PP ganó con 9,2 millones de votos (32,5 %) y 132 escaños; el PSOE obtuvo 8,2 millones (28,9 %) y 117; y Vox, 4,6 millones (16,1 %) y 52, 19 más que en 2023. Vox, fundado en 2013 y presidido por Santiago Abascal, es calificado de extrema derecha por numerosos medios; el partido rechaza esa etiqueta y se presenta como «transversal», aunque el propio Abascal dijo en 2022 que no le importa que lo etiqueten así.
+Tras el recuento del voto de los residentes en el extranjero, según RTVE y El País, el PP ganó con 9,2 millones de votos (32,5 %) y 132 escaños; el PSOE obtuvo 8,2 millones (28,9 %) y 117; y Vox, 4,6 millones (16,1 %) y 52, 19 más que en 2023. Vox, fundado en 2013 y presidido por Santiago Abascal, es calificado de extrema derecha por numerosos medios; el partido rechaza esa etiqueta y se presenta como «transversal», aunque el propio Abascal dijo en 2022 que no le importa que lo etiqueten así.
 
 A los 132 diputados del PP se suman 2 de Unión del Pueblo Navarro (UPN), partido regionalista navarro de centroderecha que concurrió en coalición con los populares. PP, UPN y Vox suman 186 de los 350 escaños del Congreso: diez más que la mayoría absoluta de 176 que exige el artículo 99 de la Constitución para investir al presidente en la primera votación. Si no la alcanza, una segunda votación, 48 horas después, requiere solo más votos a favor que en contra.
 
