@@ -6,7 +6,8 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/costa-rica-corte-rechaza-apartar-fiscal-general-fernandez/01.jpg)
 
-Laura Fernández (blusa blanca) y Rodrigo Chaves (traje azul), con la secretaria de Seguridad Nacional de EE. UU., Kristi Noem, el 23 de marzo de 2026.
+Laura Fernández (blusa blanca, a la derecha de Chaves) y Rodrigo Chaves (traje azul, centro), con la secretaria de Seguridad Nacional de EE. UU., Kristi Noem, el 23 de marzo de 2026.
+
 Foto: DHS / Tia Dufour (dominio público), vía Wikimedia Commons.
 
 La Corte Plena de Costa Rica rechazó este lunes 14 de diciembre, por unanimidad, la solicitud de la presidenta Laura Fernández para abrir un procedimiento disciplinario contra el fiscal general, Carlo Díaz, y apartarlo de las investigaciones sobre jerarcas del Gobierno. La Corte Plena es el pleno de los 22 magistrados titulares de la Corte Suprema de Justicia, el órgano que nombra al fiscal general y es su superior. Según La Nación y Diario Extra, concluyó que Díaz actuó dentro de sus atribuciones legales.
@@ -34,11 +35,12 @@ Dos abogados penalistas consultados por La Nación, Gerardo Huertas y David Delg
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/costa-rica-corte-rechaza-apartar-fiscal-general-fernandez/02.jpg)
 
 El fiscal general Carlo Díaz, en una audiencia en la Asamblea Legislativa el 8 de agosto de 2025 (foto de archivo).
+
 Foto: Asamblea Legislativa de Costa Rica (dominio público), vía Wikimedia Commons.
 
 **Quiénes son los protagonistas**
 
-Laura Fernández, politóloga de 39 años, presidenta desde el 8 de mayo de 2026, encabeza el Partido Pueblo Soberano (PPSO), un partido que la prensa ubica en la derecha y que nació como plataforma electoral del movimiento del expresidente Rodrigo Chaves (2022-2026), el "chavismo". Ganó en primera vuelta el 1 de febrero con el 48,5 % de los votos, frente al 33,3 % de Álvaro Ramos, del Partido Liberación Nacional (PLN, histórico partido socialdemócrata). Con 31 de los 57 escaños, el PPSO tiene mayoría absoluta en la Asamblea Legislativa; el PLN tiene 17 y el Frente Amplio, de izquierda, 7. Fernández prometió una "tercera república" con cambios de fondo en las reglas del sistema político.
+Laura Fernández, politóloga de 39 años, presidenta desde el 8 de mayo de 2026, encabeza el Partido Pueblo Soberano (PPSO), un partido conservador y de derecha —la BBC lo llama «partido conservador» y France 24 describe su triunfo como la consolidación del «giro hacia la derecha»— que nació como plataforma electoral del movimiento del expresidente Rodrigo Chaves (2022-2026), el "chavismo". Ganó en primera vuelta el 1 de febrero con el 48,5 % de los votos, frente al 33,3 % de Álvaro Ramos, del Partido Liberación Nacional (PLN, histórico partido socialdemócrata). Con 31 de los 57 escaños, el PPSO tiene mayoría absoluta en la Asamblea Legislativa; el PLN tiene 17 y el Frente Amplio, de izquierda, 7. Fernández prometió una "tercera república" con cambios de fondo en las reglas del sistema político.
 
 Chaves integra su gabinete como ministro de la Presidencia y de Hacienda. Ese cargo le da inmunidad frente a procesos penales ordinarios. Según El Financiero, a julio de 2026 de las 123 causas penales abiertas en su contra 42 seguían activas y dos de cada tres habían sido desestimadas. Rige la presunción de inocencia. En marzo de 2025, siendo presidente, Chaves participó en una manifestación frente a la Fiscalía para exigir la renuncia de Díaz.
 

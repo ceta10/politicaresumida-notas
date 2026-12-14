@@ -8,7 +8,7 @@
 
 Pedro Sánchez, presidente del Gobierno, y el entonces fiscal general del Estado, Álvaro García Ortiz, en la Moncloa el 4 de septiembre de 2024, durante la entrega de la memoria anual de la Fiscalía.
 
-Foto: Pool Moncloa / Fernando Calvo (licencia «Attribution-La Moncloa», Wikimedia Commons).
+Foto: Pool Moncloa / Fernando Calvo. Ministerio de la Presidencia. Gobierno de España (La Moncloa, 4 de septiembre de 2024), vía Wikimedia Commons.
 
 **Qué pasó este lunes**
 
@@ -42,7 +42,7 @@ El informe del tribunal es obligatorio, pero no vincula al Gobierno. Según Estr
 
 El presidente Sánchez y el entonces fiscal general García Ortiz en la Moncloa el 6 de septiembre de 2022, cuando el fiscal entregó la memoria de la Fiscalía de 2021.
 
-Foto: Pool Moncloa / Fernando Calvo (licencia «Attribution-La Moncloa», Wikimedia Commons).
+Foto: Pool Moncloa / Fernando Calvo. Ministerio de la Presidencia. Gobierno de España (La Moncloa, 6 de septiembre de 2022), vía Wikimedia Commons.
 
 **Qué dicen los informes**
 

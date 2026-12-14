@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-memorando-eeuu-tecnologia-ia-nuclear-g20/01.jpg)
 
 Líderes del Escudo de las Américas en Doral, Florida, el 7 de marzo de 2026: en la primera fila, el presidente estadounidense Donald Trump (centro); en la segunda, el argentino Javier Milei.
+
 Foto: Daniel Torok / Casa Blanca (dominio público).
 
 El canciller Pablo Quirno, exsecretario de Finanzas, firmó este lunes 14 de diciembre, en Doral (Florida), un memorando de entendimiento con Estados Unidos sobre ciencia y tecnología. Fue en el marco de la cumbre del G20 que preside Donald Trump (presidente estadounidense, del Partido Republicano, de derecha) y a la que asiste el presidente argentino Javier Milei, líder de La Libertad Avanza (partido libertario de derecha). Su contraparte fue Michael Kratsios, director de la Oficina de Política Científica y Tecnológica de la Casa Blanca y asesor del presidente estadounidense. Kratsios lo presentó como el sexto «Acuerdo de Prosperidad Tecnológica» que firma Washington y el primero en el hemisferio occidental. La Casa Blanca publicó el texto esa misma tarde.
@@ -28,6 +29,7 @@ Se apoya en acuerdos previos de este año: el de Comercio e Inversión Recíproc
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-memorando-eeuu-tecnologia-ia-nuclear-g20/02.jpg)
 
 Michael Kratsios (izquierda), director de la Oficina de Política Científica y Tecnológica de la Casa Blanca, junto a Kinsey Fabrizio, en la feria tecnológica CES, el 7 de enero de 2026.
+
 Foto: Xuthoria (CC BY-SA 4.0).
 
 **Los argumentos a favor**

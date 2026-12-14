@@ -21,8 +21,11 @@ Trump y **To Lam** firmaron una declaración conjunta que anuncia la "conclusió
 Según la Casa Blanca, una vez que se complete el acuerdo, Vietnam:
 
 - eliminará los aranceles sobre "prácticamente todas" las exportaciones industriales y agrícolas estadounidenses;
+
 - aceptará vehículos fabricados con las normas de seguridad y emisiones de EE. UU.;
+
 - reforzará la protección de la propiedad intelectual y la lucha contra la evasión de aranceles;
+
 - levantará barreras al comercio digital y de servicios.
 
 El paquete incluye compras por más de 19.000 millones de dólares. La principal es una venta de Boeing por 13.200 millones a la aerolínea Sun PhuQuoc Airways, de hasta 20 aviones 777-9. Hanói también comprará tres aviones de transporte militar C-130J de Lockheed Martin, por 650 millones, y tres helicópteros Sikorsky S-92.

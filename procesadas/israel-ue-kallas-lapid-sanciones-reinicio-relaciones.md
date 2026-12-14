@@ -21,8 +21,11 @@ Según un comunicado de la oficina de Eisenkot, citado por Rapporteur y Euronews
 El lunes, los cancilleres europeos discutieron el tema en Bruselas. Kallas dijo después que hubo "un amplio consenso" en que el nuevo gobierno es "la oportunidad de poner las relaciones sobre una base nueva", pero que "mucho dependerá de las acciones" de Israel. Según Al Jazeera y The Jerusalem Post, que citan a Reuters, Kallas ve señales iniciales "positivas" en la aplicación del plan de paz para Gaza y en el freno a los colonos extremistas. Los ministros repitieron cuatro prioridades:
 
 - Acceso humanitario urgente a Gaza y avances en el plan de paz del presidente estadounidense Donald Trump para el territorio.
+
 - El fin de los asentamientos ilegales y de la violencia de colonos.
+
 - La liberación de los ingresos fiscales palestinos que Israel retiene.
+
 - El compromiso de Israel con Líbano y Siria.
 
 Dentro de la UE hay matices. La ministra de Exteriores de Suecia, Ebba Busch, de los Demócratas Cristianos, de centroderecha, dijo: "Mantengamos la presión hasta ver resultados concretos", y se mostró ambigua sobre si Suecia seguirá impulsando un veto comercial a los asentamientos, porque "agregar nuevas líneas" quizá no sea lo adecuado. Su par irlandesa, Helen McEntee, de Fine Gael, de centroderecha, celebró la "tolerancia cero" del nuevo gobierno con la violencia de colonos, pero pidió "más", en particular frenar el proyecto de asentamientos E1 junto a Jerusalén, y que el veto comercial a los asentamientos siga siendo una opción. El canciller alemán, Johann Wadephul, de la Unión Demócrata Cristiana, de centroderecha, dijo que Alemania está "muy en contra" de aplicar sanciones como medida política. El de Luxemburgo, Xavier Bettel, liberal, dijo que el gobierno israelí es "bonito en el papel" y que quiere "ver la realidad".
