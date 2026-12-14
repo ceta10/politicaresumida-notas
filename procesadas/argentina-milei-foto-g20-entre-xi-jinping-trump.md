@@ -4,11 +4,11 @@
 
 **El presidente argentino quedó en el centro de la segunda fila, detrás de los líderes de Estados Unidos y China. Los medios leen el lugar como una señal de cercanía con Donald Trump, pero el protocolo no lo explica del todo, y la Argentina depende a la vez de Washington, por el swap y el acuerdo comercial, y de Pekín, su segundo mayor comprador y socio de un swap de yuanes.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-foto-g20-entre-xi-jinping-trump-1.jpg)
 
 Foto de familia de los líderes del G20 en el Trump National Doral, Miami, el 14 de diciembre de 2026: Javier Milei, en la segunda fila, detrás de Donald Trump y Xi Jinping.
 
-Foto: Ricardo Stuckert / Presidência da República do Brasil / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Ricardo Stuckert / Presidencia de Brasil, vía Wikimedia Commons (CC BY-SA 4.0)
 
 Javier Milei posó este lunes 14 de diciembre de 2026 en el centro de la segunda fila de la foto de familia de la cumbre del G20 en el Trump National Doral Miami, el club de golf del presidente estadounidense en Florida. Delante de él, en la primera fila, estaban Donald Trump, anfitrión, y el presidente chino, Xi Jinping. La Argentina integra el G20 desde su creación, en 1999, así que su presencia no es una invitación: la pregunta es qué significa el lugar que le tocó.
 
@@ -18,7 +18,7 @@ Según la agencia EFE, Trump ocupó el centro de la primera fila, entre Xi y el 
 
 Los medios describen el lugar con matices. Clarín y La Nación hablan de la segunda fila, detrás de Trump y de Xi; Cadena 3 y Perfil, de un lugar "entre" ambos; La Capital, "detrás" de Trump. La imagen coincide con todas: Milei está en el eje de los dos líderes de la primera fila. Clarín y La Nación agregan que, al terminar la foto, Trump se dio vuelta e intercambió sonrisas con él.
 
-La Oficina del Presidente publicó la imagen en X alrededor de las 14 de la Argentina, con el texto "El Presidente Javier Milei en la foto de familia de la Cumbre de Líderes del G20 2026". El asesor Santiago Caputo la compartió con la frase "La libertad avanza", según Perfil.
+La Oficina del Presidente publicó su propia versión de la foto en X alrededor de las 14 de la Argentina, con el texto "El Presidente Javier Milei en la foto de familia de la Cumbre de Líderes del G20 2026". El asesor Santiago Caputo la compartió con la frase "La libertad avanza", según Perfil.
 
 **Qué dice —y qué no— el protocolo**
 
