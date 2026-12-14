@@ -270,5 +270,16 @@
     "nota": "cuba-crisis-politica-regimen-diaz-canel-poder",
     "fecha": "2026-12-13T21:08:46-03:00",
     "tipo": "feed"
+  },
+  {
+    "nota": [
+      "francia-ecologistas-aliados-melenchon-tondelier-se-retira",
+      "alemania-spd-schwesig-nominada-heil-bloqueado-copresidencia",
+      "reino-unido-lores-tope-donaciones-reform-sindicatos",
+      "iraq-bagdad-erbil-ejercito-frontera-acuerdo-petroleo",
+      "uruguay-censura-lustemberg-empate-asamblea-general"
+    ],
+    "fecha": "2026-12-13T21:11:07-03:00",
+    "tipo": "carrusel"
   }
 ]
