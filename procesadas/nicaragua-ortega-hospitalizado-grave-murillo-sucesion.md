@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/nicaragua-ortega-hospitalizado-grave-murillo-sucesion/01.jpg)
 
 Daniel Ortega saluda a la presidenta de Taiwán, Tsai Ing-wen, junto a su esposa, Rosario Murillo, el 10 de enero de 2017 (foto de archivo).
+
 Foto: Oficina de la Presidencia de Taiwán (CC BY 2.0), vía Wikimedia Commons.
 
 El presidente de Nicaragua, Daniel Ortega, permanece hospitalizado con pronóstico reservado tras una recaída de salud, según medios nicaragüenses en el exilio y fuentes de su partido citadas por la agencia AFP. El Gobierno no ha confirmado la información ni ha publicado un parte médico. Ortega, de 81 años, no aparece en público desde el 9 de noviembre y gobierna junto a su esposa, la copresidenta Rosario Murillo, que en estos días siguió dirigiéndose al país por los medios oficiales sin mencionar su estado.
@@ -34,6 +35,7 @@ Rosario Murillo, de 75 años según el Miami Herald, también es dirigente del F
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/nicaragua-ortega-hospitalizado-grave-murillo-sucesion/02.jpg)
 
 Rosario Murillo (derecha) en una reunión con la vicepresidenta de la Duma rusa, Anna Kuznetsova, en julio de 2025 (foto de archivo).
+
 Foto: duma.gov.ru (CC BY 4.0), vía Wikimedia Commons.
 
 **Cómo se reparte el poder según la Constitución**

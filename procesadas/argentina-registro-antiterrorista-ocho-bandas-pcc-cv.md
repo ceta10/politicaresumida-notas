@@ -2,11 +2,12 @@
 
 **Milei suma ocho bandas al registro antiterrorista para congelar sus fondos y frenar su llegada al país**
 
-**El Gobierno inscribe en el RePET, el registro público de terrorismo, a ocho grupos criminales: permite congelar sus activos y exige a los bancos informar sus operaciones. Seis figuran en el Boletín Oficial; las bandas brasileñas Primeiro Comando da Capital y Comando Vermelho fueron anunciados y abren un frente con Lula.**
+**El Gobierno inscribe en el RePET, el registro público de terrorismo, a ocho grupos criminales: permite congelar sus activos y exige a los bancos informar sus operaciones. Seis figuran en el Boletín Oficial; las bandas brasileñas Primeiro Comando da Capital y Comando Vermelho fueron anunciadas y abren un frente con Lula.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-registro-antiterrorista-ocho-bandas-pcc-cv/01.jpg)
 
 El presidente Javier Milei conversa con el secretario de Estado de Estados Unidos, Marco Rubio, en Nueva York, el 22 de septiembre de 2026.
+
 Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público).
 
 El Gobierno de Javier Milei, presidente de la Nación y líder de La Libertad Avanza (partido libertario de derecha), incorporó a ocho organizaciones criminales extranjeras al Registro Público de Personas y Entidades Vinculadas a Actos de Terrorismo y su Financiamiento, conocido como RePET. Seis de ellas aparecen en la Resolución Conjunta 6/2026, publicada este lunes 14 de diciembre en el Boletín Oficial. Las otras dos, las bandas brasileñas Primer Comando de la Capital (PCC) y Comando Vermelho (CV), fueron anunciadas por la Oficina del Presidente, pero todavía no tienen su resolución publicada.
@@ -44,6 +45,7 @@ El Gobierno espera, según sus propios fundamentos, que el registro mejore el ra
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-registro-antiterrorista-ocho-bandas-pcc-cv/02.jpg)
 
 Reunión del Escudo de las Américas, con la participación del presidente estadounidense, Donald Trump, en la sede de la ONU, Nueva York, el 22 de septiembre de 2026.
+
 Foto: Daniel Torok / Casa Blanca (dominio público).
 
 **Las objeciones y lo que no está probado**

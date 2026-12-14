@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-aprobacion-minima-conclave-cerro-castillo/01.jpg)
 
 El presidente José Antonio Kast, con la banda presidencial, junto a ministros y subsecretarios de su gobierno, el 12 de marzo de 2026.
+
 Foto: Gobierno de Chile (CC BY 3.0 CL), vía Wikimedia Commons.
 
 El presidente de Chile, José Antonio Kast, cumple este lunes 14 de diciembre un año de su triunfo en la segunda vuelta de 2025 en uno de sus peores momentos de respaldo desde que asumió, el 11 de marzo de 2026. Dos encuestas difundidas el domingo lo sitúan entre el 19 % y el 22 % de aprobación, y el desempleo llegó al 10 %, algo que no ocurría desde 2021. Para ordenar el rumbo, Kast convocó hoy un comité político ampliado y el último consejo de gabinete del año en el Palacio de Cerro Castillo, la residencia presidencial de Viña del Mar.
@@ -32,6 +33,7 @@ El Gobierno apuesta al plan «Chile Despega», lanzado en septiembre, que incluy
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-aprobacion-minima-conclave-cerro-castillo/02.jpg)
 
 El ministro de Hacienda, Jorge Quiroz, el 11 de marzo de 2026, el día en que asumió en el Congreso, en Valparaíso.
+
 Foto: Gobierno de Chile (CC BY 3.0 CL), vía Wikimedia Commons.
 
 **La disputa por qué hacer**

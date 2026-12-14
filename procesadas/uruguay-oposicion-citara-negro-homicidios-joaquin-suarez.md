@@ -7,6 +7,7 @@
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-oposicion-citara-negro-homicidios-joaquin-suarez/01.jpg)
 
 El ministro del Interior de Uruguay, Carlos Negro, durante una comparecencia en el Parlamento el 9 de abril de 2026.
+
 Foto: Departamento de Fotografía del Parlamento del Uruguay / Wikimedia Commons (CC BY 2.0).
 
 La seguridad volvió al centro de la política uruguaya. Dos adolescentes de 14 años murieron y otras cuatro personas resultaron heridas en un ataque a tiros en Joaquín Suárez, una ciudad de unos 10.000 habitantes del departamento de Canelones, al norte de Montevideo. Este lunes 14 de diciembre, el diputado Pablo Abdala, del Partido Nacional (centroderecha), anunció que convocará al ministro del Interior, Carlos Negro, ante la Comisión Permanente del Parlamento para que explique las cifras de homicidios y la estrategia del Gobierno. Los partidos de la Coalición Republicana, el bloque opositor, reclaman cambios de fondo al gobierno del presidente Yamandú Orsi, del Frente Amplio (FA), una coalición de izquierda.
@@ -36,6 +37,7 @@ También cuestionó al Gobierno Guido Manini Ríos, excomandante en jefe del Ej�
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-oposicion-citara-negro-homicidios-joaquin-suarez/02.jpg)
 
 El presidente Yamandú Orsi durante su balance del primer año de gobierno ante el Parlamento, el 2 de marzo de 2026.
+
 Foto: Departamento de Fotografía del Parlamento del Uruguay / Wikimedia Commons (CC BY-SA 2.0).
 
 **Qué dicen los números**
