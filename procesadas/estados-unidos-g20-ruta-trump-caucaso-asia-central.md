@@ -27,7 +27,7 @@ Es un texto breve, de principios, sin cifras ni obligaciones legales. Los firman
 
 "Hoy ampliamos este proyecto para incluir a otros países", dijo Trump en la ceremonia, según Europa Press. En tono de broma, presentó a los dos líderes del Cáucaso como "hombres violentos y despiadados", y agregó: "Pero ahora son buenos", según AP y el portal armenio Aurora News.
 
-Según Europa Press, Kazajistán y Uzbekistán se comprometieron a invertir más de 350 millones de dólares en ferrocarriles e infraestructura a lo largo de la ruta. El objetivo es mover al menos 11 millones de toneladas de carga por año, con una inauguración prevista para 2027. Esas cifras no figuran en la declaración.
+Trump anunció en la ceremonia que Kazajistán y Uzbekistán se comprometieron a invertir más de 350 millones de dólares en ferrocarriles e infraestructura a lo largo de la ruta y a garantizar el transporte de al menos 11 millones de toneladas de carga por año, según APA, Armenpress y Europa Press. Esta última agrega que la inauguración está prevista para 2027. Son cifras anunciadas por el presidente estadounidense: no figuran en la declaración y las fuentes revisadas no recogen una confirmación de los gobiernos de Kazajistán y Uzbekistán.
 
 [video-youtube: Ajheoxhv01U | Trump y cinco líderes firman la declaración de la Ruta Trump en Doral | Casa Blanca]
 
