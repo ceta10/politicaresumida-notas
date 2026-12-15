@@ -8,7 +8,7 @@
 
 Elma Saiz, ministra de Inclusión, Seguridad Social y Migraciones, a su llegada al Consejo de Ministros el 22 de noviembre de 2023.
 
-Foto: Pool Moncloa / Fernando Calvo (licencia «Attribution-La Moncloa», Wikimedia Commons).
+Foto: Pool Moncloa / Fernando Calvo (Origen de los datos: sitio web de lamoncloa.gob.es. Ministerio de la Presidencia; licencia «Attribution-La Moncloa», vía Wikimedia Commons).
 
 **Qué se aprobó este martes**
 
@@ -50,7 +50,7 @@ El Partido Popular (PP, centroderecha, refundado en 1989 sobre la base de Alianz
 
 El presidente Pedro Sánchez, al fondo, preside la primera reunión del Consejo de Ministros de 2025, el 7 de enero de ese año.
 
-Foto: Pool Moncloa / Borja Puig de la Bellacasa (licencia «Attribution-La Moncloa», Wikimedia Commons).
+Foto: Pool Moncloa / Borja Puig de la Bellacasa (Origen de los datos: sitio web de lamoncloa.gob.es. Ministerio de la Presidencia; licencia «Attribution-La Moncloa», vía Wikimedia Commons).
 
 Vox (derecha radical o extrema derecha según la mayoría de los medios, etiqueta que el partido rechaza), tercera fuerza con 52 escaños, no ha detallado su plan para las pensiones. Su programa no incluye un compromiso expreso de actualizar con el IPC, según El País. Su portavoz económico, José María Figaredo, respondió «por supuesto» a esa pregunta en un debate de laSexta, según el mismo diario. En febrero de 2025, Vox fue el único grupo que votó en contra del decreto que repuso la subida de ese año, con 33 votos contrarios, según RTVE. El 26 de noviembre, además, se ausentó de la Diputación Permanente y la calificó de «trampantojo», según la Cadena SER. No encontré una posición pública de Vox sobre el decreto de 2027 en los medios revisados hasta el mediodía.
 
@@ -76,7 +76,7 @@ Las cifras de beneficiarios varían según qué se cuente. El Ministerio habla d
 
 La Ley del Gobierno obliga a un Ejecutivo en funciones a limitarse al despacho ordinario de los asuntos públicos, salvo urgencia justificada. Estrella Digital sostiene que las pensiones encajan en esa excepción, porque sin norma no habría cuantías que pagar en enero, y que es más discutible que quepan otros decretos, que comprometen la política económica del próximo Gobierno. Es una valoración del medio, no un criterio jurídico establecido.
 
-El calendario es corto: el lunes 21, último Consejo de Ministros ordinario previsto; el martes 22, la Diputación Permanente; el miércoles 23, la constitución del nuevo Congreso, donde PP, Vox y la Unión del Pueblo Navarro (UPN, regionalista navarro de centroderecha) suman mayoría absoluta, con 186 de los 350 escaños según el cálculo de Política Resumida sobre el escrutinio del Interior. Feijóo prevé las consultas del Rey la semana del 28 de diciembre y la investidura después de Reyes, según Estrella Digital.
+El calendario es corto: el lunes 21, último Consejo de Ministros ordinario previsto; el martes 22, la sesión prevista de la Diputación Permanente para convalidarlo; el miércoles 23, la constitución del nuevo Congreso, donde PP, Vox y la Unión del Pueblo Navarro (UPN, regionalista navarro de centroderecha) suman mayoría absoluta, con 186 de los 350 escaños según el cálculo de Política Resumida sobre el escrutinio del Interior. Feijóo prevé las consultas del Rey la semana del 28 de diciembre y la investidura después de Reyes, según Estrella Digital.
 
 Los pensionistas cobrarán la subida desde la nómina de enero con cualquiera de los dos Gobiernos, siempre que el decreto se convalide, porque la fórmula es legal y no depende de la voluntad política. Lo que queda abierto es qué harán a medio plazo el PP y Vox, que suman mayoría absoluta: el PP promete mantener la fórmula y Vox no ha detallado su plan, según El País.
 

@@ -32,11 +32,11 @@ Guerrero no dijo cómo votó cada juez. De los cinco, cuatro fueron designados p
 
 Newsom designó para la banca vacante al exalcalde demócrata de Sacramento **Darrell Steinberg**. Pero la comisión que debe confirmarlo lo tratará recién el 28 de diciembre, diez días después del plazo fijado por la Corte. Además, la Constitución estatal exige que los votos sean de jueces "presentes en la audiencia". El estudio jurídico Horvitz & Levy, especializado en el tribunal, sugirió que el gobierno podría pedir que se convoque a jueces de apelación de manera temporal para completar la Corte. Esa vía es una hipótesis, no un hecho.
 
-![](https://upload.wikimedia.org/wikipedia/commons/8/89/Patricia_Guerrero_-_California_justice.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/2/23/PGuerreroCAJustice.jpg)
 
-Patricia Guerrero, presidenta de la Corte Suprema de California, en su retrato oficial.
+Patricia Guerrero, presidenta de la Corte Suprema de California, en un retrato oficial de 2023.
 
-Foto: Poder Judicial de California / Wikimedia Commons (dominio público).
+Foto: Tribunal de Apelaciones de California (Cuarto Distrito), vía Wikimedia Commons (dominio público).
 
 **Los argumentos**
 
@@ -50,11 +50,11 @@ California no ejecuta a nadie desde 2006, pero la pena de muerte sigue vigente. 
 
 En marzo de 2019, recién asumido, Newsom firmó una moratoria que suspendió las ejecuciones mientras él gobernara. Después desmanteló el corredor de la muerte de la prisión de San Quentin y trasladó a los condenados a otras cárceles.
 
-Su sucesor, el demócrata **Xavier Becerra**, exsecretario de Salud de Joe Biden, ganó la elección del 3 de noviembre con cerca de dos tercios de los votos frente al republicano Steve Hilton. Becerra prometió mantener la moratoria, pero no tomó posición sobre la conmutación masiva, según KCRA.
+Su sucesor, el demócrata **Xavier Becerra**, exsecretario de Salud de Joe Biden, ganó la elección del 3 de noviembre con cerca de dos tercios de los votos frente al republicano Steve Hilton. Becerra dijo que mantendría la moratoria de ejecuciones, según Los Angeles Times (8 de septiembre) y KCRA, pero no tomó posición sobre la conmutación masiva, según KCRA y AP al 14 de diciembre.
 
 **El costado nacional**
 
-El caso llega en plena disputa entre Newsom, a quien se considera un posible aspirante a la candidatura presidencial demócrata de 2028, y el presidente **Donald Trump**, del **Partido Republicano** (conservador), que defiende ampliar la pena de muerte. A fines de noviembre, Trump acusó a Newsom de ponerse del lado de "548 de los monstruos más malvados de la faz de la Tierra", según Los Angeles Times y Fox News.
+El caso llega en plena disputa entre Newsom, a quien se considera un posible aspirante a la candidatura presidencial demócrata de 2028, y el presidente **Donald Trump**, del **Partido Republicano** (conservador), que defiende ampliar la pena de muerte. El 23 de noviembre, en el Departamento de Justicia, Trump llamó a los 548 condenados "los monstruos más malvados de la faz de la Tierra" y dijo que Newsom "les robó" a las familias de las víctimas "el único cierre" que podían tener, según Fox News.
 
 El fiscal general de California, el demócrata **Rob Bonta**, anunció este mes que no defenderá la ley de pena de muerte en una demanda que la acusa de aplicarse con sesgo racial, según la prensa californiana.
 
