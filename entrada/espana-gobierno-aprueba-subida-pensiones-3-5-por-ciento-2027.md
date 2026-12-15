@@ -2,7 +2,7 @@
 
 **El Gobierno en funciones aprueba subir las pensiones un 3,5 % en 2027 y hasta un 14,2 % las mínimas**
 
-**El Consejo de Ministros de Pedro Sánchez, en funciones tras las elecciones del 29 de noviembre, que ganó el PP, aprobó el decreto que actualiza las pensiones con la inflación. El Gobierno quiere que el Congreso lo vote el 22 de diciembre; el PP, que aspira a gobernar, ya adelantó su apoyo.**
+**El Consejo de Ministros de Pedro Sánchez, en funciones tras las elecciones del 29 de noviembre, que ganó el PP, aprobó el decreto que actualiza las pensiones con la inflación. El Gobierno quiere que el Congreso lo vote el 22 de diciembre; el PP ya adelantó su apoyo.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-gobierno-aprueba-subida-pensiones-3-5-por-ciento-2027/01.jpg)
 
