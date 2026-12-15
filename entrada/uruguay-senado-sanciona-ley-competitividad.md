@@ -1,6 +1,6 @@
 **URUGUAY · LEY DE COMPETITIVIDAD**
 
-**Uruguay ya tiene ley de Competitividad: el Senado aprobó la reforma que busca abaratar trámites y precios**
+**El Senado de Uruguay sancionó la ley de Competitividad, que busca abaratar trámites y precios**
 
 **El Senado de Uruguay dio este martes la sanción definitiva a la ley de Competitividad del gobierno de Yamandú Orsi: obliga a mostrar precios por unidad, abre la importación a más empresas y reduce trámites. La votaron casi todos los partidos, aunque varios senadores criticaron los cambios.**
 
@@ -16,7 +16,7 @@ El último día del período ordinario del Parlamento uruguayo terminó con una 
 
 El proyecto lo presentó el 10 de junio el ministro de Economía y Finanzas, Gabriel Oddone, un economista sin militancia partidaria que integra el gabinete del FA, junto con otros ministros. Llegó al Parlamento el 18 de junio y tiene más de 230 artículos. Oddone lo definió como «una modesta pero importante reforma del Estado», un tema que, según el Ministerio de Economía, no estaba sobre la mesa desde 1995.
 
-Entre las medidas que describen el Ministerio de Economía y los medios consultados están:
+Entre las medidas que describen el Ministerio de Economía y los medios que siguieron el trámite están:
 
 - **Precio por unidad:** los comercios de grandes superficies, los que venden alimentos y artículos de higiene o del hogar, y el comercio electrónico deberán mostrar, junto al precio de venta, el precio por kilo, litro, metro o unidad.
 - **Más importadores:** se habilita que varias empresas registren e importen un mismo producto sometido a controles sanitarios o técnicos, sin repetir información que el Estado ya tiene. Es el llamado «segundo importador».
@@ -30,7 +30,7 @@ La diputada frenteamplista Julieta Sierra, del Movimiento de Participación Popu
 
 El Senado la aprobó el 26 de agosto por unanimidad: 31 votos en 31. La Cámara de Diputados la trató desde la mañana del martes 8 de diciembre hasta las 2.52 del miércoles y la aprobó en general con 96 votos a favor y dos en contra, los de los diputados Gustavo y Nicolle Salle, de Identidad Soberana, un partido que analistas describen como de derecha radical y antisistema. Como Diputados introdujo modificaciones, el Senado tuvo que votarlas de nuevo.
 
-Este martes, el Senado aceptó esas modificaciones con una mayoría amplia, aunque menor que la de agosto. Según El Observador, la aprobación fue por 23 votos en 27 senadores presentes; la diaria informó 24 votos en 28. Entre quienes no la acompañaron estuvieron el colorado Pedro Bordaberry, del Partido Colorado, y el nacionalista Sebastián Da Silva, del Partido Nacional, según la diaria y El País.
+Este martes, el Senado aceptó esas modificaciones con una mayoría amplia, aunque menor que la de agosto. Según El Observador, la aprobación fue por 23 votos en 27 senadores presentes; la diaria informó 24 votos en 28. Entre quienes no la acompañaron estuvieron el senador colorado Pedro Bordaberry, del Partido Colorado (liberal), y el senador nacionalista Sebastián Da Silva, del Partido Nacional (centroderecha). Bordaberry figura entre los que no votaron a favor según la diaria y El Observador; Da Silva, según El País.
 
 Bordaberry dijo que el texto «perdió aquella buena orientación general» tras su paso por Diputados y que «volvió a triunfar el viejo y querido lobby», en referencia al artículo del segundo importador, según la diaria. El nacionalista Sergio Botana votó a favor, pero sostuvo que a ese artículo «le pegaron un tiro». Desde el oficialismo, el senador Eduardo Brenta, del FA, reconoció que la ley aprobada «no tiene o tiene parcialmente» la voluntad del Poder Ejecutivo, y su compañero de bancada Daniel Caggiani la definió como «una de las mayores transformaciones en materia de competitividad en los últimos 30 años», según El País.
 
