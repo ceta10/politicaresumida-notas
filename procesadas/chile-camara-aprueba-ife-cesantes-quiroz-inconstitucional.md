@@ -28,11 +28,6 @@ El IFE original fue creado en 2020, durante la pandemia, por el gobierno del ent
 
 La propuesta del Frente Amplio, según T13 al presentarla a comienzos de diciembre, pedía haber tenido empleo formal, llevar al menos seis meses sin contrato, pertenecer al 80 % más vulnerable según el Registro Social de Hogares y postular a empleos en la Bolsa Nacional de Empleo. Sus impulsores estimaron que podría alcanzar entre 150.000 y 190.000 personas. El texto aprobado el lunes puede diferir en sus detalles y, según medios consultados, aún debe pasar por el Senado.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional/02.jpg)
-
-El ministro de Hacienda, Jorge Quiroz, el 11 de marzo de 2026, el día en que asumió en el Congreso, en Valparaíso.
-Foto: Gobierno de Chile (CC BY 3.0 CL).
-
 **El argumento del Gobierno**
 
 Quiroz, economista independiente que coordinó el programa económico de Kast, fundó su rechazo en una regla constitucional: el gasto público es una atribución exclusiva del Presidente de la República, por lo que el Congreso no puede crear por sí solo beneficios con costo fiscal. «Esta ley en particular no puede ser aprobada parcialmente. Esta ley se aprueba entera o no se aprueba», dijo, y advirtió que, si el caso llega al Tribunal Constitucional, el reajuste podría postergarse a enero o febrero. Al ser consultado sobre si La Moneda patrocinaría el IFE, respondió que no, porque la iniciativa corresponde solo al Ejecutivo, según Emol.
@@ -44,6 +39,11 @@ El diputado Agustín Romero, del Partido Republicano (derecha radical, el de Kas
 **El argumento de la oposición**
 
 La presidenta del Frente Amplio, la diputada Gael Yeomans, celebró un «alivio urgente para las familias». Su compañera de bancada Carolina Tello dijo que el Gobierno tiene «plata para rebajas a grandes empresas, pero ninguna urgencia para más de un millón de cesantes». La jefa de la bancada comunista, Daniela Serrano, afirmó que el Ejecutivo «le da la espalda» a los desempleados, y el diputado demócrata cristiano Héctor Barría pidió que el Gobierno no lleve el caso al Tribunal Constitucional. Los dos partidos que impulsaron la medida sostienen, según La Tercera, que se trata de una respuesta a una emergencia laboral.
+
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional/02.jpg)
+
+Gael Yeomans, diputada y presidenta del Frente Amplio, en su retrato oficial de marzo de 2026.
+Foto: Biblioteca del Congreso Nacional de Chile / Wikimedia Commons (CC BY-SA 3.0 CL).
 
 **Quién votó cómo**
 
