@@ -37,7 +37,7 @@ La Fiscalía de Estado de Formosa defendió la reforma con tres líneas, según 
 
 Casal rechazó cada punto. Sobre 1994, admitió una similitud formal, pero la consideró sustancialmente distinta: entonces la Constitución prohibía la reelección presidencial inmediata y la reforma habilitó una sola vez; en Formosa, en cambio, regía la reelección ilimitada y la cláusula beneficia a quien ocupa los máximos cargos "desde hace 39 años de manera ininterrumpida", escribió. Según su dictamen, la transición elegida prolonga "por cuatro años más" las deficiencias que la Corte marcó en 2024. También rechazó que falte un caso o legitimación y sostuvo que intervenir "no avasalla las autonomías locales, sino que procura la perfección de su funcionamiento", según La Nación.
 
-Fuentes judiciales consultadas por La Nación calificaron la cláusula de "una trampa". Esa expresión es una opinión de esas fuentes, no una conclusión del dictamen.
+Fuentes judiciales citadas por La Nación calificaron la cláusula de "una trampa". Esa expresión es una opinión de esas fuentes, no una conclusión del dictamen.
 
 **Quién decide y qué puede pasar**
 

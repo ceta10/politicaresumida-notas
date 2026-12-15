@@ -61,7 +61,7 @@ Las defensas de Fernández Díaz y de Martínez anunciaron que recurrirán. La d
 
 El presidente Mariano Rajoy, los ministros de Defensa, Pedro Morenés, y de Interior, Jorge Fernández Díaz, y el jefe del Estado Mayor, Fernando García Sánchez, en la Pascua Militar de enero de 2012.
 
-Foto: Pool Moncloa / Gobierno de España (licencia de atribución).
+Foto: Pool Moncloa (Origen de los datos: sitio web de lamoncloa.gob.es. Ministerio de la Presidencia; licencia «Attribution-La Moncloa»).
 
 **El contexto: Gürtel, Bárcenas y la caída de Rajoy**
 

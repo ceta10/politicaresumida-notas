@@ -29,11 +29,11 @@ Faltó Miguel Prieto, exintendente de Ciudad del Este y figura de Yo Creo, que l
 
 **Los partidos, con sus ideologías**
 
-Las etiquetas ideológicas son las que los propios partidos usan o las que les asignan analistas, y varias son discutidas.
+Las etiquetas ideológicas son una síntesis de Política Resumida a partir de cómo se describen los propios partidos y de la cobertura de la prensa paraguaya, y varias son discutidas.
 
 - **PLRA.** Fundado en 1887, se define liberal y suele ubicarse en el centro, con corrientes más sociales y otras más clásicas. Es el mayor partido opositor.
 - **Yo Creo.** Movimiento de Prieto que se presenta como independiente, reformista y de centro, centrado en la renovación política y la lucha contra la corrupción.
-- **Cruzada Nacional.** Liderado por el excandidato Paraguayo «Payo» Cubas, es antisistema y nacionalista; algunos analistas lo ubican en la derecha populista.
+- **Cruzada Nacional.** Liderado por el excandidato Paraguayo «Payo» Cubas, es un partido antisistema y nacionalista.
 - **Patria Querida.** Se define de centroderecha, de conservadurismo liberal y economía de mercado.
 - **PDP y Encuentro Nacional.** Ambos se ubican en la centroizquierda socialdemócrata.
 - **Izquierda.** Tekojoja y Convergencia Popular Socialista, cercanos al Frente Guasu, la coalición de izquierda de Lugo.
