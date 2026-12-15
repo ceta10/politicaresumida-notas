@@ -4,11 +4,11 @@
 
 **La presidenta encargada de Venezuela firmó el lunes 14 de diciembre un decreto que, según dijo, alcanza a más de 1.000 personas, 300 de ellas presas. Salieron los primeros detenidos, entre ellos el abogado de María Corina Machado, pero la lista oficial todavía no se publicó y Foro Penal cuenta 319 presos políticos.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/7/76/COP31_-_Delcy_Rodr%C3%ADguez_01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-delcy-rodriguez-indulto-mil-presos-politicos-1.jpg)
 
-*Delcy Rodríguez, presidenta encargada de Venezuela, en la cumbre climática COP31 de Antalya, Turquía, el 12 de noviembre de 2026.*
+*Delcy Rodríguez anuncia el indulto en un mensaje a la Nación desde Miraflores, el 14 de diciembre.*
 
-Foto: Xuthoria / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Prensa Presidencial de Venezuela
 
 Delcy Rodríguez, presidenta encargada de Venezuela desde el 5 de enero y dirigente del Partido Socialista Unido de Venezuela (PSUV), la fuerza de izquierda fundada por Hugo Chávez que se define como socialista bolivariana, anunció el lunes 14 de diciembre que firmó un decreto de indulto. Lo hizo en un mensaje de radio y televisión de casi nueve minutos, según BBC Mundo.
 
