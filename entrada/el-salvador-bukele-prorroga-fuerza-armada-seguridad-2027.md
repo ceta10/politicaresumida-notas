@@ -30,7 +30,7 @@ Foto: Presidencia de El Salvador (CC0).
 
 **El poder detrás del decreto**
 
-Bukele gobierna desde 2019 y fundó en 2017 Nuevas Ideas, partido que rechaza en sus estatutos las «ideologías obsoletas» y que los analistas describen como personalista y nacionalista, difícil de ubicar entre izquierda y derecha. En 2024 fue reelegido con 84,65 % de los votos, según los resultados oficiales, y su partido ganó 54 de los 60 escaños de la Asamblea Legislativa. Con aliados como el Partido de Concertación Nacional (PCN, conservador) y el Partido Demócrata Cristiano (centro a centroderecha), el oficialismo suma 57 votos; la oposición tiene tres.
+Bukele gobierna desde 2019 y fundó en 2017 Nuevas Ideas, partido que rechaza en sus estatutos las «ideologías obsoletas» y no se define como de izquierda ni de derecha. En 2024 fue reelegido con 84,65 % de los votos, según los resultados oficiales, y su partido ganó 54 de los 60 escaños de la Asamblea Legislativa. Con aliados como el Partido de Concertación Nacional (PCN, conservador) y el Partido Demócrata Cristiano (centro a centroderecha), el oficialismo suma 57 votos; la oposición tiene tres.
 
 Esa mayoría sostiene el régimen de excepción, vigente desde el 27 de marzo de 2022. Suspende tres garantías: los derechos de defensa del detenido, el plazo máximo de detención administrativa y la inviolabilidad de las comunicaciones. El 24 de noviembre, la Asamblea aprobó la prórroga número 57 por 57 votos a favor, uno en contra y dos ausentes, según El Diario de Hoy. ContraPunto y la agencia AFP cuentan más de 90.000 detenidos desde 2022.
 
