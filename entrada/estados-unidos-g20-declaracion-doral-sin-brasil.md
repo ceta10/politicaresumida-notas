@@ -71,7 +71,7 @@ Al cierre, Trump entregó la presidencia del grupo para 2027 al primer ministro 
 
 En la conferencia de prensa final, Trump habló de una cumbre «históricamente exitosa» y «muy trascendente», que a su juicio demostró que «Estados Unidos vuelve a ser respetado». Dijo que estuvieron representados 106 países. Durante la cumbre también anunció que venderá aviones de combate F-35 a Turquía, que había sido excluida del programa en 2019 por comprar el sistema antiaéreo ruso S-400.
 
-Consultado por la corrupción, uno de los temas que pesaron en las elecciones de medio término del 3 de noviembre, respondió: «No hay corrupción de mi parte». En esos comicios, los demócratas le quitaron a su partido el control de las dos cámaras del Congreso: obtuvieron 56 de las 100 bancas del Senado y 260 de las 435 de la Cámara de Representantes, frente a mayorías republicanas previas de 53 a 47 y de 218 a 214.
+Consultado por la corrupción, uno de los temas que pesaron en las elecciones de medio término del 3 de noviembre, respondió: «No hay corrupción de mi parte». En esos comicios, los demócratas le quitaron a su partido el control de las dos cámaras del Congreso: obtuvieron 56 de las 100 bancas del Senado (incluidos dos independientes que votan con ellos) y 260 de las 435 de la Cámara de Representantes, frente a mayorías republicanas previas de 53 a 47 y de 218 a 214.
 
 La realización de la cumbre en dos propiedades suyas, Doral y Mar-a-Lago, había generado críticas por mezclar sus negocios con la presidencia.
 
