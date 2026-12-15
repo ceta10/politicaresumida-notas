@@ -44,7 +44,7 @@ Horas antes del episodio, este martes, Lula se reunió con Sheinbaum y con el pr
 
 Los tres países tienen en común la presión de los aranceles de Washington. Según Al Jazeera, casi el 70 % de las exportaciones canadienses van a Estados Unidos, mientras que China compró casi un tercio de las exportaciones brasileñas en el primer semestre de 2026 y Estados Unidos menos del 10 %, la menor proporción registrada.
 
-[video-youtube: wWQf8OtkheU | Lula llega a la cumbre del G20 en el complejo Doral de Trump | AFP]
+[video-youtube: E2192iPOAiw | Trump pasa junto a Lula, que sigue sentado en la mesa del G20 en Doral | DNews]
 
 **Quién es Lula y cómo llega a Miami**
 
