@@ -53,7 +53,7 @@ El otro punto de choque fue comercial. Según la nota oficial, recogida por el p
 
 Itamaraty también cuestionó la exclusión de Sudáfrica, el único miembro africano permanente del grupo, y la cadena CNN Brasil citó fuentes diplomáticas según las cuales el término «superinteligencia» pesó en la decisión. Un borrador previo incluía referencias al clima que desaparecieron de la versión final, según esas mismas fuentes.
 
-La relación personal entre Lula y Trump ya venía tensa durante la cumbre, como contamos en otra nota.
+La relación personal entre Lula y Trump ya venía tensa durante la cumbre, como contamos en [otra nota](https://politicaresumida.com/n/brasil-lula-desplante-trump-g20-doral/).
 
 **China y Rusia, del lado del texto**
 
