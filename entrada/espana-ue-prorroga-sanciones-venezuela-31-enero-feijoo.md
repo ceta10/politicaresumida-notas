@@ -36,7 +36,7 @@ Rodríguez, dirigente del Partido Socialista Unido de Venezuela (PSUV), el parti
 
 Alberto Núñez Feijóo, presidente del Partido Popular (centroderecha), a la izquierda, conversa con Pedro Sánchez, presidente del Gobierno en funciones, del Partido Socialista Obrero Español (PSOE, centroizquierda), en el Palacio de la Moncloa, el 14 de diciembre de 2026.
 
-Foto: Pool Moncloa / Fernando Calvo y Borja Puig de la Bellacasa (La Moncloa).
+Foto: Pool Moncloa / Fernando Calvo y Borja Puig de la Bellacasa (Origen de los datos: sitio web de lamoncloa.gob.es. Ministerio de la Presidencia; licencia «Attribution-La Moncloa», vía Wikimedia Commons).
 
 **Dos miradas sobre el mismo gesto**
 

@@ -16,11 +16,11 @@ El gesto no cambia el trámite del presupuesto, pero marca una ruptura política
 
 **Qué pasó en el hemiciclo**
 
-La sesión empezó con un minuto de silencio en homenaje a Ginette Kolinka, superviviente de Auschwitz fallecida el 9 de diciembre, y a Frania Eisenbach Haverland, según BFMTV. Después tomó la palabra Mathieu Darnaud, presidente del grupo de LR en el Senado, que había previsto preguntar sobre el presupuesto.
+Después tomó la palabra Mathieu Darnaud, presidente del grupo de LR en el Senado, que había previsto preguntar sobre el presupuesto.
 
 «No voy a extenderme más sobre el contenido de este 49.3, porque dice todo sobre la distancia entre lo que habíamos propuesto y lo que ustedes aprueban», le dijo a Lecornu, según Le Figaro. El 49.3 es el artículo de la Constitución que permite al Gobierno dar por aprobado un texto sin votación, salvo que prospere una moción de censura en la Asamblea Nacional.
 
-Darnaud reprochó al Ejecutivo la manera en que «vapulea» («étrillez») a las regiones, los departamentos y los municipios, y mencionó también el «estrangulamiento de las empresas» y denunció cambios en los contratos de energía fotovoltaica que, a su juicio, «pisotean la palabra del Estado». Cerró así: «No participaremos, señor primer ministro, en esta nueva partitura. (…) Por eso vamos a abandonar el hemiciclo».
+Darnaud reprochó al Ejecutivo la manera en que «vapulea» a las regiones, los departamentos y los municipios, y mencionó también el «estrangulamiento de las empresas» y denunció cambios en los contratos de energía fotovoltaica que, a su juicio, «pisotean la palabra del Estado». Cerró así: «No participaremos, señor primer ministro, en esta nueva partitura. (…) Por eso vamos a abandonar el hemiciclo».
 
 Según Public Sénat, el canal del Senado, y la agencia AFP, citada por BFMTV y Ouest-France, los centristas empezaron a salir primero y los senadores de LR los siguieron después del discurso de Darnaud. Le Figaro describe la salida de forma algo distinta: dice que Darnaud y su grupo se retiraron acompañados por los centristas.
 
@@ -73,7 +73,7 @@ A diferencia de la Asamblea Nacional, el Senado no puede derribar al Gobierno co
 
 **Un Parlamento sin mayoría desde 2024**
 
-Francia es un régimen semipresidencial: el presidente, elegido por voto directo, nombra al primer ministro, que dirige el Gobierno y responde ante la Asamblea Nacional, de 577 diputados. Desde que Macron disolvió la Asamblea en junio de 2024, ningún bloque tiene mayoría. En ese escenario, el Senado se convirtió en un interlocutor clave para cualquier Gobierno que quiera aprobar leyes.
+Desde que Macron disolvió la Asamblea en junio de 2024, ningún bloque tiene mayoría. En ese escenario, el Senado se convirtió en un interlocutor clave para cualquier Gobierno que quiera aprobar leyes.
 
 En esta discusión presupuestaria, el Senado fue la única de las dos Cámaras que examinó el proyecto de ley de finanzas completo, como en los dos últimos años, recordó Larcher en France Inter. «No habría presupuesto si el Senado no hubiera examinado y votado el presupuesto. Estaríamos hablando de ordenanzas», dijo, en referencia a los decretos con fuerza de ley que el Gobierno puede usar si el Parlamento no aprueba el presupuesto a tiempo.
 
