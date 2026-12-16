@@ -4,7 +4,7 @@
 
 **Los senadores de Los Republicanos y del grupo centrista, que forman la mayoría de la Cámara alta, se retiraron durante las preguntas al Gobierno para denunciar que el primer ministro, Sébastien Lecornu, descartó sus propuestas presupuestarias, sobre todo el alivio a regiones, departamentos y municipios.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-senado-derecha-centro-dejan-hemiciclo-presupuesto-2027/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-senado-derecha-centro-dejan-hemiciclo-presupuesto/01.jpg)
 
 Gérard Larcher, presidente del Senado de Francia, en el Palacio de Luxemburgo, en mayo de 2009.
 
@@ -46,7 +46,7 @@ El primer ministro llevó la discusión al nivel del déficit. Recordó que, seg
 
 Lecornu fue más lejos y leyó en el hemiciclo un mensaje de WhatsApp que, según dijo, envió a Darnaud y a Marseille y que nunca tuvo respuesta, según Public Sénat. En ese mensaje proponía abandonar el esfuerzo presupuestario pedido a las colectividades y reducir a la mitad el recorte de la parte del IVA que se les transfiere para financiar inversiones. «Ni siquiera visto, ni siquiera no, ni siquiera váyanse al diablo. Entienden mi sorpresa hoy cuando dicen que no se escuchó al Senado», ironizó, según el mismo medio. Es el relato del primer ministro sobre ese intercambio.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-senado-derecha-centro-dejan-hemiciclo-presupuesto-2027/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-senado-derecha-centro-dejan-hemiciclo-presupuesto/02.jpg)
 
 Hervé Marseille, presidente del grupo Unión Centrista e Independientes del Senado, en el hemiciclo de la Cámara alta, el 4 de abril de 2019.
 
