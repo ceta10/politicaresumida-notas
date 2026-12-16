@@ -16,7 +16,7 @@ El gesto no cambia el trámite del presupuesto, pero marca una ruptura política
 
 **Qué pasó en el hemiciclo**
 
-Después tomó la palabra Mathieu Darnaud, presidente del grupo de LR en el Senado, que había previsto preguntar sobre el presupuesto.
+Durante la sesión tomó la palabra Mathieu Darnaud, presidente del grupo de LR en el Senado, que había previsto preguntar sobre el presupuesto.
 
 «No voy a extenderme más sobre el contenido de este 49.3, porque dice todo sobre la distancia entre lo que habíamos propuesto y lo que ustedes aprueban», le dijo a Lecornu, según Le Figaro. El 49.3 es el artículo de la Constitución que permite al Gobierno dar por aprobado un texto sin votación, salvo que prospere una moción de censura en la Asamblea Nacional.
 
