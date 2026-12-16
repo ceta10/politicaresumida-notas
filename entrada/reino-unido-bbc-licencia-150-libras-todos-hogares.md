@@ -10,7 +10,7 @@ El primer ministro británico, Andy Burnham (derecha), recibe en 10 Downing Stre
 
 Foto: Simon Dawson / 10 Downing Street, vía Wikimedia Commons (OGL 3.0)
 
-El Gobierno británico decidió cómo se pagará la BBC, la corporación pública de radio y televisión del Reino Unido, después de semanas de filtraciones y polémica. Este miércoles 16 de diciembre de 2026, la ministra de Cultura, Medios y Deporte, **Lisa Nandy**, del Partido Laborista (centroizquierda), presentó en la Cámara de los Comunes, la cámara baja del Parlamento, un libro blanco: el documento oficial con las propuestas para la nueva carta real de la BBC. La carta real fija la misión, la financiación y el gobierno de la corporación, y se renueva cada diez años.
+El Gobierno británico decidió cómo se pagará la BBC, la corporación pública de radio y televisión del Reino Unido, después de semanas de filtraciones. Este miércoles 16 de diciembre, la ministra de Cultura, Medios y Deporte, **Lisa Nandy**, del Partido Laborista (centroizquierda), presentó en la Cámara de los Comunes, la cámara baja del Parlamento, un libro blanco: el documento oficial con las propuestas para la nueva carta real de la BBC. La carta real fija la misión, la financiación y el gobierno de la corporación, y se renueva cada diez años.
 
 El anuncio lo había adelantado el martes el primer ministro, **Andy Burnham**, laborista de centroizquierda y jefe de Gobierno desde el 20 de julio de 2026, durante la cumbre del G20 en Miami. Lo definió como «mi decisión» y dijo que había sido «difícil», pero «la correcta».
 
@@ -64,7 +64,7 @@ La líder conservadora, **Kemi Badenoch**, de centroderecha, lo llamó el «*pol
 
 En la sesión de control al Gobierno, la primera secretaria de Estado, la laborista **Louise Haigh**, reemplazó a Burnham, que seguía en Estados Unidos, ante el subjefe conservador, **Alex Burghart**. La portavoz conservadora de Cultura, **Rebecca Paul**, prometió que su partido revertirá el «*poll tax*» si vuelve al Gobierno y pidió que la BBC «viva dentro de sus posibilidades».
 
-**Nigel Farage**, líder de Reform UK, partido de derecha populista al que algunos analistas ubican en la derecha radical, calificó el cobro de «extorsión» y dijo que será «espectacularmente impopular». Haigh le respondió que le sorprendía que no hubiera declarado antes su interés, porque gana «cientos de miles de libras» en un canal rival, en alusión a GB News. El presidente de Reform UK, el diputado **Lee Anderson**, dijo en los Comunes que él mismo se negará a pagar.
+**Nigel Farage**, líder de Reform UK, partido de derecha populista, calificó el cobro de «extorsión» y dijo que será «espectacularmente impopular». Haigh le respondió que le sorprendía que no hubiera declarado antes su interés, porque gana «cientos de miles de libras» en un canal rival, en alusión a GB News. El presidente de Reform UK, el diputado **Lee Anderson**, dijo en los Comunes que él mismo se negará a pagar.
 
 Los Liberal Demócratas, de centro liberal, hablaron de una propuesta «apresurada y a medio hacer». Los Verdes, ecologistas de izquierda, piden financiar la BBC con impuestos progresivos. El Partido Nacional Escocés (SNP), independentista de centroizquierda, lo calificó de impuesto «profundamente regresivo», y el Partido Unionista Democrático (DUP), unionista de Irlanda del Norte y de derecha, habló del «momento *poll tax*» de Burnham. El Gobierno galés, encabezado por Plaid Cymru (nacionalista galés de centroizquierda), dijo que se enteró por la prensa.
 
@@ -84,6 +84,6 @@ Las encuestas miden intención de voto. Una de YouGov difundida el 15 de diciemb
 
 **Por qué importa**
 
-La decisión cierra, por ahora, una discusión que dominó la política británica durante semanas, en la que se habían barajado extender la tasa a quienes usan plataformas de streaming, una idea que juntó más de un millón de firmas en contra, o sumar el cobro al impuesto municipal.
+La decisión cierra, por ahora, una discusión que dominó la política británica durante semanas y en la que se habían barajado extender la tasa a quienes usan plataformas de streaming, una idea que juntó más de un millón de firmas en contra, o sumar el cobro al impuesto municipal.
 
 Pero abre otra. Conservadores y Reform UK dicen que revertirán el cambio si llegan al Gobierno, y la BBC advierte que la financiación de la corporación quedó más cuestionada políticamente que antes. El debate seguirá en 2027, cuando se definan la tarifa reducida y las sanciones, y cuando el Parlamento trate la ley. Mañana jueves, Burnham presentará su plan a diez años para el país.
