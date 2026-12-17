@@ -1,6 +1,6 @@
 **ISRAEL · INVESTIGACIÓN PROPIA**
 
-**Fondos para yeshivás: el Estado pagó menos de lo prometido y el reclutamiento jaredí no llegó a la meta**
+**Fondos para yeshivot: el Estado pagó menos de lo prometido y el reclutamiento jaredí no llegó a la meta**
 
 **Entre 2023 y 2025, Israel ejecutó 4.170 millones de séqueles para las academias religiosas ultraortodoxas, pero en 2025 pagó 36% menos que en 2023, tras un fallo de la Corte Suprema. Los reclutas jaredíes aumentaron 53%, aunque la gran mayoría no llegó por una orden de reclutamiento.**
 
@@ -10,15 +10,15 @@ Yitzhak Goldknopf (izquierda), líder de Agudat Israel, con el embajador de Esta
 
 Foto: Embajada de Estados Unidos en Jerusalén / Wikimedia Commons (CC BY 2.0)
 
-Durante tres años, los gobiernos de Benjamin Netanyahu, líder del Likud, de derecha nacionalista, aprobaron cada año una partida especial para las yeshivás, las academias donde estudian a tiempo completo los jóvenes ultraortodoxos, o jaredíes, y los kolelim, donde lo hacen los casados. Esa plata sale de los llamados fondos de coalición: dinero que el gobierno reparte por fuera del presupuesto ordinario para cumplir los acuerdos con sus socios. Desde 2024, la Corte Suprema ordena reclutarlos.
+Durante tres años, los gobiernos de Benjamin Netanyahu, líder del Likud, de derecha nacionalista, aprobaron cada año una partida especial para las yeshivot, las academias donde estudian a tiempo completo los jóvenes ultraortodoxos, o jaredíes, y los kolelim, donde lo hacen los casados. Esa plata sale de los llamados fondos de coalición: dinero que el gobierno reparte por fuera del presupuesto ordinario para cumplir los acuerdos con sus socios. Desde 2024, la Corte Suprema ordena reclutarlos.
 
 Política Resumida cruzó las decisiones de gobierno, los datos de ejecución presupuestaria del Ministerio de Finanzas y las cifras que el Ejército presentó ante la Knéset, el Parlamento, y ante la fiscal general. La conclusión es doble: el dinero prometido llegó solo en parte, sobre todo por frenos judiciales y legales y por el recorte de guerra de 2024, y el reclutamiento creció, pero por debajo de lo que pide el Ejército y en su mayoría sin órdenes de reclutamiento.
 
 **Lo que se prometió, año por año**
 
-En 2023, el gabinete aprobó el 14 de mayo 13.700 millones de séqueles en fondos de coalición para el presupuesto bienal 2023-2024, según The Times of Israel y Calcalist. Para las yeshivás se previó un total de 1.800 millones en 2023 y 1.900 millones en 2024, con 1.200 y 1.300 millones de coalición, según Calcalist y el centro de estudios Berl Katznelson.
+En 2023, el gabinete aprobó el 14 de mayo 13.700 millones de séqueles en fondos de coalición para el presupuesto bienal 2023-2024, según The Times of Israel y Calcalist. Para las yeshivot se previó un total de 1.800 millones en 2023 y 1.900 millones en 2024, con 1.200 y 1.300 millones de coalición, según Calcalist y el centro de estudios Berl Katznelson.
 
-En 2024, la guerra obligó a recortar: según Israel Hayom, los fondos de coalición de ese año pasaron de 7.900 a 5.400 millones. En las yeshivás, la porción de coalición bajó de 1.400 a unos 1.100 millones por decisión del gobierno del 15 de enero, y el total previsto quedó en unos 1.700 millones, según Globes.
+En 2024, la guerra obligó a recortar: según Israel Hayom, los fondos de coalición de ese año pasaron de 7.900 a 5.400 millones. En las yeshivot, la porción de coalición bajó de 1.400 a unos 1.100 millones por decisión del gobierno del 15 de enero, y el total previsto quedó en unos 1.700 millones, según Globes.
 
 En 2025, la decisión de gobierno 2825, del 4 de marzo, asignó 1.269 millones de fondos de coalición al programa de instituciones de Torá, además de 374 millones de base. El documento aclara que todo quedaba "sujeto al fallo" de la Corte Suprema.
 
@@ -26,17 +26,17 @@ En 2026, el gabinete aprobó el 10 de marzo 5.000 millones de fondos de coalici�
 
 **Lo que se pagó de verdad**
 
-La ejecución presupuestaria del Ministerio de Finanzas, publicada en el portal Mafteaj HaTakziv de la organización Hasadna, muestra otra curva. No separa la parte de coalición de la parte ordinaria, pero sí dice cuánto se gastó en el programa de las yeshivás. En 2023 se ejecutaron 1.705,8 millones de séqueles, casi todo lo previsto. En 2024, 1.380,6 millones, frente a un presupuesto revisado de 1.719 millones. En 2025, 1.084 millones. Para 2026, la ley de presupuesto asignó 1.299,4 millones, pero todavía no hay datos de ejecución porque el año fiscal no cerró.
+La ejecución presupuestaria del Ministerio de Finanzas, publicada en el portal Mafteaj HaTakziv de la organización Hasadna, muestra otra curva. No separa la parte de coalición de la parte ordinaria, pero sí dice cuánto se gastó en el programa de las yeshivot. En 2023 se ejecutaron 1.705,8 millones de séqueles, casi todo lo previsto. En 2024, 1.380,6 millones, frente a un presupuesto revisado de 1.719 millones. En 2025, 1.084 millones. Para 2026, la ley de presupuesto asignó 1.299,4 millones, pero todavía no hay datos de ejecución porque el año fiscal no cerró.
 
-Según un cálculo de Política Resumida a partir de esas cifras, entre 2023 y 2025 se pagaron 4.170 millones de séqueles a las yeshivás, y lo ejecutado en 2025 fue un 36% menor que en 2023.
+Según un cálculo de Política Resumida a partir de esas cifras, entre 2023 y 2025 se pagaron 4.170 millones de séqueles a las yeshivot, y lo ejecutado en 2025 fue un 36% menor que en 2023.
 
-La caída tiene una explicación documentada. El 28 de marzo de 2024, la Corte Suprema dictó una orden provisional que, desde el 1 de abril, congeló los fondos por los estudiantes que ya no tenían prórroga y no se habían presentado al Ejército. La Fiscalía le dijo a la Corte que la medida afectaba a 1.257 yeshivás con 49.485 estudiantes, según The Times of Israel. Ese año quedaron sin ejecutar 338 millones del presupuesto revisado (cálculo de Política Resumida).
+La caída tiene una explicación documentada. El 28 de marzo de 2024, la Corte Suprema dictó una orden provisional que, desde el 1 de abril, congeló los fondos por los estudiantes que ya no tenían prórroga y no se habían presentado al Ejército. La Fiscalía le dijo a la Corte que la medida afectaba a 1.257 yeshivot con 49.485 estudiantes, según The Times of Israel. Ese año quedaron sin ejecutar 338 millones del presupuesto revisado (cálculo de Política Resumida).
 
 El 25 de junio de 2024, en la causa HCJ 6198/23, nueve jueces resolvieron por unanimidad que no existía ya marco legal para eximir a los estudiantes y que "en ausencia de base legal para postergar el servicio, desaparece también la base legal para el apoyo del Estado" a quienes no se enlistan.
 
-En 2025, el asesor legal de Finanzas, Asi Messing, aplicó ese criterio. Según Globes, la Comisión de Finanzas aprobó 717 millones de coalición para las yeshivás y dejó unos 550 millones congelados en la reserva presupuestaria, porque correspondían a estudiantes obligados al servicio. El cálculo de Política Resumida coincide: la decisión 2825 prometía 1.643 millones en total y se ejecutaron 1.084, una diferencia de 559 millones.
+En 2025, el asesor legal de Finanzas, Asi Messing, aplicó ese criterio. Según Globes, la Comisión de Finanzas aprobó 717 millones de coalición para las yeshivot y dejó unos 550 millones congelados en la reserva presupuestaria, porque correspondían a estudiantes obligados al servicio. El cálculo de Política Resumida coincide: la decisión 2825 prometía 1.643 millones en total y se ejecutaron 1.084, una diferencia de 559 millones.
 
-En 2026, la coalición intentó destrabar ese dinero. La madrugada del 30 de marzo, al aprobar el presupuesto por 62 votos contra 55, incluyó reservas por unos 800 millones para instituciones jaredíes, que la oposición votó por error, según Ynet y Calcalist. Calcalist detalló que 250 millones eran para las yeshivás. Horas después, la fiscal general Gali Baharav-Miara ordenó no transferirlos, según Calcalist y The Times of Israel.
+En 2026, la coalición intentó destrabar ese dinero. La madrugada del 30 de marzo, al aprobar el presupuesto por 62 votos contra 55, incluyó reservas por unos 800 millones para instituciones jaredíes, que la oposición votó por error, según Ynet y Calcalist. Calcalist detalló que 250 millones eran para las yeshivot. Horas después, la fiscal general Gali Baharav-Miara ordenó no transferirlos, según Calcalist y The Times of Israel.
 
 El freno no alcanzó a las redes escolares jaredíes. Las dos más grandes, la del Judaísmo Unido de la Torá y la de Shas, recibieron 3.253 millones en 2023 y 3.375 millones en 2025, según un cálculo de Política Resumida con los mismos datos oficiales: un 3,8% más.
 
@@ -68,6 +68,6 @@ Shas, partido ultraortodoxo sefaradí liderado por Aryeh Deri, quedó con 6 banc
 
 El lunes 14 de diciembre, según Kan y Kikar HaShabbat, Eisenkot acordó con Judaísmo Unido de la Torá que el gabinete vote el domingo 20 una decisión para congelar los arrestos de estudiantes de yeshivá declarados desertores hasta que haya una nueva ley; según el Canal 12, el jefe del Estado Mayor, Eyal Zamir, se opone. Al día siguiente, Eisenkot y las ministras de Finanzas, Liran Avisar Ben-Horin, y de Transporte, Keren Terner, ambas de Yashar, pidieron a la Corte Suprema 45 días, hasta el 31 de enero, para decidir si quitan a los evasores los descuentos en el impuesto municipal y el transporte público, según Israel Hayom e Ynet.
 
-El ministro de Defensa, Avigdor Liberman, líder de Israel Beitenu, de derecha laica, encargó el 13 de diciembre a Eliezer Shkedi, excomandante de la Fuerza Aérea, un marco de reclutamiento en 60 días. La evidencia de estos tres años deja dos conclusiones para esa discusión. Primero, el dinero para las yeshivás se contuvo sobre todo por decisiones judiciales y de los asesores legales, y no porque los gobiernos dejaran de aprobarlo: siguieron asignando más de 1.000 millones de séqueles por año, salvo el recorte de 2024 por la guerra. Segundo, el aumento del reclutamiento llegó en su mayor parte por otros canales, como los programas adaptados, y no por el cumplimiento de las órdenes, que en el acumulado ronda el 2,7%, aunque la fiscal general también les atribuye parte de la suba.
+El ministro de Defensa, Avigdor Liberman, líder de Israel Beitenu, de derecha laica, encargó el 13 de diciembre a Eliezer Shkedi, excomandante de la Fuerza Aérea, un marco de reclutamiento en 60 días. La evidencia de estos tres años deja dos conclusiones para esa discusión. Primero, el dinero para las yeshivot se contuvo sobre todo por decisiones judiciales y de los asesores legales, y no porque los gobiernos dejaran de aprobarlo: siguieron asignando más de 1.000 millones de séqueles por año, salvo el recorte de 2024 por la guerra. Segundo, el aumento del reclutamiento llegó en su mayor parte por otros canales, como los programas adaptados, y no por el cumplimiento de las órdenes, que en el acumulado ronda el 2,7%, aunque la fiscal general también les atribuye parte de la suba.
 
 Quedan sin datos públicos la porción de coalición efectivamente gastada cada año, que Finanzas no publica por separado, la ejecución de 2026 y cuántos de los 4.298 reclutas del último año llegaron por una orden.
