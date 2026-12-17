@@ -93,3 +93,4 @@ Esa elección se convocó después de que el Tribunal Constitucional destituyera
 La cumbre no cierra el gran contrato de los submarinos, que depende del presupuesto peruano, pero sí marca el rumbo: una relación que deja de basarse solo en vender minerales y comprar equipos, y pasa a apostar por la producción conjunta, la tecnología y las inversiones.
 
 Fujimori lo planteó en la reunión ampliada: pidió convertir los entendimientos en "resultados tangibles en favor de la población", según Andina. Corea del Sur, por su parte, se lleva zinc asegurado por una década y la posibilidad de vender sus primeros submarinos en América Latina.
+
