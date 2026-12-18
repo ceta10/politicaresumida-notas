@@ -5,13 +5,13 @@ Acá viven las notas propias que se publican en [politicaresumida.com](https://p
 ## Cómo publicar una nota
 
 1. Abrí la carpeta **`entrada`**.
-2. Tocá **Add file → Upload files** y arrastrá el Word (`.docx`) de la nota.
+2. Tocá **Add file → Upload files** y arrastrá el Word (`.docx`) o el texto (`.md`) de la nota.
 3. Tocá **Commit changes**.
 
-La nota queda **en espera** en `entrada/`: no se publica sola. Cuando Matías pide publicar, Claude la revisa (datos, fotos y formato), avisa si encuentra algo y la publica. Después el archivo pasa a `procesadas/` y la nota aparece en la sección del país en unos minutos.
+El workflow convierte el archivo, actualiza `propias.json`, pasa el original a `procesadas/` y la nota aparece en el sitio en unos minutos.
 
-- **Corregir una nota:** subí el Word corregido **con el mismo nombre de archivo**. Reemplaza la anterior.
-- **Si algo falla:** el archivo pasa a `errores/` junto con un `.txt` que explica qué corregir, y GitHub te manda un mail.
+- **Corregir una nota:** subí el archivo corregido **con el mismo nombre de archivo**. Reemplaza la anterior.
+- **Si algo falla:** el archivo pasa a `errores/` junto con un `.txt` que explica qué corregir.
 
 ## Cómo tiene que ser el Word
 
@@ -19,32 +19,45 @@ La nota queda **en espera** en `entrada/`: no se publica sola. Cuando Matías pi
 2. **Título** (segundo renglón, en negrita).
 3. **Bajada**: un párrafo que resume la nota.
    Opcional, justo debajo: un renglón `Por Nombre Apellido` con la firma del autor.
-4. **Texto**, con subtítulos en negrita o con estilo de título.
-5. **Fotos** pegadas dentro del Word. Debajo de cada una, el **epígrafe** y, si querés, en el renglón siguiente el **crédito**, empezando con `Foto:`.
-6. Al final, opcional: un renglón **Fuentes consultadas** y debajo la lista.
+4. **Foto principal**, seguida de su **epígrafe** y, en el renglón siguiente, el **crédito** empezando con `Foto:`.
+5. **Apartado `EN 30 SEGUNDOS`** (obligatorio, inmediatamente después de la foto principal y su crédito): encabezado `EN 30 SEGUNDOS` seguido de 3 viñetas breves (o un párrafo conciso) con lo más importante de la noticia. En el sitio se muestra en un recuadro con fondo gris claro antes del primer párrafo.
+6. **Texto**, con subtítulos en negrita o con estilo de título, y una segunda foto en el medio del cuerpo con su epígrafe y crédito `Foto:`.
+7. Al final, opcional: un renglón **Fuentes consultadas** y debajo la lista.
 
-## Notas en texto (para Grok u otro asistente)
+## Notas en texto (`.md`, para la redacción y asistentes)
 
-También se puede subir la nota como archivo de texto `.md` en `entrada/`, con la misma estructura que el Word:
+También se puede subir la nota como archivo de texto `.md` en `entrada/`, con la misma estructura:
 
-```
+```markdown
 **PAÍS · SECCIÓN**
 
 **Título**
 
 Bajada.
 
-Párrafo...
+![](ENLACE_DIRECTO_A_LA_FOTO_1.jpg)
+
+Epígrafe de la foto principal.
+
+Foto: crédito de la foto principal.
+
+## EN 30 SEGUNDOS
+
+- Punto clave 1 con lo más importante de la noticia.
+- Punto clave 2 con el dato o decisión central.
+- Punto clave 3 con el impacto o lo que sigue.
+
+Primer párrafo del cuerpo...
 
 **Subtítulo**
 
 Párrafo...
 
-![](ENLACE_DIRECTO_A_LA_FOTO.jpg)
+![](ENLACE_DIRECTO_A_LA_FOTO_2.jpg)
 
-Epígrafe de la foto.
+Epígrafe de la segunda foto.
 
-Foto: crédito (opcional).
+Foto: crédito de la segunda foto.
 
 **Fuentes consultadas**
 
@@ -52,10 +65,16 @@ Foto: crédito (opcional).
 - Fuente 2
 ```
 
+Notas sobre `## EN 30 SEGUNDOS`:
+- Debe ir **justo después de la foto principal** (y su epígrafe + línea `Foto:`) y antes del primer párrafo.
+- Se acepta encabezado `## EN 30 SEGUNDOS` o `**EN 30 SEGUNDOS**` (sin distinción de mayúsculas/minúsculas).
+- Preferir **3 viñetas con `- `** (también se admite `* ` o un párrafo breve si no hay viñetas).
+- `procesar.py` extrae el bloque al campo `en_30_segundos` de `propias.json` y no lo duplica dentro del cuerpo. Las notas anteriores sin ese bloque siguen funcionando igual.
+
 Las fotos se descargan solas desde el enlace.
 
 ## Archivos
 
 - `propias.json`: las notas publicadas (lo lee el sitio). No hace falta tocarlo.
 - `img/`: las fotos de las notas.
-- `procesar.py`: el programa que convierte los Word.
+- `procesar.py`: el programa que convierte los `.docx` y `.md`.

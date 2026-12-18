@@ -92,11 +92,47 @@ def procesar(docx, previas):
     if i < len(bloques) and re.match(r'(por|escribe|firma)\s*:?\s+\S', limpiar(bloques[i]), re.I) and len(limpiar(bloques[i])) < 80:
         autor = re.sub(r'^(por|escribe|firma)\s*:?\s+', '', limpiar(bloques[i]), flags=re.I); i += 1
 
-    fotos, partes, fuentes = [], [], []
+    fotos, partes, fuentes, en_30 = [], [], [], []
     en_fuentes = False
     while i < len(bloques):
         b = bloques[i]; i += 1
         t = limpiar(re.sub(r'^#+\s*', '', b))
+        if not en_fuentes and not en_30 and re.fullmatch(r'en\s+30\s+segundos\s*:?', sin_tildes(t).lower()):
+            while i < len(bloques):
+                sig = bloques[i]
+                if re.fullmatch(r'[-*_]{3,}', sig.strip()):
+                    i += 1
+                    break
+                if imagen(sig) or sig.startswith('#'):
+                    break
+                st = limpiar(re.sub(r'^#+\s*', '', sig))
+                if re.fullmatch(r'(fuentes( consultadas)?|fuentes y referencias)\s*:?', sin_tildes(st).lower()):
+                    break
+                lineas_sig = [l for l in sig.split('\n') if l.strip()]
+                es_lista = bool(lineas_sig) and bool(re.match(r'^\s*([•\-*]|\d+[.)])\s+', lineas_sig[0]))
+                if es_lista:
+                    for linea in lineas_sig:
+                        if re.match(r'^\s*([•\-*]|\d+[.)])\s+', linea):
+                            item = limpiar(re.sub(r'^\s*([•\-*]|\d+[.)])\s+', '', linea))
+                            if item:
+                                en_30.append(item)
+                        elif en_30:
+                            cont = limpiar(linea)
+                            if cont:
+                                en_30[-1] = en_30[-1] + ' ' + cont
+                    i += 1
+                elif not en_30:
+                    if es_negrita(sig) and len(st) < 90:
+                        break
+                    if st:
+                        en_30.append(st)
+                    i += 1
+                    if i < len(bloques) and re.fullmatch(r'[-*_]{3,}', bloques[i].strip()):
+                        i += 1
+                    break
+                else:
+                    break
+            continue
         if re.fullmatch(r'(fuentes( consultadas)?|fuentes y referencias)\s*:?', sin_tildes(t).lower()):
             en_fuentes = True; continue
         if en_fuentes:
@@ -141,8 +177,11 @@ def procesar(docx, previas):
 
     previa = next((n for n in previas if n['id'] == nid), None)
     hoy = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=3)).strftime('%Y-%m-%d')
-    return {'id': nid, 'p': pais, 'f': previa['f'] if previa else hoy, 'seccion': seccion(pais, volanta),
+    nota = {'id': nid, 'p': pais, 'f': previa['f'] if previa else hoy, 'seccion': seccion(pais, volanta),
             'titulo': titulo, 'bajada': bajada, 'autor': autor, 'fotos': fotos, 'texto': '\n\n'.join(partes), 'fuentes': fuentes}
+    if en_30:
+        nota['en_30_segundos'] = en_30
+    return nota
 
 
 def main():
