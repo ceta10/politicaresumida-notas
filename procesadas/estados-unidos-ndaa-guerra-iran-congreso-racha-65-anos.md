@@ -10,6 +10,12 @@ Mike Johnson, presidente de la Cámara de Representantes, tras jurar en el cargo
 
 Foto: Oficina del congresista Mike Johnson (dominio público).
 
+## EN 30 SEGUNDOS
+
+- La Cámara de Representantes rechazó por 205 votos a 216, el miércoles 16 de diciembre, la ley anual de Defensa (NDAA), en su tercer intento en una semana.
+- Desde 1961 el Congreso aprueba esa ley todos los años, y la racha de 65 años quedó al borde de cortarse antes del receso de fin de año.
+- Los demócratas exigen límites a la guerra con Irán, 15 republicanos votaron en contra y Trump amenaza con vetar cualquier restricción.
+
 Desde 1961, el Congreso de Estados Unidos aprueba todos los años la **Ley de Autorización de Defensa Nacional** (NDAA, por su sigla en inglés). Son 65 años seguidos, una de las pocas tradiciones bipartidistas que sobrevivieron a la polarización. Esta semana, esa racha quedó al borde de cortarse.
 
 El martes 15 de diciembre, la Cámara de Representantes rechazó por **212 votos contra 216** la regla procesal que habilitaba el debate del proyecto, de unos 1,15 billones de dólares (millones de millones). Fue el segundo fracaso en menos de una semana. En la noche del miércoles 16, los líderes republicanos hicieron un tercer intento por una vía rápida que exigía **dos tercios de los votos**. El proyecto no consiguió ni siquiera la mayoría simple: fue rechazado por **205 votos contra 216**. Votaron a favor 200 republicanos, 4 demócratas y el independiente Kevin Kiley, de California; en contra, 210 demócratas y 15 republicanos.

@@ -10,6 +10,12 @@ Santiago Abascal, presidente de Vox, durante un debate electoral en noviembre de
 
 Foto: Vox España / Wikimedia Commons (CC0)
 
+## EN 30 SEGUNDOS
+
+- Agentes de la UDEF acudieron el jueves 17 de diciembre, por encargo de la Fiscalía Europea, a la sede de Vox en Madrid para requerir documentación; no fue un registro.
+- La Fiscalía Europea investiga hechos que «podrían ser eventualmente constitutivos» de fraude contra el presupuesto de la UE, malversación y falsedad documental, y pidió levantar la inmunidad del eurodiputado Jorge Buxadé.
+- Según fuentes citadas por EFE, RTVE y la Cadena SER, la Policía pidió los contratos de dos asesores de la delegación de Vox en Bruselas y de una persona de comunicación; Vox ofreció «máxima disposición».
+
 **Qué ocurrió en la calle Bambú**
 
 Agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional acudieron a primera hora de este jueves 17 de diciembre a la sede central de Vox, en la calle Bambú de Madrid, por encargo de la Fiscalía Europea. Vox, presidido por Santiago Abascal, es calificado de extrema derecha por la mayoría de los medios y de los politólogos; el partido rechaza esa etiqueta.

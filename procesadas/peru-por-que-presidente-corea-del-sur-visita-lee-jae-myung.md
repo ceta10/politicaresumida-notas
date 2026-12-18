@@ -10,6 +10,12 @@ El presidente surcoreano Lee Jae-myung y la presidenta Keiko Fujimori saludan de
 
 Foto: Presidencia del Perú.
 
+## EN 30 SEGUNDOS
+
+- La presidenta Keiko Fujimori recibió el jueves 17 de diciembre en Palacio de Gobierno al presidente de Corea del Sur, Lee Jae-myung, en la primera cumbre entre ambos.
+- Acordaron una asociación de mediano y largo plazo en defensa y construcción naval que incluye submarinos de nueva generación, tanques K2, blindados K808 y los cazas livianos FA-50; el contrato de los submarinos podría pasar a 2027.
+- Seúl busca asegurarse minerales como cobre y zinc para su industria, y Perú, inversiones, tecnología y submarinos para su Marina.
+
 La presidenta del Perú, Keiko Fujimori, recibió este jueves 17 de diciembre en Palacio de Gobierno al presidente de Corea del Sur, Lee Jae-myung, en la primera cumbre entre ambos. Fujimori lidera Fuerza Popular, partido de derecha conservadora; Lee pertenece al Partido Democrático de Corea, la principal fuerza de centroizquierda liberal de su país.
 
 Es la primera visita oficial de un jefe de Estado de la región Asia-Pacífico desde que Fujimori asumió el 28 de julio, según destacaron el diario El Comercio y la agencia surcoreana Yonhap. Lee llegó a Lima el miércoles 16 desde Miami, donde participó en la cumbre del G20, el grupo de las veinte mayores economías del mundo.

@@ -10,6 +10,12 @@ Donald Trump, en su retrato oficial como presidente de Estados Unidos, en 2025.
 
 Foto: Daniel Torok / Casa Blanca (dominio público).
 
+## EN 30 SEGUNDOS
+
+- El Congreso anuló el veto de Trump a la Ley de Transparencia de los Archivos de Epstein II: el Senado votó 98 a 1 el jueves 17 de diciembre, horas después de que la Cámara lo hiciera por 415 a 5.
+- Es la primera vez en su segundo mandato que el Congreso le impone una ley al presidente contra su voluntad; el único voto en contra en el Senado fue el del republicano Tommy Tuberville.
+- La ley permite a las sobrevivientes, a los fiscales estatales y al Congreso demandar al Departamento de Justicia si retiene documentos, pero el fiscal general Todd Blanche anticipó que peleará algunas partes en los tribunales.
+
 La Ley de Transparencia de los Archivos de Epstein II ya es ley. El jueves 17 de diciembre, a las 14.01 de Washington, el Senado votó 98 a 1 para anular el veto que el presidente Donald Trump había firmado la noche anterior. Solo un senador, el republicano de Alabama Tommy Tuberville, votó en contra, y el demócrata de Connecticut Chris Murphy no votó, según el registro de la oficina de prensa del Senado.
 
 Horas antes, a las 10.46, la Cámara de Representantes había anulado el veto por 415 votos a 5. Los cinco votos en contra fueron de republicanos.

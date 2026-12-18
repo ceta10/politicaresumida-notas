@@ -10,6 +10,12 @@ Pedro Rosemblat en el estudio de Gelatina, donde propuso la entrevista mano a ma
 
 Foto: Captura de video / Gelatina (@somosgelatina)
 
+## EN 30 SEGUNDOS
+
+- El presidente Javier Milei invitó el jueves 17 de diciembre al conductor de Gelatina, Pedro Rosemblat, a una entrevista mano a mano y en vivo en la Casa Rosada.
+- La invitación llegó un día después de que Rosemblat le propusiera cambiar los cruces por videos hechos con inteligencia artificial por una charla periodística; el conductor celebró la invitación al aire.
+- La entrevista se coordinará cuando Milei vuelva de su gira por Estados Unidos, que incluyó la cumbre del G20; todavía no hay fecha confirmada.
+
 El presidente argentino, Javier Milei, invitó este jueves 17 de diciembre al conductor y creador del canal de streaming Gelatina, Pedro Rosemblat, a hacerle una entrevista mano a mano y en vivo en la Casa Rosada. La invitación llegó un día después de que Rosemblat le propusiera, en su programa, cambiar los cruces en video por una charla periodística.
 
 «Pedro, te espero para una nota mano a mano en Casa Rosada en vivo. Ahora mismo, mi equipo te llamará para que coordinemos a mi regreso de EEUU. Saludos, JM», escribió Milei a las 14:01 (hora argentina) en su cuenta de X, donde citó el video publicado el miércoles por la cuenta de Gelatina y mencionó a ese medio.

@@ -10,6 +10,12 @@ Felipe de la Mata Pizaña, magistrado de la Sala Superior del Tribunal Electoral
 
 Foto: Pablo A. Anduaga (CC BY-SA 4.0).
 
+## EN 30 SEGUNDOS
+
+- El Tribunal Electoral de México confirmó el miércoles 16 de diciembre, por cuatro votos contra uno, las reglas para repartir las 200 bancas plurinominales de la Cámara de Diputados en 2027.
+- El límite a la sobrerrepresentación, de ocho puntos sobre el porcentaje de votos, se medirá partido por partido y no por alianza.
+- La oposición, que presentó recursos rechazados, sostiene que así Morena y sus aliados pueden volver a lograr una mayoría capaz de reformar la Constitución; la decisión es definitiva.
+
 La Sala Superior del Tribunal Electoral del Poder Judicial de la Federación, la máxima autoridad judicial en materia de elecciones en México, confirmó este miércoles 16 de diciembre las reglas con las que se repartirán las 200 bancas de representación proporcional de la Cámara de Diputados en las elecciones del 6 de junio de 2027.
 
 La votación fue de cuatro a uno. El tribunal rechazó los recursos del Partido Acción Nacional (PAN), el Partido Revolucionario Institucional (PRI), Movimiento Ciudadano y el partido Somos México, según informaron Expansión, El Universal y Político MX. También desechó impugnaciones de ciudadanos y asociaciones civiles.

@@ -10,6 +10,12 @@ El presidente de Paraguay, Pedro Alliana, impulsa la prórroga por un año del a
 
 Foto: Sistema de Información Legislativa de Paraguay (CC BY 4.0).
 
+## EN 30 SEGUNDOS
+
+- El Gobierno de Pedro Alliana propuso por escrito a Brasil prorrogar durante todo 2027 la tarifa vigente de Itaipú, de 19,28 dólares por kilovatio-mes, antes de que el acuerdo de 2024 venza el 31 de diciembre.
+- Paraguay sostiene que mantener ese valor aseguraría «un poco más de 500 millones de dólares» para gastos sociales en su presupuesto 2027.
+- Brasil presiona para bajar la tarifa a costos operativos: la ANEEL aprobó de forma provisoria una reducción del 27,7 % en la tarifa que pagan las distribuidoras brasileñas desde enero de 2027.
+
 El Gobierno de Paraguay envió este jueves 17 de diciembre una propuesta formal por escrito a Brasil para prorrogar durante todo 2027 el acuerdo tarifario vigente de la represa hidroeléctrica Itaipú Binacional. El pedido, anunciado en conferencia de prensa en Mburuvicha Róga, la residencia presidencial en Asunción, busca sostener la tarifa oficial en 19,28 dólares por kilovatio-mes y evitar que el entendimiento firmado en abril de 2024 caduque sin reemplazo el próximo 31 de diciembre.
 
 La iniciativa del presidente Pedro Alliana —dirigente del Partido Colorado, oficialmente Asociación Nacional Republicana (ANR), de derecha conservadora— fue transmitida el miércoles 16 en Brasilia por la delegación paraguaya y formalizada por nota este jueves, según informaron el diario ABC Color, La Nación y la estatal Agencia IP. El ministro de Industria y Comercio y jefe del equipo negociador paraguayo, Marco Riquelme (integrante de perfil empresarial del gabinete de Alliana), explicó que la propuesta consiste en una adenda que mantenga sin cambios las cuatro piezas del pacto de 2024: la tarifa de 19,28 dólares, la postergación del paso a una tarifa limitada a costos operativos, las reglas de contratación de potencia de la estatal Administración Nacional de Electricidad (ANDE) y la autorización para que Paraguay venda energía excedente en el mercado libre brasileño.

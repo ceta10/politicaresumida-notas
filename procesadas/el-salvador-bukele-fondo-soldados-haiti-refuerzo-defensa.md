@@ -10,6 +10,12 @@ El presidente de El Salvador, Nayib Bukele, durante un acto oficial en el Palaci
 
 Foto: Casa Presidencial de El Salvador (CC0).
 
+## EN 30 SEGUNDOS
+
+- El presidente Nayib Bukele anunció un fondo de un millón de dólares para las familias de los tres soldados salvadoreños que murieron el martes 15 de diciembre en un enfrentamiento con pandilleros en Haití.
+- Cada familia recibirá de inmediato 200.000 dólares y los 400.000 restantes se destinarán a un ingreso mensual; Bukele garantizó que los soldados desplegados podrán volver de forma voluntaria.
+- El Salvador acumula seis bajas militares en Haití en menos de cuatro semanas, y la Asamblea Legislativa aprobó 11,9 millones de dólares extra para Defensa en medio de reclamos de la oposición.
+
 El presidente de El Salvador, Nayib Bukele, líder del partido oficialista de derecha populista Nuevas Ideas, anunció este jueves 17 de diciembre un fondo de un millón de dólares para las familias de los tres soldados salvadoreños que murieron el martes 15 en un enfrentamiento con pandilleros en Haití. En la misma jornada, la Asamblea Legislativa aprobó un refuerzo presupuestario de 11,9 millones de dólares para el Ministerio de la Defensa Nacional, lo que desató un fuerte cruce con la oposición por el costo humano y financiero del despliegue militar en el país caribeño.
 
 En una carta divulgada por Casa Presidencial, Bukele identificó a los caídos como el subsargento Fernando José Cruz Linares y los soldados Yoni Alfredo García García y Julio César Ordóñez Rivas. El mandatario informó que otros dos militares sufrieron heridas leves durante la incursión, que ya están fuera de peligro y que regresaron a territorio salvadoreño.

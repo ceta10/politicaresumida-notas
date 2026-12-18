@@ -10,6 +10,12 @@ Ursula von der Leyen, Volodímir Zelenski y António Costa, este jueves en Bruse
 
 Foto: Xavier Lejeune / Comisión Europea – Servicio Audiovisual (CC BY 4.0)
 
+## EN 30 SEGUNDOS
+
+- Los embajadores de los 27 países de la UE acordaron el jueves 17 de diciembre abrir los dos últimos grupos de capítulos de negociación de adhesión con Ucrania y Moldavia.
+- El acuerdo fue posible después de que Hungría y Eslovaquia retiraran sus vetos, y la apertura formal está prevista para el viernes 18 en una conferencia intergubernamental en Bruselas.
+- La decisión ejecutó lo pactado por los líderes europeos en la cumbre del miércoles 16, que pedía abrir los grupos pendientes antes de fin de año.
+
 **Qué se decidió**
 
 Los representantes permanentes de los Estados miembros ante la Unión Europea (UE) acordaron en la mañana del jueves 17 de diciembre, en Bruselas, abrir los dos últimos grupos de capítulos de negociación con Ucrania y Moldavia. Lo anunció Thomas Byrne, secretario de Estado de Asuntos Europeos de Irlanda, del partido Fianna Fáil (centro, integrado en la familia liberal europea), que conduce los asuntos de ampliación porque Irlanda ejerce hasta el 31 de diciembre la presidencia rotatoria del Consejo de la UE.

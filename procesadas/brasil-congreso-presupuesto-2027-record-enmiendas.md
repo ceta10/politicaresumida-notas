@@ -10,6 +10,12 @@ El senador Eduardo Braga, relator general del presupuesto de 2027, durante una r
 
 Foto: Saulo Cruz / Agência Senado (CC BY-SA 4.0).
 
+## EN 30 SEGUNDOS
+
+- El Congreso Nacional de Brasil aprobó la noche del jueves 17 de diciembre el presupuesto 2027 y la Ley de Directrices Presupuestarias, que van a sanción del presidente Lula.
+- El presupuesto prevé gastos totales por 7,5 billones de reales y la Ley de Directrices fija una meta de superávit primario de 73.200 millones de reales, el 0,5 % del PIB.
+- El texto reserva 68.700 millones de reales para las enmiendas parlamentarias, un récord; el recorte del 10 % que ordena el ajuste fiscal quedará a cargo del Ejecutivo durante la ejecución.
+
 El Congreso Nacional de Brasil aprobó la noche del jueves 17 de diciembre, en sesión conjunta de diputados y senadores, la Ley de Presupuesto Anual de 2027 y la Ley de Directrices Presupuestarias, que fija las metas fiscales y las reglas para ejecutar ese presupuesto. Los dos proyectos fueron a sanción del presidente Luiz Inácio Lula da Silva, del Partido de los Trabajadores (PT), de izquierda, según la Agência Câmara, la Agência Senado, G1 y CNN Brasil.
 
 El presupuesto se aprobó por votación simbólica, es decir, sin registrar el voto de cada legislador, según Band y Rádio Itatiaia. El registro oficial del Congreso indica que se aprobó el texto sustitutivo del relator general, el senador Eduardo Braga, del Movimiento Democrático Brasileño (MDB), un partido de centro con larga tradición de alianzas con gobiernos de distinto signo. Ese mismo día, la Comisión Mixta de Presupuesto lo había aprobado con el voto en contra del diputado Marcel van Hattem, del partido liberal Novo.

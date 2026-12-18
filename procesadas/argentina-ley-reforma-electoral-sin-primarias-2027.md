@@ -9,6 +9,12 @@
 Javier Milei, entre la vicepresidenta Victoria Villarruel y el presidente de Diputados, Martín Menem, en la apertura de sesiones del Congreso del 1 de marzo de 2024.
 Foto: Cámara de Diputados de la Nación (dominio público).
 
+## EN 30 SEGUNDOS
+
+- La Cámara de Diputados aprobó el miércoles 16 de diciembre la reforma electoral impulsada por el Gobierno de Javier Milei; como no le hizo cambios al texto del Senado, quedó convertida en ley.
+- En 2027, año de elección presidencial, no habrá primarias nacionales (PASO) y cada partido o alianza definirá a sus candidatos con sus propias reglas internas.
+- La ley incluye la Ficha Limpia: quien tenga una condena por delito doloso confirmada en segunda instancia no podrá ser candidato.
+
 La Cámara de Diputados aprobó este miércoles 16 de diciembre la reforma electoral que impulsó el Gobierno de Javier Milei, presidente de la Nación y líder de La Libertad Avanza (LLA), partido libertario de derecha. Como el proyecto ya tenía media sanción del Senado y Diputados no le hizo cambios, quedó convertido en ley, según Clarín, TN e Infobae. Solo falta su promulgación y publicación en el Boletín Oficial.
 
 El cambio más visible para los votantes es que en 2027, año de elección presidencial, no habrá primarias nacionales en agosto. Cada partido o alianza definirá a sus candidatos con sus propias reglas internas. La segunda novedad es la llamada Ficha Limpia: quien tenga una condena por delito doloso confirmada en segunda instancia no podrá ser candidato.

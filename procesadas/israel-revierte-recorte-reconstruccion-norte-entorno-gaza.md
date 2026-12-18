@@ -10,6 +10,12 @@ Gadi Eisenkot, a la derecha, junto a Doron Amir en una competencia de cibersegur
 
 Foto: CyTaka / Wikimedia Commons (CC BY-SA 4.0)
 
+## EN 30 SEGUNDOS
+
+- El gobierno del primer ministro Gadi Eisenkot anunció el miércoles 16 de diciembre que revertirá un recorte de 299 millones de séqueles a la reconstrucción del norte de Israel y de las localidades cercanas a Gaza.
+- Volverán 158 millones a la Dirección Tkumá, que reconstruye el entorno de Gaza, y 141 millones a la Dirección Tnufá, que reconstruye el norte.
+- El dinero saldrá de los fondos de coalición; el anuncio todavía debe convertirse en una decisión formal del gobierno, esperada para el lunes 21 de diciembre.
+
 **Qué se decidió**
 
 El gobierno de Gadi Eisenkot, primer ministro y líder de Yashar, partido que The Times of Israel describe como centrista y la BBC como de centroderecha, anunció el miércoles 16 de diciembre que dejará sin efecto un recorte de 299 millones de séqueles a los presupuestos de reconstrucción de las comunidades del norte de Israel y de las localidades cercanas a la Franja de Gaza, conocidas como el entorno de Gaza. La medida se acordó en una reunión entre Eisenkot, la ministra de Finanzas, Liran Avisar Ben-Horin, y la ministra de Asentamientos y de las direcciones de reconstrucción, Oshrat Gani Gonen. Las dos ministras pertenecen a Yashar; Avisar Ben-Horin llegó al partido desde B'Yachad, la lista del ex primer ministro Naftali Bennett.

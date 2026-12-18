@@ -10,6 +10,12 @@ El primer ministro iraquí, Ali al-Zaidi, preside una sesión del Consejo de Min
 
 Foto: Oficina de Prensa del primer ministro de Irak / Wikimedia Commons (CC BY 4.0)
 
+## EN 30 SEGUNDOS
+
+- Los combatientes de Kataeb Hezbolá, milicia chiita aliada de Irán, empezaron el jueves 17 de diciembre a retirarse de Yurf al-Sajar, al sur de Bagdad, que controlaban desde 2014.
+- La Policía Federal iraquí entró en el centro de la localidad y asumió su seguridad sin incidentes, según el Ministerio del Interior.
+- La retirada llega dos días después de que el primer ministro, Ali al-Zaidi, ordenara disolver tres brigadas vinculadas al grupo; el plazo para dejar la zona vence el viernes 18.
+
 Los combatientes de Kataeb Hezbolá, una de las milicias chiitas iraquíes más cercanas a Irán, empezaron el jueves 17 de diciembre a abandonar Yurf al-Sajar, la localidad de la provincia de Babil, unos 60 kilómetros al sur de Bagdad, que el grupo controlaba de hecho desde 2014. Ese mismo día, la Policía Federal iraquí entró en el centro de la localidad y asumió su seguridad, según su comandante, el teniente general Mohamed Qasem al-Fahd, citado por Shafaq News. El Ministerio del Interior dijo que la entrega se hizo sin incidentes.
 
 La retirada llega dos días después de que el primer ministro, Ali al-Zaidi, ordenara disolver tres brigadas vinculadas a Kataeb Hezbolá que forman parte de las Fuerzas de Movilización Popular, la coalición de milicias mayoritariamente chiitas creada en 2014 para combatir al grupo Estado Islámico y que hoy depende formalmente del Estado. El plazo para que el grupo deje la zona vence el viernes 18, según fuentes citadas por la agencia oficial iraquí INA.

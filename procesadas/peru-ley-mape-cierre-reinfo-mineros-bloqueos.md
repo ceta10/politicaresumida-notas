@@ -10,6 +10,12 @@ La presidenta Keiko Fujimori, de Fuerza Popular, en un acto oficial el 7 de octu
 
 Foto: Ministerio de la Producción del Perú (dominio público), vía Wikimedia Commons.
 
+## EN 30 SEGUNDOS
+
+- El Senado de Perú aprobó el sábado 12 de diciembre, con 40 votos a favor y 13 en contra, la Ley MAPE, que pone fin el 31 de diciembre de 2026 al Reinfo, el registro de mineros en trámite de formalización.
+- Los mineros que mantengan su inscripción vigente tendrán todo 2027 para adecuarse; el texto quedó en manos del Ejecutivo para su promulgación.
+- La votación llegó tras una semana de paro y bloqueos de carreteras; según Gestión e Infobae, dos pasajeros varados murieron durante las protestas.
+
 El sábado 12 de diciembre, el Senado de Perú aprobó con 40 votos a favor, 13 en contra y dos abstenciones la Ley de la Pequeña Minería y Minería Artesanal, conocida como Ley MAPE. La norma pone fin el 31 de diciembre de 2026 al Registro Integral de Formalización Minera (Reinfo) y abre una etapa de adecuación de un año, durante todo 2027, para los mineros que mantengan su inscripción vigente. Según el diario Perú21, el texto quedó en manos del Poder Ejecutivo para su promulgación.
 
 La medida es una prioridad del Gobierno de la presidenta Keiko Fujimori, de Fuerza Popular, un partido de derecha. La votación llegó al final de una semana de paro y bloqueos de carreteras convocados por mineros artesanales e informales contra el cierre del registro. Tras conocerse el resultado, los manifestantes liberaron la avenida Abancay, frente al Congreso en Lima, y los tramos bloqueados de la Panamericana Sur en Ica y Arequipa, según RPP, Infobae y Perú21. La principal confederación del sector, sin embargo, dijo que todavía no levantaba formalmente el paro.

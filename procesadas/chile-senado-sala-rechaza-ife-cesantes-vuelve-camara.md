@@ -10,6 +10,12 @@ El ministro de Hacienda, Jorge Quiroz, el día en que asumió el cargo, el 11 de
 
 Foto: Gobierno de Chile (CC BY 3.0 CL).
 
+## EN 30 SEGUNDOS
+
+- La Sala del Senado de Chile rechazó por 20 votos a 15 reponer los dos IFE para personas desempleadas que la Cámara de Diputados había sumado al proyecto de reajuste del sector público.
+- Fue un triunfo para el ministro de Hacienda, Jorge Quiroz, y el Gobierno de José Antonio Kast, pero el proyecto vuelve a la Cámara, donde los diputados pueden insistir.
+- En la misma sesión, el Senado aprobó en general el reajuste por 44 a 1, con un aumento de 4,6 % en dos tramos, aguinaldos y bonos.
+
 El Senado de Chile dejó fuera la noche del miércoles 16 de diciembre los dos Ingresos Familiares de Emergencia (IFE) para personas desempleadas que la Cámara de Diputados había incorporado el lunes al proyecto de reajuste de remuneraciones del sector público. La Sala rechazó reponerlos por 20 votos contra 15, después de que la presidenta del Senado, Paulina Núñez, de Renovación Nacional (RN, derecha liberal-conservadora), los declarara inadmisibles, según La Tercera, Pauta y Cooperativa.
 
 Fue un triunfo para el ministro de Hacienda, Jorge Quiroz, economista independiente que coordinó el programa económico del presidente José Antonio Kast, del Partido Republicano (derecha radical y conservadora). Pero no es el final: el proyecto vuelve ahora a la Cámara, donde dos días antes 15 diputados oficialistas habían votado con la oposición.

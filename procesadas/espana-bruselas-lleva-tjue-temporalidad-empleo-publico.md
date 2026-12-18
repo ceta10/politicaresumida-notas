@@ -10,6 +10,12 @@
 
 Foto: Ministerio de la Presidencia / La Moncloa.
 
+## EN 30 SEGUNDOS
+
+- La Comisión Europea decidió el miércoles 16 de diciembre llevar a España ante el Tribunal de Justicia de la UE por la situación de sus empleados públicos temporales; no es una sentencia ni una condena.
+- Bruselas considera que la ley española trata peor a los temporales que a los fijos y no sanciona eficazmente el encadenamiento abusivo de contratos temporales.
+- El mismo día, la Comisión decidió demandar a España por otros dos asuntos: las prórrogas de las autopistas AP-9 y AP-66 y la falta de transposición completa de la directiva DAC7.
+
 **Qué decidió la Comisión**
 
 La Comisión Europea, el órgano ejecutivo de la Unión Europea (UE) encargado de vigilar que los países cumplan las normas comunes, anunció este miércoles 16 de diciembre que decidió llevar a España ante el Tribunal de Justicia de la Unión Europea (TJUE), con sede en Luxemburgo. Lo hizo en su paquete mensual de decisiones sobre procedimientos de infracción, el mecanismo con el que Bruselas persigue los incumplimientos del derecho europeo. La decisión la recogieron RTVE, El País, elDiario.es, ABC y El Mundo.

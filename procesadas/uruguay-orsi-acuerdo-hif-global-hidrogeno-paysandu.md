@@ -10,6 +10,12 @@ El presidente de Uruguay, Yamandú Orsi, durante el Consejo de Ministros del 11 
 
 Foto: Presidencia de la República (CC BY 2.0).
 
+## EN 30 SEGUNDOS
+
+- El presidente Yamandú Orsi anunció el martes 15 de diciembre un acuerdo con HIF Global para avanzar en una planta de hidrógeno verde y combustibles sintéticos en Paysandú.
+- En una primera etapa, HIF construirá desde 2027 un parque eólico de 250 megavatios cuya energía comprará UTE, con unos 500 empleos durante su construcción.
+- La planta sigue sujeta a financiamiento, permisos ambientales y una decisión de inversión prevista para 2028.
+
 El presidente de Uruguay, Yamandú Orsi, del Frente Amplio (FA, la coalición de izquierda que gobierna desde el 1.º de marzo de 2025), anunció el martes 15 de diciembre un acuerdo con HIF Global, una empresa de combustibles sintéticos, para avanzar en la instalación de una planta de hidrógeno verde en Paysandú, en el litoral oeste del país. La firma se concretó ese día a las 16 horas en la Torre Ejecutiva, según El País. El anuncio cierra meses de negociación sobre un proyecto que empezó en el gobierno anterior, pero no significa que la planta esté asegurada: la empresa todavía debe conseguir financiamiento y permisos.
 
 **Qué se firmó**

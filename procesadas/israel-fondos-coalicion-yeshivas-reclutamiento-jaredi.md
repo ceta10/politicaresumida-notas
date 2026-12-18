@@ -10,6 +10,12 @@ Yitzhak Goldknopf (izquierda), líder de Agudat Israel, con el embajador de Esta
 
 Foto: Embajada de Estados Unidos en Jerusalén / Wikimedia Commons (CC BY 2.0)
 
+## EN 30 SEGUNDOS
+
+- Entre 2023 y 2025, Israel ejecutó 4.170 millones de séqueles para las yeshivot, pero en 2025 pagó un 36 % menos que en 2023, sobre todo por frenos judiciales y legales y por el recorte de guerra de 2024.
+- Los gobiernos siguieron asignando más de 1.000 millones de séqueles por año a las yeshivot, salvo el recorte de 2024, aunque el dinero prometido llegó solo en parte.
+- El reclutamiento de jóvenes jaredíes aumentó un 53 %, pero quedó por debajo de la meta del Ejército y en su mayoría llegó por otros canales, no por el cumplimiento de las órdenes de reclutamiento.
+
 Durante tres años, los gobiernos de Benjamin Netanyahu, líder del Likud, de derecha nacionalista, aprobaron cada año una partida especial para las yeshivot, las academias donde estudian a tiempo completo los jóvenes ultraortodoxos, o jaredíes, y los kolelim, donde lo hacen los casados. Esa plata sale de los llamados fondos de coalición: dinero que el gobierno reparte por fuera del presupuesto ordinario para cumplir los acuerdos con sus socios. Desde 2024, la Corte Suprema ordena reclutarlos.
 
 Política Resumida cruzó las decisiones de gobierno, los datos de ejecución presupuestaria del Ministerio de Finanzas y las cifras que el Ejército presentó ante la Knéset, el Parlamento, y ante la fiscal general. La conclusión es doble: el dinero prometido llegó solo en parte, sobre todo por frenos judiciales y legales y por el recorte de guerra de 2024, y el reclutamiento creció, pero por debajo de lo que pide el Ejército y en su mayoría sin órdenes de reclutamiento.

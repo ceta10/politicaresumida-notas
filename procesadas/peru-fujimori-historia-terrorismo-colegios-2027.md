@@ -10,6 +10,12 @@ La presidenta de Perú, Keiko Fujimori, en un acto público en octubre de 2026.
 
 Foto: Ministerio de la Producción del Perú (dominio público).
 
+## EN 30 SEGUNDOS
+
+- La presidenta Keiko Fujimori anunció que desde 2027 los escolares peruanos estudiarán la «historia de la subversión y el terrorismo» dentro del curso de Educación Cívica.
+- La medida figura en la norma técnica del año escolar 2027, aprobada por la Resolución Ministerial 751-2026 del Ministerio de Educación.
+- Exministros y defensores de derechos humanos temen que el relato oficial deje fuera los crímenes cometidos por el Estado durante el gobierno de Alberto Fujimori; el Ministerio aún debe definir contenidos y materiales.
+
 La presidenta de Perú, Keiko Fujimori, de Fuerza Popular, el partido de derecha fundado sobre el legado de su padre, el expresidente Alberto Fujimori, anunció el miércoles 16 de diciembre que desde 2027 los escolares estudiarán la «historia de la subversión y el terrorismo en el Perú» dentro del curso de Educación Cívica, que vuelve al plan de estudios.
 
 El anuncio se hizo en la presentación de la norma técnica que regula el próximo año escolar, en el colegio Juan Pablo II del distrito limeño de Chaclacayo, según la agencia estatal Andina, RPP y La República. La norma fue aprobada por la Resolución Ministerial 751-2026 del Ministerio de Educación, firmada el 15 de diciembre y publicada el 16 en el diario oficial El Peruano.
