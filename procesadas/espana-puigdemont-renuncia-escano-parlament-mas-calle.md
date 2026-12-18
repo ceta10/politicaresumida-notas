@@ -10,6 +10,12 @@ Carles Puigdemont, entonces presidente de la Generalitat, vota en el Parlament l
 
 Foto: Jordi Bedmar / Generalitat de Catalunya, vía Wikimedia Commons (licencia de reutilización con atribución).
 
+## EN 30 SEGUNDOS
+
+- Carles Puigdemont, expresidente de la Generalitat y líder de Junts, renunció a su escaño en el Parlament de Cataluña el mismo día en que volvía a un pleno desde 2017.
+- Justificó su salida afirmando que necesita «más calle que escaño» tras seis días desde su regreso de Bélgica; los diputados de Vox abandonaron el hemiciclo cuando tomó la palabra.
+- El presidente catalán, el socialista Salvador Illa, le dio la bienvenida al Parlament pero marcó que no comparte su planteamiento político.
+
 **Un regreso de pocas horas al hemiciclo**
 
 Carles Puigdemont, expresidente de la Generalitat —el Gobierno de Cataluña— y presidente de Junts, anunció este viernes 18 de diciembre que renuncia a su escaño en el Parlament, el Parlamento catalán. Lo hizo en su primera intervención en un pleno desde 2017, seis días después de volver de Bélgica. Junts, partido independentista, se sitúa habitualmente en el centroderecha, con un sector minoritario de izquierda, según La Vanguardia.

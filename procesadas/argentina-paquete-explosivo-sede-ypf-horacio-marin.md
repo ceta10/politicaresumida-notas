@@ -10,6 +10,12 @@ La Torre YPF, en el centro de la imagen, junto a otros edificios del barrio port
 
 Foto: Roberto Fiadone vía Wikimedia Commons (CC BY-SA 4.0).
 
+## EN 30 SEGUNDOS
+
+- La Policía de la Ciudad desactivó un paquete con explosivos enviado a la sede central de YPF en Puerto Madero y dirigido al presidente de la empresa, Horacio Marín; no hubo detonación ni heridos.
+- Según las pericias iniciales, la encomienda era una caja de madera envuelta en film con cables, un resorte y sustancias químicas explosivas con poder de detonación.
+- El juez federal Ariel Lijo dictó el secreto de sumario mientras los investigadores buscan identificar a un sospechoso registrado por las cámaras de seguridad.
+
 La Policía de la Ciudad de Buenos Aires desactivó un paquete con material explosivo que llegó a la sede central de YPF, en el barrio porteño de Puerto Madero, dirigido al presidente y director ejecutivo de la petrolera estatal, Horacio Marín. El hallazgo se produjo el jueves 17 de diciembre por la tarde y trascendió públicamente este viernes 18, cuando la compañía lo denunció en un comunicado. Desde entonces se conocieron nuevos detalles sobre el artefacto, la forma en que llegó y el avance de la investigación judicial.
 
 Según Clarín, el personal de seguridad del edificio, ubicado en la avenida Manuela Sáenz 494, detectó el paquete a las 15:13 durante el escaneo de rutina en el sector de recepción de facturas, mesa de entradas y paquetería. Al advertir una anomalía en las imágenes de rayos X, los agentes no lo tocaron, activaron el protocolo de emergencia y llamaron al 911. De acuerdo con TN, el lugar fue perimetrado y el edificio, evacuado de manera preventiva. El episodio ocurrió mientras en el hall central de la torre, con acceso por Macacha Güemes 515, se desarrollaba el brindis de fin de año de la empresa con directivos y periodistas, al que asistía el propio Marín, según La Nación e Infobae.

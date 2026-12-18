@@ -10,6 +10,12 @@ Martha Moyano, hoy senadora de Fuerza Popular, cuando era congresista e interven
 
 Foto: Congreso de la República del Perú (CC BY 2.0).
 
+## EN 30 SEGUNDOS
+
+- La presidenta de Perú, Keiko Fujimori, tomó juramento a la senadora fujimorista Martha Moyano como nueva ministra de Desarrollo e Inclusión Social.
+- Moyano reemplaza a Maritza Canales, quien renunció por motivos de salud, en el segundo cambio de Gabinete desde que Fujimori asumió el 28 de julio de 2026.
+- El relevo suma peso partidario de Fuerza Popular en una cartera clave que reparte los bonos de 200 y 500 soles ante el fenómeno de El Niño.
+
 La presidenta de Perú, Keiko Fujimori, tomó juramento la noche del jueves 17 de diciembre a la senadora Martha Lupe Moyano Delgado como nueva ministra de Desarrollo e Inclusión Social. La ceremonia se realizó en Palacio de Gobierno, con la presencia del presidente del Consejo de Ministros, Luis Galarreta, y del resto del Gabinete, según informaron la agencia estatal Andina y el Ministerio de Desarrollo e Inclusión Social (Midis).
 
 Fujimori, lideresa de Fuerza Popular, partido de derecha conservadora, gobierna desde el 28 de julio de 2026. Ganó la segunda vuelta presidencial por menos de 50.000 votos, con el 50,13 % frente al 49,86 % de Roberto Sánchez, de Juntos por el Perú, formación de izquierda, según la Oficina Nacional de Procesos Electorales (ONPE).

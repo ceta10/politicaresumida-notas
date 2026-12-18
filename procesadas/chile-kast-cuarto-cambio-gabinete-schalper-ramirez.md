@@ -10,6 +10,12 @@ Diego Schalper, diputado de Renovación Nacional y desde este viernes ministro d
 
 Foto: M.pizarro29 (CC BY-SA 4.0).
 
+## EN 30 SEGUNDOS
+
+- El presidente de Chile, José Antonio Kast, realizó su cuarto cambio de gabinete en nueve meses de gestión e incorporó a dos diputados de Chile Vamos.
+- Diego Schalper (RN) asumió en Trabajo en reemplazo de Tomás Rau, Guillermo Ramírez (UDI) pasó a Energía y Ximena Rincón dejó Energía para encabezar Economía.
+- El reordenamiento pone fin al doble cargo de Daniel Mas, que seguirá solo en Minería, en un contexto marcado por un desempleo del 10 %.
+
 El presidente de Chile, José Antonio Kast, concretó la mañana de este viernes 18 de diciembre su cuarto cambio de gabinete desde que asumió, el 11 de marzo de 2026. En el Palacio de La Moneda sumó a dos diputados de Chile Vamos, la coalición de la derecha tradicional, y reordenó el equipo económico.
 
 El diputado de Renovación Nacional (RN, derecha liberal-conservadora) Diego Schalper asumió como ministro del Trabajo y Previsión Social, en reemplazo de Tomás Rau. El diputado y presidente de la Unión Demócrata Independiente (UDI, derecha conservadora) Guillermo Ramírez llegó al Ministerio de Energía. La hasta ahora ministra de Energía, Ximena Rincón, de Demócratas (partido de centro), pasó a encabezar Economía.

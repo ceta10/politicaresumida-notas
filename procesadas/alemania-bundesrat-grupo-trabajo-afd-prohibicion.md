@@ -10,6 +10,12 @@ Ulrich Siegmund, de la AfD, durante un acto de campaña en Zeitz, en agosto de 2
 
 Foto: Dirk Bindmann / Wikimedia Commons (CC BY-SA 4.0)
 
+## EN 30 SEGUNDOS
+
+- Doce de los 16 estados federados votaron en el Bundesrat a favor de crear un grupo de trabajo conjunto con el Gobierno federal para evaluar medidas legales frente a la ultraderechista AfD.
+- El examen, «abierto en cuanto al resultado», analizará si hay bases para pedir la prohibición del partido, retirarle financiación pública o revisar el estatus de sus afiliados en el empleo estatal.
+- La decisión llega el mismo mes en que la AfD asumió el gobierno regional de Sajonia-Anhalt; la formación calificó la resolución como un «ataque».
+
 **Qué decidió la cámara de los estados**
 
 El Bundesrat, la cámara que representa a los gobiernos de los 16 estados federados de Alemania y participa en la aprobación de las leyes federales, aprobó este viernes 18 de diciembre crear un grupo de trabajo conjunto del Gobierno federal y los estados para examinar qué opciones legales existen frente a Alternativa para Alemania (AfD). Doce estados votaron a favor, según la televisión pública ARD y la radio pública bávara BR. En contra votaron Baviera, gobernada por la Unión Social Cristiana (CSU, centroderecha), y Sajonia-Anhalt, dirigido por la AfD. Sajonia y Hesse se abstuvieron.

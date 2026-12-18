@@ -10,6 +10,12 @@ El periodista Roy Katz entrevista a Shlomo Karhi, entonces ministro de Comunicac
 
 Foto: David Shay / Wikimedia Commons (CC BY-SA 4.0)
 
+## EN 30 SEGUNDOS
+
+- La Knéset derogó por 58 votos a 42 la ley de comunicaciones impulsada por el exministro Shlomo Karhi (Likud), tercera norma central del gobierno anterior que cae.
+- La derogación, presentada por la diputada Alex Rif (Yashar), se aprobó en la madrugada del jueves 17 de diciembre tras un debate prolongado por discursos de la oposición.
+- Sus críticos advertían que la ley afectaba la libertad de prensa; en la votación nominal, Shas votó en contra mientras legisladores de Judaísmo Unido de la Torá acompañaron la derogación.
+
 **La votación**
 
 La Knéset, el Parlamento israelí, aprobó en la madrugada del jueves 17 de diciembre, en segunda y tercera lectura, la derogación de la ley de comunicaciones, también llamada ley de radiodifusión, que había impulsado el exministro de Comunicaciones Shlomo Karhi, diputado del Likud, partido de derecha nacionalista. El resultado fue de 58 votos a favor y 42 en contra, según The Jerusalem Post, Ynet, Haaretz, Walla y el Canal 13.

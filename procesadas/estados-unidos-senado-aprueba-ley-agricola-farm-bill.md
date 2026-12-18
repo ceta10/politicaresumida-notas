@@ -10,6 +10,12 @@ La senadora Amy Klobuchar habla en la ceremonia de asunción de Donald Trump, en
 
 Foto: Rosa Pineda / Senado de Estados Unidos (dominio público).
 
+## EN 30 SEGUNDOS
+
+- El Senado de Estados Unidos aprobó por 88 votos a 9 la primera ley agrícola («farm bill») de cinco años desde 2018 y la envió al presidente Donald Trump para su firma.
+- La norma, ya avalada por la Cámara de Representantes (376–43) con amplio apoyo bipartidista, posterga dos años un recorte a los cupones de alimentos (SNAP) y habilita la venta todo el año de nafta con 15 % de etanol.
+- También eleva los límites de préstamos rurales, duplica fondos para exportaciones agrícolas y devuelve el programa Food for Peace al Departamento de Agricultura.
+
 El Senado de Estados Unidos aprobó este viernes 18 de diciembre, por 88 votos a 9, la Ley de Agricultura, Alimentación y Seguridad Nacional, conocida como «farm bill». Es la primera ley agrícola de cinco años que el Congreso logra aprobar desde 2018. La anterior venció en 2023 y desde entonces los programas del campo funcionaron con prórrogas.
 
 Los nueve votos en contra fueron todos de republicanos: Barrasso, Johnson, Kennedy, Lee, Lummis, Moody, Paul, Schmitt y Scott, según el registro de la oficina de prensa del Senado. La Cámara de Representantes ya la había aprobado el 11 de diciembre por 376 a 43, con el voto de todos los demócratas y de 168 republicanos, según el registro oficial de esa cámara. Ahora el texto pasa al presidente Donald Trump, del Partido Republicano (conservador), para su firma.
