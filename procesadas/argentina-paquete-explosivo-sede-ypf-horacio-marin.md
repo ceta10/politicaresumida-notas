@@ -1,8 +1,8 @@
 **ARGENTINA · SEGURIDAD**
 
-**Desactivaron un paquete con explosivos en la sede central de YPF dirigido a su presidente, Horacio Marín**
+**El paquete explosivo enviado a Marín en YPF tenía poder de detonación y la Justicia busca a un sospechoso**
 
-**El personal de seguridad de la petrolera estatal detectó la encomienda sospechosa en el escáner de correspondencia de la torre de Puerto Madero el jueves por la tarde. El escuadrón antibombas de la Policía de la Ciudad confirmó que contenía explosivos y lo neutralizó sin heridos. Investiga el juez federal Ariel Lijo.**
+**La encomienda llegó el jueves por la tarde a la torre de Puerto Madero dentro de una caja de madera envuelta en film transparente. Según las pericias iniciales, contenía cables, un resorte y sustancias químicas explosivas. Los investigadores buscan identificar a un hombre registrado por las cámaras de seguridad y el juez federal Ariel Lijo dictó el secreto de sumario.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-paquete-explosivo-sede-ypf-horacio-marin/01.jpg)
 
@@ -10,17 +10,19 @@ La Torre YPF, en el centro de la imagen, junto a otros edificios del barrio port
 
 Foto: Roberto Fiadone vía Wikimedia Commons (CC BY-SA 4.0).
 
-La Policía de la Ciudad de Buenos Aires desactivó un paquete con material explosivo enviado a la sede central de YPF, en el barrio porteño de Puerto Madero, y dirigido al presidente y director ejecutivo de la petrolera estatal, Horacio Marín. El hallazgo se produjo el jueves 17 de diciembre por la tarde durante un control rutinario de correspondencia y trascendió públicamente este viernes 18, tras un comunicado oficial de la compañía.
+La Policía de la Ciudad de Buenos Aires desactivó un paquete con material explosivo que llegó a la sede central de YPF, en el barrio porteño de Puerto Madero, dirigido al presidente y director ejecutivo de la petrolera estatal, Horacio Marín. El hallazgo se produjo el jueves 17 de diciembre por la tarde y trascendió públicamente este viernes 18, cuando la compañía lo denunció en un comunicado. Desde entonces se conocieron nuevos detalles sobre el artefacto, la forma en que llegó y el avance de la investigación judicial.
 
-Según informaron Clarín y TN, la encomienda ingresó alrededor de las 15 en la Torre YPF, el edificio corporativo ubicado en Puerto Madero con acceso principal sobre la calle Macacha Güemes 515 y sector de recepción sobre la avenida Manuela Sáenz 494. Al pasar el paquete —de dimensiones pequeñas— por el escáner de seguridad, el personal detectó componentes inusuales en su interior, evitó manipularlo y activó de inmediato el protocolo de emergencia.
+Según Clarín, el personal de seguridad del edificio, ubicado en la avenida Manuela Sáenz 494, detectó el paquete a las 15:13 durante el escaneo de rutina en el sector de recepción de facturas, mesa de entradas y paquetería. Al advertir una anomalía en las imágenes de rayos X, los agentes no lo tocaron, activaron el protocolo de emergencia y llamaron al 911. De acuerdo con TN, el lugar fue perimetrado y el edificio, evacuado de manera preventiva. El episodio ocurrió mientras en el hall central de la torre, con acceso por Macacha Güemes 515, se desarrollaba el brindis de fin de año de la empresa con directivos y periodistas, al que asistía el propio Marín, según La Nación e Infobae.
 
-Los agentes de seguridad privada avisaron al gerente de Operaciones de Seguridad Corporativa, resguardaron el bulto en una caja especial, perimetraron el sector y llamaron al 911. De acuerdo con TN, el edificio fue evacuado de manera preventiva mientras llegaban las fuerzas policiales. El episodio coincidió con la jornada en que la petrolera realizaba en su sede el encuentro y brindis anual de fin de año con directivos y periodistas.
+**Una caja de madera con poder de detonación**
 
-**Confirmación de explosivos y denuncia de YPF**
+Las imágenes del paquete y de su contenido, difundidas por la Policía de la Ciudad, muestran una caja de madera pequeña recubierta con varias capas de film transparente y una etiqueta a nombre de Marín, con referencia a la Torre YPF y a la avenida Macacha Güemes, según Infobae, La Gaceta y Crónica. Una vez abierta, la caja dejó ver los componentes del artefacto.
 
-Efectivos del escuadrón antibombas y de la Brigada de Antiterrorismo de la Policía de la Ciudad inspeccionaron la encomienda, confirmaron que contenía material explosivo real y procedieron a retirarlo y neutralizarlo sin que se registraran detonaciones ni personas heridas. Tras la remoción, los especialistas revisaron las instalaciones para descartar otras amenazas.
+Según las pericias iniciales citadas por Infobae y Forbes Argentina, el envío incluía cables, un resorte y sustancias químicas explosivas. Los especialistas del Departamento Escuadrón Antibombas determinaron que el artefacto tenía poder de detonación y lo neutralizaron antes de retirarlo para completar los peritajes, según Infobae, La Voz y La Gaceta. Fuentes policiales citadas por La Nación señalaron que se trataba de un artefacto explosivo improvisado, de fabricación casera. No hubo detonación ni heridos.
 
-En un comunicado difundido este viernes 18 de diciembre, YPF denunció el hecho como un atentado contra un activo clave de la economía nacional. «YPF sufrió un ataque que buscaba poner en riesgo la infraestructura crítica y estratégica del país», afirmó la compañía, que confirmó que sus operaciones no se vieron afectadas. Además, agradeció la rápida respuesta de las fuerzas de seguridad y de las autoridades judiciales, y remarcó que «está colaborando activamente aportando toda la información que dispone».
+**Cómo llegó el paquete**
+
+Infobae, La Gaceta, La Voz y Crónica informaron que la encomienda ingresó a través del servicio de Correo Argentino. La Nación, en cambio, publicó que las primeras líneas de investigación apuntan a un sospechoso que llegó a las inmediaciones del edificio en una camioneta blanca y que se habría hecho pasar por un empleado del correo.
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-paquete-explosivo-sede-ypf-horacio-marin/02.jpg)
 
@@ -28,14 +30,16 @@ El juez federal Ariel Lijo, titular del Juzgado Federal N.º 4, durante una audi
 
 Foto: Senado de la Nación Argentina (dominio público).
 
-**Causa federal y un antecedente reciente**
+**La búsqueda de un sospechoso y el secreto de sumario**
 
-La Justicia federal intervino de oficio y abrió una causa caratulada por intimidación pública para determinar el origen del paquete, reconstruir el circuito de entrega e identificar a los responsables. El expediente quedó radicado en el Juzgado Federal N.º 4 de la Capital Federal, a cargo del juez Ariel Lijo, según consignaron TN y Perfil. Hasta la mañana de este viernes, las autoridades no habían informado sobre detenidos ni sospechosos identificados.
+La causa, caratulada por intimidación pública, quedó a cargo del juez federal Ariel Lijo, titular del Juzgado Federal N.º 4, con intervención de la Secretaría N.º 7, a cargo de Diego Arce, según Infobae, La Gaceta y Crónica. La Nación informó además que el Ministerio Público está representado por el fiscal Gerardo Pollicita. Según Infobae y Forbes Argentina, Lijo dictó el secreto de sumario, dispuso la intervención de la División Antiterrorismo y ordenó tomar declaración a los testigos y relevar las cámaras de seguridad para reconstruir el recorrido del paquete.
 
-Fuentes del área de Seguridad citadas por Clarín señalaron que el artefacto desactivado en la torre de Puerto Madero presentaba características similares al paquete bomba que explotó el 5 de septiembre de 2024 en la sede de la Sociedad Rural Argentina (SRA). Aquel envío, dirigido al titular de la entidad agropecuaria, Nicolás Pino, detonó en la recepción de sus oficinas y provocó cuatro heridos.
+Los investigadores buscan identificar a un hombre de tez trigueña, cabello corto y contextura delgada que, según los registros de las cámaras, vestía remera blanca, bermuda azul y zapatillas Adidas negras con detalles blancos, y que se habría movilizado en una camioneta Peugeot Partner blanca tipo furgón, de acuerdo con Infobae, La Nación y Forbes Argentina. Hasta el mediodía no había trascendido su identidad ni se había establecido públicamente cuál fue su participación concreta en el envío, por lo que rige la presunción de inocencia. Una fuente de la investigación dijo a La Nación que la pesquisa «está muy encaminada y podría haber novedades en las próximas horas».
 
-**El peso estratégico de la petrolera**
+Fuentes del área de Seguridad citadas por Clarín señalaron que el artefacto tenía características similares al paquete bomba que explotó el 5 de septiembre de 2024 en la sede de la Sociedad Rural Argentina (SRA), dirigido a su titular, Nicolás Pino, y que dejó cuatro heridos.
 
-YPF, fundada en 1922 y controlada en un 51 % por el Estado nacional desde 2012, es la mayor empresa energética de la Argentina. Concentra una porción decisiva de la producción local de petróleo y gas, la refinación y la comercialización de combustibles, y encabeza los proyectos de desarrollo de hidrocarburos no convencionales en la formación de Vaca Muerta y de ampliación de la capacidad exportadora energética.
+**La preocupación en el Gobierno**
 
-Marín, ingeniero químico con extensa trayectoria en el sector privado petrolero, asumió la presidencia y dirección ejecutiva de la compañía en diciembre de 2023, al inicio de la gestión del presidente Javier Milei, líder de La Libertad Avanza, fuerza política de orientación libertaria. Desde su llegada, la conducción de YPF colocó en el centro de su estrategia el impulso a las exportaciones de petróleo y gas natural licuado como fuente de divisas para la economía argentina.
+«Estamos preocupados», dijo a Infobae una fuente de la Casa Rosada cercana al presidente Javier Milei, de La Libertad Avanza, fuerza de orientación libertaria. Según ese medio, en el Gobierno prevén reforzar la coordinación entre la Secretaría de Inteligencia del Estado (SIDE), el Ministerio de Seguridad Nacional e YPF para proteger los activos energéticos estratégicos, tras amenazas previas contra la Refinería de La Plata, y los voceros oficiales indicaron que todavía no se definieron nuevas medidas, aunque no descartan adoptarlas más adelante.
+
+En su comunicado, YPF sostuvo: «YPF sufrió un ataque que buscaba poner en riesgo la infraestructura crítica y estratégica del país», y aseguró que colabora con la Justicia aportando toda la información de que dispone.
