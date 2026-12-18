@@ -1,6 +1,6 @@
 **ARGENTINA · SEGURIDAD**
 
-**El paquete explosivo enviado a Horacio Marín en YPF tenía poder de detonación y la Justicia busca a un sospechoso**
+**El paquete explosivo enviado a Marín en YPF tenía poder de detonación y la Justicia busca a un sospechoso**
 
 **La encomienda llegó el jueves por la tarde a la torre de Puerto Madero dentro de una caja de madera envuelta en film transparente. Según las pericias iniciales, contenía cables, un resorte y sustancias químicas explosivas. Los investigadores buscan identificar a un hombre registrado por las cámaras de seguridad y el juez federal Ariel Lijo dictó el secreto de sumario.**
 
@@ -22,7 +22,7 @@ Según las pericias iniciales citadas por Infobae y Forbes Argentina, el envío 
 
 **Cómo llegó el paquete**
 
-Infobae, La Gaceta, La Voz y Crónica informaron que la encomienda ingresó a través del servicio de Correo Argentino. La Nación, en cambio, publicó que las primeras líneas de investigación apuntan a un sospechoso que llegó a las inmediaciones del edificio en una camioneta blanca y que se habría hecho pasar por un empleado del correo. Un dato atribuido a TN en redes sociales, según el cual la dirección de la etiqueta era falsa, no fue confirmado hasta el mediodía por otras fuentes.
+Infobae, La Gaceta, La Voz y Crónica informaron que la encomienda ingresó a través del servicio de Correo Argentino. La Nación, en cambio, publicó que las primeras líneas de investigación apuntan a un sospechoso que llegó a las inmediaciones del edificio en una camioneta blanca y que se habría hecho pasar por un empleado del correo.
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-paquete-explosivo-sede-ypf-horacio-marin/02.jpg)
 
