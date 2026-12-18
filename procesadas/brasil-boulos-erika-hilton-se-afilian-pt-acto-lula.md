@@ -36,7 +36,7 @@ Boulos fue coordinador del Movimiento de los Trabajadores Sin Techo (MTST), se a
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-boulos-erika-hilton-se-afilian-pt-acto-lula/02.jpg)
 
-La diputada federal Erika Hilton, a la derecha, junto a la diputada Daiana Santos, del Partido Comunista de Brasil, en una audiencia de la Cámara sobre la semana laboral en mayo de 2026.
+La diputada federal Erika Hilton, a la izquierda, junto a la diputada Daiana Santos, del Partido Comunista de Brasil, en una audiencia de la Cámara sobre la semana laboral en mayo de 2026.
 
 Foto: Bruno Spada / Câmara dos Deputados (CC BY 3.0).
 

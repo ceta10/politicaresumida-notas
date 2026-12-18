@@ -54,7 +54,7 @@ Su vicepresidente, Pedro Alliana, también colorado, asumió ese día para compl
 
 El BCP sostiene que los activos seleccionados para transferir alcanzan para cubrir los depósitos de personas y empresas privadas y los de las entidades previsionales, como el Instituto de Previsión Social (IPS), la caja estatal de seguridad social. Para ordenar el pago al resto de los acreedores, Alliana promulgó el 15 de diciembre la Ley 7756/2026, que crea una etapa de hasta 180 días para vender activos antes de la quiebra judicial, según ABC Color.
 
-Sin embargo, la devolución avanza con demoras. Nicolás Pose, representante de los ahorristas, dijo este viernes a Última Hora que, de un grupo de unos 2.000 afectados, solo dos confirmaron haber recibido la transferencia prometida de hasta 1.000 millones de guaraníes. Son afirmaciones de los ahorristas.
+Sin embargo, la devolución avanza con demoras. Nicolás Pose, representante de los ahorristas, dijo este viernes a Última Hora que, de un grupo de unos 2.000 afectados, solo dos confirmaron haber recibido la transferencia de 131 millones de guaraníes, pese a que se les había prometido un pago inicial de hasta 1.000 millones. Son afirmaciones de los ahorristas.
 
 El índice de confianza del consumidor del BCP cayó en noviembre a 28,94 puntos, su nivel más bajo desde que se publica, en 2020, según ABC Color y Última Hora. El Senado, además, creó el 2 de diciembre una comisión especial para investigar el caso durante 180 días.
 
