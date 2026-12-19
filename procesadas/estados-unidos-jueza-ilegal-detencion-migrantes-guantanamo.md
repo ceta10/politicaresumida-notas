@@ -32,8 +32,9 @@ No cuestionaron sus órdenes de deportación, solo el uso de Guantánamo como ce
 
 La jueza dio dos fundamentos:
 
-- **Falta de autoridad legal.** La ley migratoria define a Estados Unidos como el territorio continental, Alaska, Hawái y algunos territorios, como Puerto Rico y Guam. Para la jueza, esa definición deja afuera a la base de Guantánamo, que está en territorio cubano.
-- **Decisión arbitraria.** Según la sentencia, el expediente administrativo «no logra explicar» por qué el Gobierno eligió Guantánamo en lugar de los centros dentro del país, donde se retiene a los inmigrantes antes de su deportación desde que se aprobó la ley migratoria, hace casi 75 años.
+El primero es la **falta de autoridad legal**. La ley migratoria define a Estados Unidos como el territorio continental, Alaska, Hawái y algunos territorios, como Puerto Rico y Guam. Para la jueza, esa definición deja afuera a la base de Guantánamo, que está en territorio cubano.
+
+El segundo es que fue una **decisión arbitraria**. Según la sentencia, el expediente administrativo «no logra explicar» por qué el Gobierno eligió Guantánamo en lugar de los centros dentro del país, donde se retiene a los inmigrantes antes de su deportación desde que se aprobó la ley migratoria, hace casi 75 años.
 
 La jueza aclaró que no dictó una orden que obligue al Gobierno a actuar: anuló la política y declaró que es ilegal. Tampoco anuló las órdenes de deportación de los detenidos, que pueden seguir recluidos en centros dentro de Estados Unidos mientras se concreta su expulsión.
 
