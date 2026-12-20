@@ -4,9 +4,9 @@
 
 **El paquete de salud, negociado por los dos partidos, se aprobó a viva voz en la madrugada del domingo, tras el aval de la Cámara baja por 358 votos a 6. Refuerza la transparencia de precios y financia centros de salud y hospitales rurales. Ahora espera la firma de Trump.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/9/9a/Senator_Bill_Cassidy_2024.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-senado-paquete-salud-bipartidista-trump/01.jpg)
 
-El senador Bill Cassidy, republicano de Luisiana y presidente del Comité de Salud del Senado, en los Juegos Nacionales de Veteranos en Silla de Ruedas, en Nueva Orleans, en mayo de 2020.
+El senador Bill Cassidy (derecha), republicano de Luisiana y presidente del Comité de Salud del Senado, en los Juegos Nacionales de Veteranos en Silla de Ruedas, en Nueva Orleans, en julio de 2024.
 
 Foto: Departamento de Asuntos de Veteranos de Estados Unidos (dominio público).
 
