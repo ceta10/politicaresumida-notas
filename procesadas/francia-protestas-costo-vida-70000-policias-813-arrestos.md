@@ -50,7 +50,7 @@ Del lado de los manifestantes, la diputada Aurélie Trouvé, de La Francia Insum
 
 **Cómo empezó el movimiento**
 
-La protesta nació a finales de septiembre de 2026 con bloqueos de liceos en Créteil, en las afueras de París, por la falta de profesores reemplazantes, las aulas sobrecargadas y los edificios deteriorados. Luego se sumaron estudiantes y sindicatos, y el reclamo se amplió al costo de vida. El 6 de octubre, los cursos estaban suspendidos en 891 de los 3.700 liceos del país.
+La protesta nació a mediados de septiembre de 2026 con bloqueos de liceos en Créteil, en las afueras de París, por la falta de profesores reemplazantes, las aulas sobrecargadas y los edificios deteriorados. Luego se sumaron estudiantes y sindicatos, y el reclamo se amplió al costo de vida. El 6 de octubre, según el Ministerio de Educación, los cursos estaban suspendidos, total o parcialmente, en 891 de los 3.700 liceos del país.
 
 El punto más grave fue el 17 de octubre, marcado por disturbios y saqueos. El ministro de Comercio, Serge Papin, habló entonces de al menos 3.000 comercios dañados o saqueados desde esa fecha. Nuñez reconoció «una falta de anticipación» y presentó su renuncia, que el presidente, Emmanuel Macron, rechazó. La movilización alcanzó su pico el 5 de noviembre, con 575.000 manifestantes según el Ministerio del Interior y 1,6 millones según la CGT, de acuerdo con Euronews.
 
