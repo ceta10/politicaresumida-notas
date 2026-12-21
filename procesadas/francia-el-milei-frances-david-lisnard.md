@@ -1,8 +1,8 @@
-**FRANCIA · Nota de opinión · El ascenso de Lisnard**
+**FRANCIA · Nota de opinión · David Lisnard**
 
 **EL MILEI FRANCÉS**
 
-**El alcalde de Cannes pasó en pocos meses de ser casi desconocido a empatar con Marine Le Pen en los sondeos para la presidencial de 2027 con un discurso liberal. Su diagnóstico sobre el gasto público es claro; sus cuentas, el orden de las reformas y su futuro apoyo parlamentario, mucho menos.**
+**David Lisnard, alcalde de Cannes, pasó en pocos meses de ser casi desconocido a empatar con Marine Le Pen en los sondeos para la presidencial de 2027 con un discurso liberal. Su diagnóstico sobre el gasto público es claro; sus cuentas, el orden de las reformas y su futuro apoyo parlamentario, mucho menos.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-el-milei-frances-david-lisnard/01.jpg)
 
