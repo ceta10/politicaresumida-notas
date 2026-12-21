@@ -1,0 +1,5 @@
+No se pudo publicar francia-el-milei-frances-david-lisnard.md.
+
+Motivo: [Errno 2] No such file or directory: '/tmp/tmpk0m6_6h4/img/francia-el-milei-frances-david-lisnard/01.jpg'
+
+Corregí el archivo y volvé a subirlo a la carpeta entrada.
