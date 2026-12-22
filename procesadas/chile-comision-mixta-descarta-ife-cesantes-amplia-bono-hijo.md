@@ -16,7 +16,7 @@ Foto: Ricardo Stuckert / PR, vía Wikimedia Commons (CC BY-SA 4.0).
 - El acuerdo amplió el bono por hijo del Gobierno: cubre a niños de hasta 16 años, y de hasta 18 si tienen discapacidad, con lo que los beneficiarios pasan de 2,3 a 2,9 millones.
 - El informe debe ser votado por la Cámara de Diputados, citada desde las 16:30, y luego por el Senado, para que el reajuste se pague en diciembre.
 
-La comisión mixta que resolvía las diferencias entre ambas cámaras sobre el reajuste del sector público despachó este martes 22 de diciembre la iniciativa por unanimidad, según Emol, ADN Radio y T13. Quedó fuera el Ingreso Familiar de Emergencia (IFE) para personas cesantes, el punto que las había enfrentado.
+La comisión mixta que resolvía las diferencias entre ambas cámaras sobre el reajuste del sector público despachó este martes 22 de diciembre la iniciativa por unanimidad, según Emol y T13. Quedó fuera el Ingreso Familiar de Emergencia (IFE) para personas cesantes.
 
 Según T13, la oposición y el Gobierno del presidente José Antonio Kast, fundador del Partido Republicano, de derecha conservadora y descrito por sus críticos como derecha radical, acordaron no insistir con el IFE a cambio de ampliar el bono de apoyo a la niñez propuesto por el Ejecutivo.
 
