@@ -184,15 +184,46 @@ def procesar(docx, previas):
     return nota
 
 
+def _notas_en_entrada():
+    return sorted(glob.glob(os.path.join(RAIZ, 'entrada', '*.docx')) + glob.glob(os.path.join(RAIZ, 'entrada', '*.md')))
+
+
+def _retener_entrada(motivo):
+    """Saca de entrada/ las notas que no pudieron pasar el control y las deja en entrada/en-espera/."""
+    destino = os.path.join(RAIZ, 'entrada', 'en-espera')
+    os.makedirs(destino, exist_ok=True)
+    for archivo in _notas_en_entrada():
+        nombre = os.path.basename(archivo)
+        try:
+            shutil.move(archivo, os.path.join(destino, nombre))
+            with open(os.path.join(destino, nombre + '.txt'), 'w', encoding='utf-8') as f:
+                f.write(f'No se publicó {nombre}: el control de fotos repetidas no pudo revisarla.\n\n- {motivo}\n\n'
+                        'Revisá a mano que sus fotos no estén repetidas y, si está bien, volvé a subir la nota a la carpeta entrada.\n')
+            print(f'EN ESPERA {nombre}: {motivo} -> entrada/en-espera/')
+        except Exception as e:
+            print(f'ERROR: no se pudo mover {nombre} a entrada/en-espera/: {e}')
+
+
 def revisar_fotos_repetidas():
     """Antes de publicar, frena las notas de entrada/ con fotos repetidas (van a errores/).
-    Si el control no puede correr, avisa y deja seguir la publicación normal."""
+    Si el control no puede correr o falla, las notas que sigan en entrada/ pasan a
+    entrada/en-espera/ y no se publican sin revisión (desde el 22/12/2026)."""
+    if not _notas_en_entrada():
+        return
+    motivo = None
     try:
         ruta = os.path.join(RAIZ, 'herramientas', 'revisar_fotos_entrada.py')
-        if os.path.exists(ruta):
-            subprocess.run([sys.executable, ruta, '--raiz', RAIZ], timeout=900)
+        if not os.path.exists(ruta):
+            motivo = 'falta herramientas/revisar_fotos_entrada.py'
+        else:
+            r = subprocess.run([sys.executable, ruta, '--raiz', RAIZ], timeout=900)
+            if r.returncode != 0:
+                motivo = f'el control de fotos repetidas terminó con código {r.returncode}'
     except Exception as e:
-        print(f'AVISO: el control de fotos repetidas no pudo correr ({e}); se sigue con la publicación normal.')
+        motivo = f'el control de fotos repetidas no pudo correr ({e})'
+    if motivo and _notas_en_entrada():
+        print(f'AVISO: {motivo}; las notas de entrada/ pasan a entrada/en-espera/ para revisión.')
+        _retener_entrada(motivo)
 
 
 def main():

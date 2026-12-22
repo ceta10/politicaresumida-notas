@@ -31,6 +31,20 @@ ORB_REPETIDA = 120     # coincidencias geométricas (inliers) a partir de las cu
 ORB_DUDOSA = 60        # entre 60 y 119: revisar a ojo (suele ser el mismo protagonista en otra foto)
 MAD_IGUAL = 2.0        # diferencia media de grises 32x32 por debajo de esto: misma imagen (sin recorte)
 
+# Detección de recortes (agregada el 22/12/2026): ORB con 800 puntos no reconocía recortes como los de
+# Le Pen, el G20, Alliana, Armengol o Schumer. Se agrega SIFT + homografía + correlación (NCC) en la zona
+# superpuesta. Es la misma imagen si hay al menos SIFT_MIN_INLIERS coincidencias geométricas y NCC >= SIFT_NCC.
+# Algunos recortes (p. ej. el primer plano de Irak contra la vista general del Consejo de Ministros) quedan en
+# NCC ~0,90 por diferencias de nitidez o compresión. Para esos casos se realinea la zona superpuesta con ECC
+# (afín) y se acepta la repetición si NCC >= SIFT_NCC_PISO y la correlación ECC >= SIFT_ECC.
+SIFT_LADO = 1000
+SIFT_PUNTOS = 4000
+SIFT_MIN_INLIERS = 12
+SIFT_NCC = 0.92
+SIFT_NCC_PISO = 0.85   # NCC mínimo para aceptar la repetición por ECC
+SIFT_ECC = 0.92        # correlación ECC mínima tras realinear la zona superpuesta
+sift = cv2.SIFT_create(nfeatures=SIFT_PUNTOS)
+
 orb = cv2.ORB_create(nfeatures=800)
 
 
@@ -68,8 +82,70 @@ def rasgos(path):
     kp, des = orb.detectAndCompute(g, None)
     pts = np.float32([k.pt for k in kp]) if kp else np.zeros((0, 2), np.float32)
     md5 = hashlib.md5(open(path, 'rb').read()).hexdigest()
+    gs = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
+    if gs is None:
+        gs = np.asarray(im)
+    sc = SIFT_LADO / max(gs.shape)
+    if sc < 1:
+        gs = cv2.resize(gs, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA)
+    ks, ds = sift.detectAndCompute(gs, None)
     return {'ancho': im.size[0], 'alto': im.size[1], 'md5': md5, 'dhash': dhash(im), 'phash': phash(im),
-            'g32': gris32(im), 'pts': pts, 'des': des}
+            'g32': gris32(im), 'pts': pts, 'des': des, 'gs': gs,
+            'spts': np.float32([k.pt for k in ks]) if ks else np.zeros((0, 2), np.float32), 'sdes': ds}
+
+
+def _ncc(a, b):
+    a = a.astype(np.float32); b = b.astype(np.float32)
+    a = a - a.mean(); b = b - b.mean()
+    den = np.sqrt((a * a).sum() * (b * b).sum())
+    return float((a * b).sum() / den) if den > 0 else 0.0
+
+
+def comparar_sift(a, b):
+    """Devuelve (ncc, inliers, ecc) de la mejor alineación geométrica entre a y b (sirve para recortes)."""
+    if 'sdes' not in a or 'sdes' not in b:
+        return 0.0, 0, 0.0
+    da, db = a['sdes'], b['sdes']
+    if da is None or db is None or len(da) < 2 or len(db) < 2:
+        return 0.0, 0, 0.0
+    m = cv2.BFMatcher().knnMatch(da, db, k=2)
+    good = [x for x, y in (mm for mm in m if len(mm) == 2) if x.distance < 0.8 * y.distance]
+    if len(good) < 8:
+        return 0.0, 0, 0.0
+    src = a['spts'][[x.queryIdx for x in good]].reshape(-1, 1, 2)
+    dst = b['spts'][[x.trainIdx for x in good]].reshape(-1, 1, 2)
+    best = (0.0, 0, 0.0)
+    for s_, d_, Ga, Gb in ((src, dst, a['gs'], b['gs']), (dst, src, b['gs'], a['gs'])):
+        H, mask = cv2.findHomography(s_, d_, cv2.RANSAC, 4.0)
+        if H is None or mask is None:
+            continue
+        n = int(mask.sum())
+        if n < SIFT_MIN_INLIERS:
+            continue
+        h, w = Ga.shape; hb, wb = Gb.shape
+        c = np.float32([[0, 0], [w, 0], [w, h], [0, h]]).reshape(-1, 1, 2)
+        wc = cv2.perspectiveTransform(c, H).reshape(-1, 2)
+        if not np.all(np.isfinite(wc)) or not cv2.isContourConvex(wc.astype(np.float32)):
+            continue
+        Mm = cv2.warpPerspective(np.full((h, w), 255, np.uint8), H, (wb, hb), flags=cv2.INTER_NEAREST) > 250
+        if Mm.sum() < 600:
+            continue
+        Wm = cv2.warpPerspective(Ga, H, (wb, hb))
+        v = _ncc(Wm[Mm], Gb[Mm])
+        e = 0.0
+        if v < SIFT_NCC and v >= SIFT_NCC_PISO:
+            ys, xs = np.where(Mm)
+            A = Wm[ys.min():ys.max() + 1, xs.min():xs.max() + 1].astype(np.float32)
+            B = Gb[ys.min():ys.max() + 1, xs.min():xs.max() + 1].astype(np.float32)
+            try:
+                cc, _ = cv2.findTransformECC(B, A, np.eye(2, 3, dtype=np.float32), cv2.MOTION_AFFINE,
+                                             criteria=(cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 200, 1e-6))
+                e = float(cc)
+            except cv2.error:
+                e = 0.0
+        if max(v, e if v >= SIFT_NCC_PISO else 0.0) > max(best[0], best[2] if best[0] >= SIFT_NCC_PISO else 0.0):
+            best = (v, n, e)
+    return best
 
 
 def comparar_rasgos(a, b):
@@ -92,6 +168,12 @@ def comparar_rasgos(a, b):
         estado = 'DUDOSA (revisar a ojo)'
     else:
         estado = 'distinta'
+    if not estado.startswith('REPETIDA'):
+        # Si SIFT falla por un error técnico, la excepción sube: el control no puede dar la foto por revisada.
+        sncc, sinl, secc = comparar_sift(a, b)
+        if sinl >= SIFT_MIN_INLIERS and (sncc >= SIFT_NCC or (sncc >= SIFT_NCC_PISO and secc >= SIFT_ECC)):
+            estado = f'REPETIDA (misma imagen o recorte; SIFT coincidencias={sinl}, parecido={sncc:.3f})'
+            inl = max(inl, sinl)
     return estado, inl, round(mad, 2)
 
 
@@ -102,7 +184,7 @@ def indexar(repo):
         for i, f in enumerate(n.get('fotos', [])):
             p = os.path.join(repo, f['src'])
             if not os.path.exists(p):
-                print('AVISO: falta', p); continue
+                raise RuntimeError(f'falta la foto publicada {p}; el índice quedaría incompleto')
             r = rasgos(p)
             items.append({'clave': f"{n['id']}#{i + 1}", 'nota': n['id'], 'foto': i + 1, 'fecha': n.get('f'),
                           'archivo': f['src'], 'ancho': r['ancho'], 'alto': r['alto'],
@@ -132,6 +214,15 @@ def leer_indice():
     out = []
     for i, it in enumerate(idx['fotos']):
         out.append({**it, 'pts': z[f'p{i}'], 'des': z[f'd{i}'], 'g32': z['g'][i]})
+    # Los descriptores SIFT no se guardan en el índice: se recalculan desde los archivos publicados.
+    repo = idx.get('repo') or '/workspace/repo-prn'
+    for it in out:
+        pth = it['archivo'] if os.path.isabs(it['archivo']) else os.path.join(repo, it['archivo'])
+        try:
+            r = rasgos(pth)
+            it['gs'], it['spts'], it['sdes'] = r['gs'], r['spts'], r['sdes']
+        except Exception as e:
+            raise RuntimeError(f'no se pudo calcular SIFT de la foto publicada {pth}: {e}')
     return idx, out
 
 

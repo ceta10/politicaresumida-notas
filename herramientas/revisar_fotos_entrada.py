@@ -12,9 +12,10 @@ igual que hace procesar.py con las notas que no puede publicar.
 Si la nota ya existe (mismo slug, corrección), no se compara con sus propias fotos publicadas,
 porque esas se reemplazan al republicarla.
 
-Seguridad: ante cualquier falla del control (dependencias, índice, etc.) se avisa y se deja
-seguir la publicación normal, para no frenar el diario. Una foto que no se puede leer tampoco
-frena la nota: procesar.py la mandará a errores/ si no puede publicarla.
+Seguridad (desde el 22/12/2026): si el control falla (dependencias, índice, comparación, etc.),
+las notas de entrada/ NO se publican sin revisión: se mueven a entrada/en-espera/ con un .txt
+que explica el motivo, para que la redacción las revise. Una nota cuyas fotos no se pueden
+obtener o leer tampoco se publica sin revisión: también pasa a entrada/en-espera/.
 
 Uso: python3 herramientas/revisar_fotos_entrada.py [--raiz RUTA]
 """
@@ -93,6 +94,30 @@ def a_errores(archivo, motivos):
                 '\n\nCambiá la foto repetida por otra distinta y volvé a subir la nota a la carpeta entrada.\n')
 
 
+def a_espera(archivo, motivos):
+    """Saca la nota de entrada/ y la deja en entrada/en-espera/ (no se publica) para revisión."""
+    nombre = os.path.basename(archivo)
+    destino = os.path.join(RAIZ, 'entrada', 'en-espera')
+    os.makedirs(destino, exist_ok=True)
+    shutil.move(archivo, os.path.join(destino, nombre))
+    with open(os.path.join(destino, nombre + '.txt'), 'w', encoding='utf-8') as f:
+        f.write(f'No se publicó {nombre}: el control de fotos repetidas no pudo revisarla.\n\n' +
+                '\n'.join(motivos) +
+                '\n\nRevisá a mano que sus fotos no estén repetidas y, si está bien, volvé a subir la nota a la carpeta entrada.\n')
+
+def retener_por_falla(motivo):
+    """Ante una falla técnica, mueve todas las notas de entrada/ a entrada/en-espera/."""
+    entrada = os.path.join(RAIZ, 'entrada')
+    archivos = sorted(glob.glob(os.path.join(entrada, '*.docx')) + glob.glob(os.path.join(entrada, '*.md')))
+    for archivo in archivos:
+        try:
+            a_espera(archivo, ['- ' + motivo])
+            print(f'EN ESPERA {os.path.basename(archivo)}: el control de fotos repetidas falló -> entrada/en-espera/')
+        except Exception as e:
+            print(f'ERROR: no se pudo mover {archivo} a entrada/en-espera/: {e}')
+    return archivos
+
+
 def main():
     entrada = os.path.join(RAIZ, 'entrada')
     archivos = sorted(glob.glob(os.path.join(entrada, '*.docx')) + glob.glob(os.path.join(entrada, '*.md')))
@@ -115,15 +140,16 @@ def main():
         nid = slug(os.path.splitext(os.path.basename(archivo))[0]) or 'nota'
         tmp = tempfile.mkdtemp()
         fotos = []
+        problemas = []
         try:
             for i, p in enumerate(fotos_de(archivo, tmp)):
                 try:
                     fotos.append({'n': i + 1, 'ruta': p, 'rasgos': cf.rasgos(p)})
                 except Exception as e:
-                    print(f'AVISO {os.path.basename(archivo)}: no se pudo leer la foto {i + 1} ({p}): {e}')
+                    problemas.append(f'- No se pudo leer la foto {i + 1} ({p}): {e}')
         except Exception as e:
-            print(f'AVISO {os.path.basename(archivo)}: no se pudieron obtener sus fotos: {e}')
-        notas.append({'archivo': archivo, 'nid': nid, 'fotos': fotos, 'motivos': []})
+            problemas.append(f'- No se pudieron obtener las fotos de la nota: {e}')
+        notas.append({'archivo': archivo, 'nid': nid, 'fotos': fotos, 'motivos': [], 'problemas': problemas})
 
     def repetida(a, b):
         est, inl, mad = cf.comparar_rasgos(a, b)
@@ -155,8 +181,16 @@ def main():
                                                    f'{os.path.basename(nota["archivo"])}, que también está en entrada/ ({est}).')
 
     frenadas = 0
+    espera = 0
     for nota in notas:
         nombre = os.path.basename(nota['archivo'])
+        if not nota['motivos'] and nota['problemas']:
+            espera += 1
+            a_espera(nota['archivo'], nota['problemas'])
+            print(f'EN ESPERA {nombre}: no se pudieron revisar sus fotos -> entrada/en-espera/')
+            for m in nota['problemas']:
+                print('   ' + m)
+            continue
         if nota['motivos']:
             frenadas += 1
             a_errores(nota['archivo'], nota['motivos'])
@@ -167,13 +201,20 @@ def main():
             print(f'OK {nombre}: ninguna foto repetida ({len(nota["fotos"])} fotos revisadas)')
     if frenadas:
         print(f'{frenadas} nota(s) frenada(s) por fotos repetidas. Mirá errores/.')
+    if espera:
+        print(f'{espera} nota(s) en entrada/en-espera/ porque no se pudieron revisar sus fotos.')
     return 0
 
 
 if __name__ == '__main__':
     try:
         sys.exit(main())
-    except Exception:
-        print('AVISO: el control de fotos repetidas falló; se sigue con la publicación normal.')
+    except Exception as e:
         traceback.print_exc()
-        sys.exit(0)
+        print(f'AVISO: el control de fotos repetidas falló ({e}); las notas de entrada/ pasan a entrada/en-espera/ para revisión.')
+        try:
+            retener_por_falla(f'Falla técnica del control de fotos repetidas: {e}')
+        except Exception:
+            traceback.print_exc()
+        quedan = glob.glob(os.path.join(RAIZ, 'entrada', '*.docx')) + glob.glob(os.path.join(RAIZ, 'entrada', '*.md'))
+        sys.exit(3 if quedan else 0)
