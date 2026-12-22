@@ -34,9 +34,9 @@ El Gobierno apuesta al plan «Chile Despega», lanzado en septiembre, que incluy
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-aprobacion-minima-conclave-cerro-castillo/02.jpg)
 
-El ministro de Hacienda, Jorge Quiroz, el 11 de marzo de 2026, el día en que asumió en el Congreso, en Valparaíso.
+El presidente José Antonio Kast saluda a dirigentes de Evópoli durante una reunión con la directiva nacional de ese partido, el 5 de junio de 2026 (archivo).
 
-Foto: Gobierno de Chile (CC BY 3.0 CL), vía Wikimedia Commons.
+Foto: Gobierno de Chile / Wikimedia Commons (CC BY 3.0 CL).
 
 **La disputa por qué hacer**
 

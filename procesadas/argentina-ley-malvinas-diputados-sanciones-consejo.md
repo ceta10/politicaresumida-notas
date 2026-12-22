@@ -38,9 +38,9 @@ El bloque de Unión por la Patria (peronismo de centroizquierda) presentó un di
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-ley-malvinas-diputados-sanciones-consejo/02.jpg)
 
-Germán Martínez, jefe del bloque de Unión por la Patria en Diputados, en una reunión de comisión en febrero de 2025.
+Germán Martínez, jefe del bloque de Unión por la Patria en Diputados, en su banca del recinto de la Cámara, en abril de 2022 (archivo).
 
-Foto: Cámara de Diputados de la Nación (dominio público).
+Foto: Santidamor / Wikimedia Commons (CC BY-SA 4.0).
 
 **Las objeciones**
 
