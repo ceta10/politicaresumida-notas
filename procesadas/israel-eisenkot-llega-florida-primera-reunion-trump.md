@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-llega-florida-primera-reunion-trump/01.jpg)
 
-El primer ministro de Israel, Gadi Eisenkot, durante un acto oficial en la residencia presidencial en Jerusalén, en noviembre de 2020.
+El primer ministro israelí, Gadi Eisenkot, al descender del avión oficial Ala de Sion y saludar a los representantes del consulado de Israel a su llegada a West Palm Beach, Florida.
 
-Foto: Mark Neyman / Oficina de Prensa del Gobierno de Israel (GPO) / Wikimedia Commons (CC BY-SA 3.0)
+Foto: Captura de video de la llegada de Gadi Eisenkot a Florida.
 
 ## EN 30 SEGUNDOS
 
