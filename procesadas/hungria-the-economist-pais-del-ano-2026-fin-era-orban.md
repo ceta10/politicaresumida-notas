@@ -4,11 +4,11 @@
 
 **La revista británica premió el 17 de diciembre el giro democrático del país centroeuropeo después de que el centroderechista Péter Magyar y su partido Tisza ganaran las elecciones de abril. Venezuela, Nepal, Canadá y Serbia quedaron entre los finalistas.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/hungria-the-economist-pais-del-ano-2026-fin-era-orban/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/hungria-the-economist-pais-del-ano-2026-fin-era-orban/01c.jpg)
 
-El primer ministro de Hungría, Péter Magyar, junto a la presidenta de la Comisión Europea, Ursula von der Leyen, durante su visita a Bruselas, el 29 de mayo de 2026.
+El primer ministro de Hungría, Péter Magyar, habla en un acto en la plaza Kossuth de Budapest, el 23 de octubre de 2026.
 
-Foto: Xavier Lejeune / Comisión Europea (CC BY 4.0).
+Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0).
 
 ## EN 30 SEGUNDOS
 

@@ -4,11 +4,11 @@
 
 **El gobierno de izquierda del presidente Yamandú Orsi propone reunir en una sola cartera las oficinas de derechos humanos, registros y drogas. La oposición teme que el Ejecutivo gane influencia sobre los fiscales. Está en juego si el oficialismo consigue en Diputados los dos votos que le faltan.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-ministerio-de-justicia/foto1.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-ministerio-de-justicia/01c.jpg)
 
-*El presidente Yamandú Orsi en el Consejo de Ministros, el 11 de agosto de 2026.*
+*Yamandú Orsi, hoy presidente de Uruguay, durante una reunión con Luis Lacalle Pou, Carolina Cosse y Andrés Lima, en abril de 2021 (foto de archivo).*
 
-Foto: Camilo dos Santos / Presidencia de Uruguay / Wikimedia Commons (CC BY 2.0)
+Foto: Intendencia de Montevideo / Wikimedia Commons (CC BY-SA 4.0)
 
 El presidente de Uruguay, Yamandú Orsi, cumplió esta semana con una promesa que llevaba meses demorada: el Poder Ejecutivo envió al Parlamento el proyecto de ley para crear el Ministerio de Justicia y Derechos Humanos. Orsi lo confirmó el miércoles 2 de diciembre en una rueda de prensa y el texto ingresó entre la noche del jueves 3 y el viernes 4, según Subrayado y Montevideo Portal. El gobierno lo definió como prioridad.
 

@@ -4,11 +4,11 @@
 
 **Hezbolá, el partido y milicia chiita libanés aliado de Irán, reunió el domingo a decenas de miles de personas en Beirut contra las decisiones del Gobierno sobre sus armas. Al retirarse la multitud hubo choques y un tiroteo en el barrio de La Cola, con al menos un muerto.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/6/60/Naim_Kassim.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-hezbola-marcha-beirut-casem-tiroteo-cola/01c.jpg)
 
-El secretario general de Hezbolá, Naim Qassem, habla en un acto en Beirut cuando era número dos del grupo, en 2009.
+Naim Qassem, hoy secretario general de Hezbolá, durante una visita a la redacción de la agencia Tasnim, en septiembre de 2014, cuando era número dos del grupo (foto de archivo).
 
-Foto: Sebastian Baryli / Wikimedia Commons (CC BY 2.0)
+Foto: Hamed Malekpour / Wikimedia Commons (CC BY 4.0)
 
 ## EN 30 SEGUNDOS
 

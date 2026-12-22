@@ -4,11 +4,11 @@
 
 **La empresa española que debía construir dos buques para la Armada respondió la demanda del gobierno de Yamandú Orsi: pide anularla, reclama daños millonarios y culpa al Estado de aceptar una garantía falsa. El gobierno sostiene que rescindió el contrato con razón y quiere recuperar unos 29 millones de euros.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-cardama-contrademanda-estado-patrulleras/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-cardama-contrademanda-estado-patrulleras/01c.jpg)
 
-Yamandú Orsi, presidente de Uruguay, en el Consejo de Ministros del 11 de agosto de 2026.
+Yamandú Orsi, hoy presidente de Uruguay, cuando era intendente de Canelones, durante el festejo de la Batalla de Las Piedras, el 18 de mayo de 2023 (foto de archivo).
 
-Foto: Presidencia de Uruguay / Wikimedia Commons (CC BY 2.0)
+Foto: Intendencia de Canelones / Wikimedia Commons (CC BY 4.0)
 
 El litigio entre Uruguay y el astillero español Cardama, con sede en Vigo, abrió un nuevo frente. La empresa contestó la demanda civil que el gobierno uruguayo le inició en agosto, pidió que se declare nula y, además, presentó una demanda reconvencional, es decir, una contrademanda contra el Estado por los daños que dice haber sufrido cuando se canceló el contrato para construir dos patrulleras oceánicas para la Armada Nacional.
 

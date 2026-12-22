@@ -44,11 +44,11 @@ Sumada la vicepresidenta, el oficialismo tiene así 65 votos en la Asamblea Gene
 
 La sorpresa fue el voto de Cabildo Abierto. Su diputado Álvaro Perrone avisó la noche anterior a la bancada del FA que acompañaría la moción, «fundamentalmente por el dolor de una madre», en referencia a Rosario Barrera, a quien visitó en Treinta y Tres, según El País. Dos semanas antes había dicho que no apoyaría la censura porque, si la ministra caía, no podría corregir las lecciones que dejó el caso. Manini Ríos, líder del partido, sostuvo por su parte, según El País, que Lustemberg es «una ministra cuestionada que no tiene el respaldo de medio país».
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-censura-lustemberg-empate-asamblea-general/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-censura-lustemberg-empate-asamblea-general/02c.jpg)
 
-El presidente Yamandú Orsi, del Frente Amplio, durante el Consejo de Ministros del 11 de agosto de 2026.
+El presidente Yamandú Orsi, del Frente Amplio, en una imagen de 2022, cuando era intendente de Canelones (foto de archivo).
 
-Foto: Presidencia de la República / Wikimedia Commons (CC BY 2.0)
+Foto: Juan Casal / Embajada de Estados Unidos en Uruguay / Wikimedia Commons (dominio público)
 
 **El respaldo del Gobierno y la lectura del oficialismo**
 

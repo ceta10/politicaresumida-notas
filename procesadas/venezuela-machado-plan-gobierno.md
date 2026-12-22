@@ -4,11 +4,11 @@
 
 **La líder opositora y Nobel de la Paz presentó en Caracas «Venezuela Tierra de Gracia», un programa liberal que promete abrir la energía al capital privado, reestructurar la deuda y liberar a los presos políticos. Lo hace sin fecha electoral y fuera del diálogo impulsado por Washington.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-machado-plan-gobierno/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/venezuela-machado-plan-gobierno/01c.jpg)
 
-*Machado, en Oslo en diciembre de 2025, durante la semana del Premio Nobel de la Paz.*
+*María Corina Machado, líder opositora venezolana, en julio de 2013 (foto de archivo).*
 
-Foto: Kevin Payravi / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Gabo Bracho / Wikimedia Commons (CC BY-SA 4.0)
 
 ---
 
