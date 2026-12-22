@@ -4,11 +4,11 @@
 
 **La Asamblea General del Parlamento no reunió los 66 votos necesarios para destituir a Cristina Lustemberg, ministra de Salud Pública, por el caso de la anestesista Inés Miralles. Fue la primera censura tratada en ese ámbito desde 1989, y la oposición prepara una denuncia penal para el 21 de diciembre.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-censura-lustemberg-empate-asamblea-general/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-censura-lustemberg-empate-asamblea-general/01b.jpg)
 
-La ministra de Salud Pública, Cristina Lustemberg, en una imagen de 2017.
+La ministra de Salud Pública, Cristina Lustemberg, en el programa Desayunos Informales, de Canal 12, en noviembre de 2024.
 
-Foto: Sr. Imparatta / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Desayunos Informales / Wikimedia Commons (CC BY-SA 3.0)
 
 Uruguay vivió en la madrugada del jueves 10 de diciembre algo que no ocurría desde hace 37 años: la Asamblea General —la reunión conjunta de diputados y senadores— votó la censura de un ministro. La afectada era la ministra de Salud Pública, Cristina Lustemberg, del Frente Amplio (FA), la coalición de izquierda que gobierna el país desde el 1.º de marzo de 2025. El resultado fue un empate de 65 votos a favor y 65 en contra. Como la Constitución exige 66, la ministra siguió en el cargo. A tres días de la votación, el conflicto no está cerrado: la oposición anunció nuevas acciones y el presidente Yamandú Orsi, también del FA, ratificó su respaldo.
 

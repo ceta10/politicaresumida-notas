@@ -38,11 +38,11 @@ Más tarde, The National y Euronews informaron de que una mujer herida de graved
 
 El Ejército libanés anunció que detuvo en La Cola a la persona que disparó. Las Fuerzas de Seguridad Interior negaron versiones de redes sociales según las cuales el detenido integraba sus filas, según CNN en árabe y Annahar. Hezbolá, por su parte, atribuyó en un comunicado el ataque a lo que llamó bandas «pagadas por partes extranjeras», según Al Jazeera. Son acusaciones sin confirmación judicial, y el detenido se presume inocente mientras no haya una condena.
 
-![](https://upload.wikimedia.org/wikipedia/commons/5/58/COP31_-_Navwaf_Salam_03.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-hezbola-marcha-beirut-casem-tiroteo-cola/02b.jpg)
 
-El primer ministro libanés, Nawaf Salam, habla en la cumbre climática COP31, en Antalya (Turquía), el 12 de noviembre de 2026.
+El primer ministro libanés, Nawaf Salam, junto a Dubravka Šuica, durante la Asamblea General de la ONU, el 23 de septiembre de 2026.
 
-Foto: Xuthoria / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Andrea Renault / Wikimedia Commons (CC BY 4.0)
 
 **Las respuestas del Gobierno**
 

@@ -4,11 +4,11 @@
 
 **Doce de los 16 estados alemanes votaron en la cámara que los representa a favor de crear un grupo de trabajo entre el Gobierno federal y los estados para analizar si hay bases para pedir que se prohíba la AfD. El partido ultraderechista gobierna desde este mes Sajonia-Anhalt.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-bundesrat-grupo-trabajo-afd-prohibicion/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-bundesrat-grupo-trabajo-afd-prohibicion/01b.jpg)
 
-Ulrich Siegmund, de la AfD, durante un acto de campaña en Zeitz, en agosto de 2026 (archivo).
+Ulrich Siegmund, de la AfD, en un acto de campaña en Magdeburgo, el 28 de julio de 2026 (archivo).
 
-Foto: Dirk Bindmann / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)
 
 ## EN 30 SEGUNDOS
 

@@ -32,9 +32,9 @@ Caputo dijo que con eso "ya estás en los US$ 4.400 millones". Es una proyecció
 
 Los préstamos garantizados se demoraron: según fuentes de Economía citadas por Infobae, los fondos llegarían en la tercera semana de enero, y por eso se acordó recibir el efectivo antes y formalizar las garantías después. La Nación agregó que los bancos piden una tasa más alta que en préstamos de mitad de año, cercana a dos dígitos, frente al 7,75 % anual de un crédito anterior respaldado por el BID.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-gobierno-deuda-enero-sin-depender-de-eeuu-plan/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-gobierno-deuda-enero-sin-depender-de-eeuu-plan/02b.jpg)
 
-El ministro de Economía, Luis Caputo, y el presidente del Banco Central, Santiago Bausili, anuncian un nuevo programa con el FMI, el 11 de abril de 2025.
+El ministro de Economía, Luis Caputo, anuncia un nuevo programa con el Fondo Monetario Internacional, el 11 de abril de 2025.
 Foto: Gobierno argentino (CC BY 4.0).
 
 **La reunión con Bessent**

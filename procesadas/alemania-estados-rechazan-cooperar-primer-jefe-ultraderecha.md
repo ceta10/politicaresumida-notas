@@ -34,9 +34,9 @@ Alemania es una república federal y parlamentaria: los ciudadanos eligen el Bun
 
 Las encuestas, que miden intención de voto y no son resultados, muestran a la AfD primera: el 8 de diciembre, Forsa la situaba en el 26 % y la Unión en el 21 %; INSA, en el 28,5 % y el 20 %.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha/02b.jpg)
 
-*Foto de archivo del 28 de julio de 2026: Ulrich Siegmund (camisa celeste), entonces candidato de Alternativa para Alemania, con votantes en Magdeburgo.*
+*Foto de archivo del 28 de julio de 2026: Ulrich Siegmund (camisa blanca), entonces candidato de Alternativa para Alemania, en un acto de campaña en Magdeburgo.*
 
 Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0).
 
