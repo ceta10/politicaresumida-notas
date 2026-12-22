@@ -4,11 +4,11 @@
 
 **La comisión de Defensa del Senado vota este jueves la ley que cierra, el 31 de diciembre, el registro que protegía de la persecución penal a decenas de miles de mineros informales. Mineros bloquean rutas; el Gobierno y el Congreso dicen que ese escudo amparó a la minería ilegal.**
 
-![](https://upload.wikimedia.org/wikipedia/commons/2/25/K._Fujimori_20261007.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/b/b0/OPERACI%C3%93N_TAYTA_EN_PUERTO_MALDONADO_%2850328362397%29.jpg)
 
-*La presidenta de Perú, Keiko Fujimori, durante un acto oficial en Cañete, el 7 de octubre de 2026.*
+*Militares y autoridades frente a un campamento minero en Madre de Dios, durante la Operación Tayta contra la minería ilegal, en septiembre de 2020 (foto de archivo).*
 
-Foto: Ministerio de la Producción del Perú / Wikimedia Commons (dominio público)
+Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0)
 
 La comisión de Defensa Nacional y Orden Interno del Senado de Perú debate y vota este jueves 10 de diciembre, desde las 9:00 (hora de Lima), el proyecto que cierra el Registro Integral de Formalización Minera, conocido como Reinfo, el 31 de diciembre y elimina la protección penal de quienes figuran en él. Según el borrador de dictamen que difundió el diario La República, la comisión propone aprobar el texto tal como lo envió la Cámara de Diputados.
 

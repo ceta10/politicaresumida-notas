@@ -4,11 +4,11 @@
 
 **El Congreso aprobó la Ley MAPE: el Reinfo, el registro que protegía a miles de mineros en trámite de formalización, termina el 31 de diciembre. Quienes sigan inscritos tendrán todo 2027 para adecuarse, mientras los gremios dudan y el Gobierno advierte que usará la fuerza si reaparecen los bloqueos.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-ley-mape-cierre-reinfo-mineros-bloqueos/01.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/d/dc/MINISTRO_DE_DEFENSA_SUPERVIS%C3%93_BASES_MILITARES_EN_LA_PAMPA_MADRE_DE_DIOS_%2848608666026%29.jpg)
 
-La presidenta Keiko Fujimori, de Fuerza Popular, en un acto oficial el 7 de octubre de 2026.
+Autoridades y militares recorren una zona de minería informal en La Pampa, en Madre de Dios, durante una supervisión de las bases militares contra la minería ilegal, en agosto de 2019 (foto de archivo).
 
-Foto: Ministerio de la Producción del Perú (dominio público), vía Wikimedia Commons.
+Foto: Ministerio de Defensa del Perú (CC BY 2.0), vía Wikimedia Commons.
 
 ## EN 30 SEGUNDOS
 

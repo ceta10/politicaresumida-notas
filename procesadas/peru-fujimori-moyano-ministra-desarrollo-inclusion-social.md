@@ -38,11 +38,11 @@ Moyano es una figura histórica del fujimorismo. Fue regidora de la Municipalida
 
 En su último paso por el Congreso unicameral fue primera vicepresidenta de la Mesa Directiva entre 2022 y 2023 y presidió la Comisión de Constitución y Reglamento en 2023-2024. Desde agosto de 2026 presidía la Comisión de Control Político del Senado, el grupo que revisa los decretos y los estados de excepción dictados por el Ejecutivo. Es, además, hermana de María Elena Moyano, la dirigente social de Villa El Salvador asesinada en 1992 por el grupo terrorista Sendero Luminoso, como recordaron RPP y Trome. RPP destacó que es la primera vez que asume un ministerio.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-fujimori-moyano-ministra-desarrollo-inclusion-social/02.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Martha_Moyano_2.jpg)
 
-La presidenta de Perú, Keiko Fujimori, de Fuerza Popular, durante un acto público el 7 de octubre de 2026.
+Martha Moyano, hoy senadora de Fuerza Popular y nueva ministra de Desarrollo e Inclusión Social, durante un debate del pleno del Congreso cuando era congresista, en septiembre de 2010 (foto de archivo).
 
-Foto: Ministerio de la Producción del Perú (dominio público).
+Foto: Congreso de la República del Perú (CC BY 2.0), vía Wikimedia Commons.
 
 **El reto: los bonos ante El Niño**
 
