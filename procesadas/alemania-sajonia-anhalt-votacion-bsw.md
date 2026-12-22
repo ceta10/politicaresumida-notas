@@ -4,11 +4,11 @@
 
 *La Alianza Sahra Wagenknecht, una fuerza que mezcla reclamos sociales con un discurso duro sobre inmigración y una posición amistosa hacia Rusia, decidió en su congreso nacional seguir votando junto a la extrema derecha en temas puntuales, aunque descarta coaliciones. La decisión le costó la salida de una treintena de afiliados. Sus cinco diputados en un estado del este son decisivos: el 8 de diciembre ese parlamento votará si el candidato ultraderechista se convierte en jefe del gobierno regional, y su primera medida prometida es sacar al estado de la radiotelevisión pública.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-votacion-bsw/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-votacion-bsw/01c.jpg)
 
-*Ulrich Siegmund, candidato de Alternativa para Alemania a jefe del gobierno de Sajonia-Anhalt, durante la campaña en Magdeburgo, en julio de 2026.*
+*Sahra Wagenknecht, fundadora del BSW, junto a Oskar Lafontaine en un acto de campaña en Weimar, el 25 de agosto de 2021 (archivo).*
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA)
+Foto: Die Linke / Wikimedia Commons (CC BY 2.0)
 
 La votación que puede marcar un antes y un después en la política alemana ya tiene día y hora, y desde este sábado tiene también un dato nuevo. El lunes 8 de diciembre, a las 9.30 de la mañana, hora local, el parlamento de Sajonia-Anhalt, un estado del este de Alemania, se reunirá en sesión extraordinaria con un único punto en el orden del día: elegir al jefe del gobierno del estado. El candidato de Alternativa para Alemania (AfD), Ulrich Siegmund, buscará convertirse en el primer dirigente de la ultraderecha que encabeza un gobierno regional en el país desde la posguerra.
 
