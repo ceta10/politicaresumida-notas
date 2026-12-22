@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iraq-kataib-hezbola-retirada-yurf-al-sajar-policia-federal/01.jpg)
 
-El primer ministro iraquí, Ali al-Zaidi, preside una sesión del Consejo de Ministros en Bagdad, el 16 de mayo de 2026.
+El primer ministro iraquí, Ali al-Zaidi, firma el libro de honor del Pentágono antes de una reunión bilateral con el secretario de Guerra de Estados Unidos, Pete Hegseth, en Washington, el 14 de julio de 2026 (foto de archivo).
 
-Foto: Oficina de Prensa del primer ministro de Irak / Wikimedia Commons (CC BY 4.0)
+Foto: Eric Brann / Departamento de Guerra de EE. UU. (dominio público), vía Wikimedia Commons.
 
 ## EN 30 SEGUNDOS
 
