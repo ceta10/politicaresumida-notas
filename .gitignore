@@ -1,0 +1,7 @@
+
+# Control de fotos repetidas (índice generado en cada corrida)
+herramientas/indice_fotos_publicadas.json
+herramientas/descriptores_orb.npz
+herramientas/listado_fotos_publicadas.csv
+herramientas/auditoria_repeticiones.txt
+__pycache__/

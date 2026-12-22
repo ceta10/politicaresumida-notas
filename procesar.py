@@ -184,7 +184,19 @@ def procesar(docx, previas):
     return nota
 
 
+def revisar_fotos_repetidas():
+    """Antes de publicar, frena las notas de entrada/ con fotos repetidas (van a errores/).
+    Si el control no puede correr, avisa y deja seguir la publicación normal."""
+    try:
+        ruta = os.path.join(RAIZ, 'herramientas', 'revisar_fotos_entrada.py')
+        if os.path.exists(ruta):
+            subprocess.run([sys.executable, ruta, '--raiz', RAIZ], timeout=900)
+    except Exception as e:
+        print(f'AVISO: el control de fotos repetidas no pudo correr ({e}); se sigue con la publicación normal.')
+
+
 def main():
+    revisar_fotos_repetidas()
     notas = json.load(open(NOTAS, encoding='utf-8')) if os.path.exists(NOTAS) else []
     os.makedirs(os.path.join(RAIZ, 'img'), exist_ok=True)
     errores = 0
