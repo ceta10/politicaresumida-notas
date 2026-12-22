@@ -32,11 +32,11 @@ También criticó la exclusión de Sudáfrica, miembro fundador del grupo, a la 
 
 Trump, que abrió la cumbre, defendió su política comercial. Según SBT News, dijo que los aranceles benefician a las empresas porque, si producen en Estados Unidos, no los pagan.
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/1e/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216102%29.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-lula-desplante-trump-g20-doral-2.jpg)
 
-*Trump (adelante, a la izquierda) y Lula (adelante, a la derecha, con anteojos oscuros) en la foto de familia del G20 en Doral, el 14 de diciembre de 2026.*
+*De izquierda a derecha, el primer ministro de Canadá, Mark Carney; la presidenta de México, Claudia Sheinbaum, y el presidente de Brasil, Lula da Silva, en su reunión trilateral al margen del G20, el 15 de diciembre de 2026.*
 
-Foto: Ricardo Stuckert / Presidencia de Brasil (CC BY-SA 4.0), vía Wikimedia Commons.
+Foto: Lula Oficial / Wikimedia Commons (CC BY-SA 4.0).
 
 **La reunión con México y Canadá**
 

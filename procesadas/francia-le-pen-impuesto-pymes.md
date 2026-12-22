@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-le-pen-impuesto-pymes/foto1.jpg)
 
-*Marine Le Pen, el 23 de marzo de 2026.*
+*Marine Le Pen en la reunión anual del grupo Patriotas por Europa, en Mormant-sur-Vernisson (Francia), el 9 de junio de 2025 (archivo).*
 
-Foto: Elekes Andor / Wikimedia Commons (CC BY 4.0)
+Foto: Vox España / Wikimedia Commons (CC0).
 
 Entre bandejas de carne de una carnicería familiar de Reims, Marine Le Pen escuchó las quejas del dueño. Según el relato del diario Le Figaro, el comerciante le explicó que pasa más tiempo completando planillas sobre el origen de la carne, las especias y la fecha de conservación de sus productos que elaborándolos, y que muchas de esas normas fueron pensadas por gente que nunca trabajó en un taller o en una cocina. La candidata asintió y prometió suprimir las "normas inútiles".
 
