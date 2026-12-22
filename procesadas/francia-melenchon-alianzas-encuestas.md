@@ -4,7 +4,7 @@
 
 *Jean-Luc Mélenchon, segundo en los sondeos, sumó el apoyo de un pequeño partido de izquierda ecologista, negocia con el principal partido verde y le cerró la puerta a un grupo de antiguos aliados. Pero las encuestas lo muestran derrotado con amplitud por Marine Le Pen, la candidata de la ultraderecha, en la segunda vuelta del 2 de mayo, aunque el ministro de Justicia pronostica lo contrario. Lo que está en juego es quién representará a la izquierda y si tiene alguna chance de ganar.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-melenchon-alianzas-encuestas/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/francia-melenchon-alianzas-encuestas-1.jpg)
 
 *Jean-Luc Mélenchon, líder de La Francia Insumisa, la principal fuerza de la izquierda radical francesa.*
 
@@ -28,11 +28,11 @@ El frente más importante es el de Los Ecologistas, el principal partido verde d
 
 En cambio, Mélenchon rechazó cualquier acercamiento con L'Après ("Lo que viene después"), el grupo fundado en 2024 por antiguos dirigentes insumisos apartados del partido, como los diputados Clémentine Autain y Alexis Corbière, que le habían propuesto una reunión. El coordinador de La Francia Insumisa, Manuel Bompard, respondió que cree en un acuerdo "de coherencia, de lealtad, de fidelidad". Corbière replicó que "todo eso no está a la altura del momento".
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-melenchon-alianzas-encuestas/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-melenchon-alianzas-encuestas/02c.jpg)
 
-*Marine Tondelier, líder de Los Ecologistas, en 2023. El 18 de noviembre se mostró dispuesta a una coalición en torno a Mélenchon.*
+*Marine Tondelier, líder de Los Ecologistas, durante las jornadas de verano de su partido en Tours, en agosto de 2024. El 18 de noviembre se mostró dispuesta a una coalición en torno a Mélenchon.*
 
-Foto: Selbymay / Wikimedia Commons (CC BY 4.0)
+Foto: GAllegre / Wikimedia Commons (CC0)
 
 **Lo que dicen las encuestas**
 
