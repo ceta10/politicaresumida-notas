@@ -34,11 +34,11 @@ Alemania es una república federal y parlamentaria: los ciudadanos eligen el Bun
 
 Las encuestas, que miden intención de voto y no son resultados, muestran a la AfD primera: el 8 de diciembre, Forsa la situaba en el 26 % y la Unión en el 21 %; INSA, en el 28,5 % y el 20 %.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha/02b.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha/02c.jpg)
 
-*Foto de archivo del 28 de julio de 2026: Ulrich Siegmund (camisa blanca), entonces candidato de Alternativa para Alemania, en un acto de campaña en Magdeburgo.*
+*Foto de archivo de octubre de 2026: Manuela Schwesig, del SPD, jefa del gobierno de Mecklemburgo-Pomerania Occidental, en Grabow.*
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Frijfuhs / Wikimedia Commons (CC0).
 
 Sobre la naturaleza del partido hay una disputa judicial. La inteligencia interior de Sajonia-Anhalt clasifica desde 2023 a la AfD local como «extremista de derecha comprobada», según tagesschau; la AfD recurrió y el proceso está suspendido. A nivel federal, el Tribunal Administrativo de Colonia resolvió el 26 de febrero de 2026, en una medida cautelar, que el servicio federal no puede por ahora aplicarle esa clasificación hasta que se resuelva el juicio principal, con audiencia desde el 10 de marzo de 2027. El tribunal añadió, sin embargo, que subsiste una «fuerte sospecha» de tendencias contrarias al orden constitucional dentro del partido. La AfD impugna ambas clasificaciones.
 

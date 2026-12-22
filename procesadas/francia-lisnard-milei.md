@@ -4,11 +4,11 @@
 
 **El alcalde de Cannes elogió a Milei y se propone ahorrar 80.000 millones de euros el primer año, pero dice que prefiere la desbrozadora a la motosierra. En juego está cuánto Estado quedaría en Francia: Lisnard defiende uno fuerte en seguridad, justicia y defensa.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-lisnard-milei/01b.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-lisnard-milei/01c.jpg)
 
-*David Lisnard, alcalde de Cannes, durante la ceremonia del 11 de noviembre de 2024 en Cannes (foto de archivo).*
+*David Lisnard, alcalde de Cannes, recibe en el Senado francés el premio de L'Enracinement-Simone Weil, el 26 de marzo de 2024 (foto de archivo).*
 
-Foto: Abxbay / Wikimedia Commons (CC0).
+Foto: Gaulliste12224456I9 / Wikimedia Commons (CC0).
 
 El 1 de diciembre, Javier Milei, presidente de Argentina desde diciembre de 2023 y líder de La Libertad Avanza, una coalición libertaria, publicó en X «FENÓMENO BARRIAL» al compartir un artículo de Politico que presentaba a David Lisnard como quien quiere llevar a Francia «la política de la motosierra» de Milei. Según el HuffPost, la expresión, primero burlona, es un elogio en boca de Milei; Sud Radio lo vio como un espaldarazo, no como un apoyo formal de campaña. Milei dijo a The Economist en 2024 que «filosóficamente» es anarcocapitalista y que «en la vida real» es minarquista; la prensa francesa lo llama ultraliberal. Lisnard, alcalde de Cannes, presidente de la Asociación de Alcaldes de Francia y de Nueva Energía, un partido de derecha liberal, alimentó la comparación y a la vez intentó ponerle límites.
 

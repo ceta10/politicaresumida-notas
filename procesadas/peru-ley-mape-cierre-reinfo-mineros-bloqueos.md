@@ -40,11 +40,11 @@ El Gobierno presentó su proyecto a la Cámara de Diputados el 19 de octubre y p
 
 El apoyo vino de Fuerza Popular, el partido de la presidenta (derecha, fundado en 2010 en torno al fujimorismo); de Renovación Popular (derecha conservadora, liderada por Rafael López Aliaga); del Partido del Buen Gobierno (se define de centro reformista); y del Partido Cívico Obras (nacionalista y reformista). Votaron en contra Juntos por el Perú (izquierda) y la senadora Mirtha Vásquez, de Ahora Nación (centroizquierda); dos senadores de esa bancada se abstuvieron.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-ley-mape-cierre-reinfo-mineros-bloqueos/02b.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-ley-mape-cierre-reinfo-mineros-bloqueos/02c.jpg)
 
-Autoridades y militares recorren una zona de minería ilegal en La Pampa, en Madre de Dios, durante una supervisión de las bases militares contra la minería ilegal, en agosto de 2019 (foto de archivo).
+Manifestantes bloquean con piedras la carretera a Ilave, en Puno, durante las protestas de enero de 2023 (foto de archivo).
 
-Foto: Ministerio de Defensa del Perú (CC BY 2.0), vía Wikimedia Commons.
+Foto: Rodrigo Chillitupa / Voice of America, vía Wikimedia Commons (dominio público).
 
 **Una semana de bloqueos**
 

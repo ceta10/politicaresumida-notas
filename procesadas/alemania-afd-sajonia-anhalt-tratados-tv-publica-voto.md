@@ -6,11 +6,11 @@
 
 Ulrich Siegmund, de 36 años, jefe del gobierno de ese estado del este de Alemania desde el 8 de diciembre y dirigente de la AfD, aceptó una fecha más lejana para su primera gran medida: sacar a su estado de los tratados interestatales que dan base legal a la radiotelevisión pública. Su grupo presentó la moción el jueves 10 de diciembre y el Landtag la tratará el miércoles 16. El resultado depende de votos de otros partidos y, si se aprueba, irá probablemente a los tribunales.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-afd-sajonia-anhalt-tratados-tv-publica-voto/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-afd-sajonia-anhalt-tratados-tv-publica-voto/01c.jpg)
 
-Ulrich Siegmund (AfD), jefe de gobierno de Sajonia-Anhalt, en un acto en Magdeburgo, el 28 de julio de 2026.
+Sahra Wagenknecht, fundadora del BSW, cuando era candidata de Die Linke, en un acto de campaña en Hannover, el 11 de junio de 2017 (archivo).
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Ferran Cornellà / Wikimedia Commons (CC BY-SA 4.0).
 
 **Qué se debate y cuándo**
 

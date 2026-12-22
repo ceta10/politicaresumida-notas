@@ -4,11 +4,11 @@
 
 **El parlamento de ese estado del este de Alemania votó este miércoles a favor de un pedido de la ultraderechista AfD para preparar la cancelación de siete tratados que sostienen la radio y la televisión públicas. Los tratados siguen vigentes, pero es un primer paso formal de ese gobierno.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-landtag-afd-bsw-cancelar-tv-publica/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-landtag-afd-bsw-cancelar-tv-publica/01c.jpg)
 
-Ulrich Siegmund, hoy jefe de gobierno de Sajonia-Anhalt, en un puesto de campaña de la AfD en el centro de Magdeburgo, el 28 de julio de 2026.
+Sahra Wagenknecht, fundadora del BSW, cuando era jefa del grupo parlamentario de Die Linke, en el congreso de ese partido en Leipzig, el 10 de junio de 2018 (archivo).
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Ferran Cornellà / Wikimedia Commons (CC BY-SA 4.0)
 
 El parlamento del estado alemán de Sajonia-Anhalt, en el este del país, aprobó este miércoles 16 de diciembre de 2026 un pedido de la bancada de Alternativa para Alemania (AfD) para encaminar la cancelación de los tratados interestatales que regulan la radiotelevisión pública. Votaron a favor 43 de los 82 diputados presentes y 39 en contra, según coinciden Tagesschau, el noticiero de la cadena pública ARD, y los diarios Welt y FAZ. Los votos a favor fueron de la AfD y del BSW (Bündnis Sahra Wagenknecht, «Alianza Sahra Wagenknecht»).
 

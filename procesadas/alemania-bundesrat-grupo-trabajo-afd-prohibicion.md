@@ -4,11 +4,11 @@
 
 **Doce de los 16 estados alemanes votaron en la cámara que los representa a favor de crear un grupo de trabajo entre el Gobierno federal y los estados para analizar si hay bases para pedir que se prohíba la AfD. El partido ultraderechista gobierna desde este mes Sajonia-Anhalt.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-bundesrat-grupo-trabajo-afd-prohibicion/01b.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-bundesrat-grupo-trabajo-afd-prohibicion/01c.jpg)
 
-Ulrich Siegmund, de la AfD, en un acto de campaña en Magdeburgo, el 28 de julio de 2026 (archivo).
+Markus Söder, jefe del gobierno de Baviera y líder de la CSU, en el Presseclub de Múnich, el 27 de enero de 2025 (archivo). Baviera votó en contra de la resolución del Bundesrat.
 
-Foto: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)
+Foto: Michael Lucan / Wikimedia Commons (CC BY-SA 3.0 de)
 
 ## EN 30 SEGUNDOS
 
