@@ -4,9 +4,9 @@
 
 **Tras la muerte de tres militares salvadoreños en combate contra pandillas en Haití, el presidente garantizó el regreso voluntario de las tropas y la Asamblea Legislativa aprobó 11,9 millones de dólares extra para equipamiento militar entre reclamos opositores.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-fondo-soldados-haiti-refuerzo-defensa/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-fondo-soldados-haiti-refuerzo-defensa/01d.jpg)
 
-El presidente de El Salvador, Nayib Bukele, durante un acto oficial en el Palacio Nacional de San Salvador en enero de 2026.
+El presidente de El Salvador, Nayib Bukele, durante la presentación del Plan Control Territorial, en julio de 2019 (archivo).
 
 Foto: Casa Presidencial de El Salvador (CC0).
 
@@ -28,9 +28,9 @@ Con las tres muertes del 15 de diciembre, El Salvador acumula seis bajas militar
 
 Más de 2.000 soldados salvadoreños permanecen desplegados en territorio haitiano desde octubre. El envío de tropas buscó reforzar las operaciones contra las pandillas armadas y rastrear a cuatro militares salvadoreños que integraban la Fuerza de Supresión de Pandillas y fueron emboscados el 18 de octubre en Croix-des-Bouquets, a unos 12 kilómetros de Puerto Príncipe. Dos meses después, su paradero continúa sin esclarecerse.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-fondo-soldados-haiti-refuerzo-defensa/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/el-salvador-bukele-fondo-soldados-haiti-refuerzo-defensa/02d.jpg)
 
-De izquierda a derecha, el ministro de Defensa René Merino Monroy, el fiscal general Rodolfo Delgado, el presidente Nayib Bukele y el ministro de Seguridad Gustavo Villatoro en mayo de 2026.
+El presidente Nayib Bukele analiza con su gabinete la segunda fase del Plan Control Territorial, en julio de 2019 (archivo).
 
 Foto: Casa Presidencial de El Salvador (CC0).
 

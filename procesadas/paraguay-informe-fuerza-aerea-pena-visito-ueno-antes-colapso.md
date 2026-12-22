@@ -4,11 +4,11 @@
 
 **El registro de vuelos que la Fuerza Aérea Paraguaya envió al Senado muestra que el entonces presidente viajó en el helicóptero presidencial hasta un predio frente a la casa matriz del banco, horas antes de que se conociera su intervención. El motivo no figura en el documento.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-informe-fuerza-aerea-pena-visito-ueno-antes-colapso/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-informe-fuerza-aerea-pena-visito-ueno-antes-colapso/01d.jpg)
 
-Santiago Peña, expresidente de Paraguay, en Asunción el 30 de junio de 2026, durante la cumbre del Mercosur (archivo).
+Santiago Peña, expresidente de Paraguay, durante su visita a Taiwán, el 8 de mayo de 2026 (archivo).
 
-Foto: Presidencia de la República del Ecuador (dominio público).
+Foto: Wang Yu Ching / Oficina de la Presidencia de Taiwán / Wikimedia Commons (CC BY 4.0).
 
 ## EN 30 SEGUNDOS
 

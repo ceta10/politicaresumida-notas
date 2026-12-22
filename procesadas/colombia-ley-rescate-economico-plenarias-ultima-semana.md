@@ -4,11 +4,11 @@
 
 **Desde el martes, el Senado y la Cámara de Colombia debaten el último tramo de la Ley de Rescate Económico, con nuevos impuestos y recortes para cubrir un déficit fiscal. Las sesiones ordinarias terminan el miércoles 16 y se prevén sesiones extraordinarias.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/01d.jpg)
 
-El presidente Abelardo de la Espriella, en una imagen de su campaña de 2026.
+El presidente Abelardo de la Espriella, durante una entrevista en la campaña presidencial de 2026 (archivo).
 
-Foto: Abelardo de la Espriella / Defensores de la Patria (CC0), vía Wikimedia Commons.
+Foto: Abelardo de la Espriella (CC0), vía Wikimedia Commons.
 
 El Congreso de Colombia entra en la semana decisiva para la reforma tributaria y de ajuste del gasto que impulsa el presidente Abelardo de la Espriella. El proyecto, llamado Ley de Rescate Económico, debía ser anunciado este lunes 14 de diciembre en las plenarias del Senado y de la Cámara de Representantes para empezar a debatirse el martes 15. Las sesiones ordinarias terminan el miércoles 16 y, según Caracol Radio y El Espectador, es muy probable que el Gobierno convoque sesiones extraordinarias para completar la votación.
 
@@ -20,11 +20,11 @@ De la Espriella, abogado y empresario, asumió el 7 de agosto de 2026. Llegó po
 
 En el Congreso, la coalición oficialista suma 58 de las 103 bancas del Senado y 108 de las 183 de la Cámara, según el diario El Nuevo Siglo. La integran el Centro Democrático (derecha, fundado por el expresidente Álvaro Uribe), los partidos Conservador, Liberal, de la U y Cambio Radical, entre otros. El Pacto Histórico, que tiene 26 senadores con la banca de la oposición, quedó en la oposición, y la Alianza Verde, de centro, se declaró independiente.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/colombia-ley-rescate-economico-plenarias-ultima-semana/02d.jpg)
 
-El presidente De la Espriella con el secretario de Estado de EE. UU., Marco Rubio, en Colombia, el 8 de septiembre de 2026.
+El presidente Abelardo de la Espriella, junto al secretario de Estado de EE. UU., Marco Rubio, y otras autoridades, en Barranquilla, el 8 de septiembre de 2026.
 
-Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público), vía Wikimedia Commons.
+Foto: Departamento de Estado de EE. UU. (dominio público), vía Wikimedia Commons.
 
 El Gobierno tiene a Washington como socio: el 8 de septiembre recibió al secretario de Estado estadounidense, Marco Rubio, del Partido Republicano, de derecha, según el Departamento de Estado.
 
