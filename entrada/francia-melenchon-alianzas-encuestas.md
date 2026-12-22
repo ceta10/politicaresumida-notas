@@ -4,7 +4,7 @@
 
 *Jean-Luc Mélenchon, segundo en los sondeos, sumó el apoyo de un pequeño partido de izquierda ecologista, negocia con el principal partido verde y le cerró la puerta a un grupo de antiguos aliados. Pero las encuestas lo muestran derrotado con amplitud por Marine Le Pen, la candidata de la ultraderecha, en la segunda vuelta del 2 de mayo, aunque el ministro de Justicia pronostica lo contrario. Lo que está en juego es quién representará a la izquierda y si tiene alguna chance de ganar.*
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/francia-melenchon-alianzas-encuestas/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/img/francia-melenchon-alianzas-encuestas-1.jpg)
 
 *Jean-Luc Mélenchon, líder de La Francia Insumisa, la principal fuerza de la izquierda radical francesa.*
 
