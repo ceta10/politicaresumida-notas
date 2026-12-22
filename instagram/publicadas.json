@@ -1,753 +1,753 @@
 [
- {
-  "nota": "peru-senado-comision-defensa-reinfo",
-  "fecha": "2026-12-10T16:25:23-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-fed-sube-tasas-trump-warsh",
-  "fecha": "2026-12-10T16:25:47-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-senado-financiamiento-cierre-gobierno-iran",
-  "fecha": "2026-12-10T16:26:03-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-vox-recurso-voto-exterior-credenciales",
-  "fecha": "2026-12-10T16:26:18-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-vox-critica-pacto-ppe-socialistas-bruselas",
-  "fecha": "2026-12-10T16:26:35-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-trump-orden-pacto-nacional-delito-violento",
-  "fecha": "2026-12-10T21:06:23-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-judaismo-unido-torah-acuerdo-eisenkot",
-  "fecha": "2026-12-10T21:22:45-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-bennett-voto-en-contra-gabinete-seguridad-eisenkot",
-  "fecha": "2026-12-10T21:33:34-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "paraguay-senado-confirma-director-itaipu-zarate-ueno-bank",
-  "fecha": "2026-12-10T21:43:30-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha",
-  "fecha": "2026-12-10T21:54:21-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "espana-vox-critica-pacto-ppe-socialistas-bruselas",
-   "estados-unidos-fed-sube-tasas-trump-warsh",
-   "peru-senado-comision-defensa-reinfo",
-   "israel-judaismo-unido-torah-acuerdo-eisenkot",
-   "brasil-senado-pec-ajuste-fiscal-lula"
-  ],
-  "fecha": "2026-12-10T22:09:35-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "espana-ue-aplaza-presupuesto-enero-pedido-de-sanchez",
-  "fecha": "2026-12-10T22:42:05-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-andalucia-pp-acepta-vox-impuestos-verdes-ong",
-  "fecha": "2026-12-11T09:00:20-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-eurocamara-aplaza-acuerdo-gibraltar-pedido-pp-vox",
-  "fecha": "2026-12-11T09:03:05-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-camara-rebelion-republicana-defensa-espionaje",
-  "fecha": "2026-12-11T09:05:47-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-camara-poderes-guerra-iran-cuarta-resolucion",
-  "fecha": "2026-12-11T09:08:30-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-eisenkot-asume-primer-ministro-confianza-knesset-58-5",
-  "fecha": "2026-12-11T09:11:12-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-gobierno-pide-aplazar-voto-sanciones-delcy-rodriguez",
-  "fecha": "2026-12-11T14:59:56-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-tribunal-pentagono-castigo-senador-kelly",
-  "fecha": "2026-12-11T15:02:45-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "peru-diputados-censura-canciller-espa",
-  "fecha": "2026-12-11T15:05:32-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-conclave-oposicion-bachelet-boric-cut",
-  "fecha": "2026-12-11T15:08:20-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-traspaso-netanyahu-eisenkot-renuncia-embajador-eeuu",
-  "fecha": "2026-12-11T15:11:18-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-kast-nombra-rolando-vivienda-arenas-vocero-gabinete",
-  "fecha": "2026-12-11T19:20:50-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-netanyahu-oposicion-barkat-pide-renuncia-likud",
-  "fecha": "2026-12-11T19:22:04-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "reino-unido-suspende-visas-visita-eritreos-mahmood",
-  "fecha": "2026-12-11T19:23:23-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "arabia-saudita-hutis-torre-del-reino-riad-bombardeos-yemen",
-  "fecha": "2026-12-11T19:24:40-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "uruguay-parlamento-empata-65-censura-ministra-lustemberg",
-  "fecha": "2026-12-11T19:26:01-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-puigdemont-regresa-cataluna-amnistia-independencia",
-  "fecha": "2026-12-12T20:00:34-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-trump-firma-prorroga-gastos-evita-cierre",
-  "fecha": "2026-12-12T20:01:21-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-kast-plan-salida-voluntaria-migrantes-irregulares",
-  "fecha": "2026-12-12T20:02:07-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-netanyahu-protesta-kaplan-ayalon-detenidos",
-  "fecha": "2026-12-12T20:02:57-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-empresas-vuelven-financiar-campanas-supremo",
-  "fecha": "2026-12-12T20:03:45-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-jec-rechaza-recursos-vox-voto-exterior-cera",
-  "fecha": "2026-12-12T21:06:19-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-g20-miami-trump-cumbre-doral-xi-sudafrica",
-  "fecha": "2026-12-12T21:08:48-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-liberman-detencion-administrativa-colonos-katz",
-  "fecha": "2026-12-12T21:11:10-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "paraguay-oposicion-pacto-candidato-unico-2028",
-  "fecha": "2026-12-12T21:13:36-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "reino-unido-burnham-publica-54-actos-manchester-city",
-   "francia-campana-ultramar-macron-melenchon-le-pen",
-   "alemania-afd-sajonia-anhalt-tratados-tv-publica-voto",
-   "arabia-saudita-acuerdo-nuclear-trump-condicion-israel",
-   "uruguay-frente-amplio-agrupacion-gobierno-pereira"
-  ],
-  "fecha": "2026-12-12T21:14:55-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "espana-sanchez-feijoo-reunion-moncloa-traspaso-poderes",
-  "fecha": "2026-12-13T09:06:19-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-luisiana-balotaje-cierra-mapa-camara-260-175",
-  "fecha": "2026-12-13T09:08:43-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-eisenkot-comision-estatal-7-octubre-gabinete",
-  "fecha": "2026-12-13T09:11:06-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "el-salvador-elecciones-2027-bukele-tercer-mandato",
-  "fecha": "2026-12-13T09:21:26-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-puigdemont-regreso-impacto-politica-espana-cataluna",
-  "fecha": "2026-12-13T09:23:48-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-archivos-mitterrand-gonzalez-gal-guerra-sucia",
-  "fecha": "2026-12-13T14:59:31-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-tillis-pide-salida-lutnick-escandalo-nvidia",
-  "fecha": "2026-12-13T15:01:55-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "peru-ley-mape-cierre-reinfo-mineros-bloqueos",
-  "fecha": "2026-12-13T15:05:05-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre",
-  "fecha": "2026-12-13T15:07:27-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-shin-bet-red-contrabando-armas-siria-soldados",
-  "fecha": "2026-12-13T15:09:43-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-pp-vox-pacto-gobierno-remigracion-23-diciembre",
-  "fecha": "2026-12-13T20:59:22-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-democratas-filadelfia-convencion-2028",
-  "fecha": "2026-12-13T21:01:46-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-liberman-shkedi-ley-reclutamiento-60-dias",
-  "fecha": "2026-12-13T21:04:08-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-supremo-escala-5x2-aplazamiento-16-diciembre",
-  "fecha": "2026-12-13T21:06:30-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "cuba-crisis-politica-regimen-diaz-canel-poder",
-  "fecha": "2026-12-13T21:08:46-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "francia-ecologistas-aliados-melenchon-tondelier-se-retira",
-   "alemania-spd-schwesig-nominada-heil-bloqueado-copresidencia",
-   "reino-unido-lores-tope-donaciones-reform-sindicatos",
-   "iraq-bagdad-erbil-ejercito-frontera-acuerdo-petroleo",
-   "uruguay-censura-lustemberg-empate-asamblea-general"
-  ],
-  "fecha": "2026-12-13T21:11:07-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "espana-muere-maragall-alcalde-olimpico-presidente-estatut",
-  "fecha": "2026-12-14T09:01:50-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-casa-blanca-audiencia-lisa-cook-fed",
-  "fecha": "2026-12-14T09:04:27-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-gabinete-aprueba-comision-estatal-7-octubre",
-  "fecha": "2026-12-14T09:06:44-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "colombia-ley-rescate-economico-plenarias-ultima-semana",
-  "fecha": "2026-12-14T09:09:00-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-g20-doral-putin-video-brasil-declaracion",
-  "fecha": "2026-12-14T13:46:54-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-sanchez-feijoo-equipo-conjunto-traspaso-vox-moncloa",
-  "fecha": "2026-12-14T13:48:20-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-decretos-sanchez-22-dic-impuesto-banca-pnv",
-  "fecha": "2026-12-14T15:02:38-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-tregua-navidad-ucrania-putin-g20",
-  "fecha": "2026-12-14T15:04:58-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-corte-suprema-diez-mandamientos-escuelas",
-  "fecha": "2026-12-14T15:07:14-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-kast-aprobacion-minima-conclave-cerro-castillo",
-  "fecha": "2026-12-14T15:09:30-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-presupuesto-defensa-185-mil-millones-2027",
-  "fecha": "2026-12-14T15:11:46-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-indulto-exfiscal-garcia-ortiz-gobierno-en-funciones",
-  "fecha": "2026-12-14T21:05:04-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-g20-acuerdos-comerciales-vietnam-india",
-  "fecha": "2026-12-14T21:07:27-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-ue-kallas-lapid-sanciones-reinicio-relaciones",
-  "fecha": "2026-12-14T21:09:50-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "costa-rica-corte-rechaza-apartar-fiscal-general-fernandez",
-  "fecha": "2026-12-14T21:12:13-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "reino-unido-rusia-ciberataque-energia-fsb-sanciones",
-   "francia-cuatro-mociones-rechazadas-ingresos-presupuesto-2027",
-   "alemania-bsw-apoya-afd-cancelar-tratados-tv-publica",
-   "libano-hezbola-bloqueo-banco-central-explosivos",
-   "nicaragua-ortega-hospitalizado-grave-murillo-sucesion"
-  ],
-  "fecha": "2026-12-14T21:13:42-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "venezuela-delcy-rodriguez-indulto-mil-presos-politicos",
-  "fecha": "2026-12-14T23:49:32-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "venezuela-delcy-rodriguez-estados-unidos-sospechas-caida-mad",
-  "fecha": "2026-12-14T23:50:00-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "venezuela-maria-corina-machado-regreso-relacion-delcy-rodrig",
-  "fecha": "2026-12-14T23:50:28-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "venezuela-delcy-rodriguez-indulto-mil-presos-politicos",
-  "fecha": "2026-12-15T00:16:41-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-gobierno-aprueba-subida-pensiones-3-5-por-ciento-2027",
-  "fecha": "2026-12-15T09:06:40-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-california-corte-newsom-penas-de-muerte",
-  "fecha": "2026-12-15T09:09:03-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-super-pacs-gasto-externo-legislativas-2026",
-  "fecha": "2026-12-15T09:11:24-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-knesset-deroga-ley-fiscal-general-baharav-miara",
-  "fecha": "2026-12-15T09:13:47-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "guatemala-estado-de-sitio-escuintla-san-marcos-congreso",
-  "fecha": "2026-12-15T09:16:09-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-kitchen-condena-fernandez-diaz-12-anos",
-  "fecha": "2026-12-15T14:59:08-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-g20-ruta-trump-caucaso-asia-central",
-  "fecha": "2026-12-15T15:01:31-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional",
-  "fecha": "2026-12-15T15:03:48-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-eisenkot-congelar-arrestos-desertores-yeshiva",
-  "fecha": "2026-12-15T15:06:09-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-lula-desplante-trump-g20-doral",
-  "fecha": "2026-12-15T15:08:31-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-mesa-congreso-23-diciembre-pp-vox-psoe-reparto",
-  "fecha": "2026-12-15T21:01:00-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-g20-declaracion-doral-sin-brasil",
-  "fecha": "2026-12-15T21:03:19-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-protesta-derecha-jerusalen-casa-ministra-lazimi",
-  "fecha": "2026-12-15T21:05:38-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "el-salvador-bukele-prorroga-fuerza-armada-seguridad-2027",
-  "fecha": "2026-12-15T21:08:00-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "uruguay-senado-sanciona-ley-competitividad",
-  "fecha": "2026-12-15T21:10:16-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "paraguay-oposicion-firma-unidad-chapa-unica-2028",
-   "francia-fechas-presidencial-2027-consulta-1-de-mayo",
-   "reino-unido-burnham-derrota-estrategica-rusia-johnson",
-   "alemania-reforma-fiscal-aplazada-2027-cdu-spd",
-   "iran-jatami-reforma-velayat-faqih-prensa-dura-acusa"
-  ],
-  "fecha": "2026-12-15T21:12:09-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "espana-fiscalia-europea-inmunidad-buxade-vox-asistentes",
-  "fecha": "2026-12-16T09:01:39-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-arco-trump-seguridad-nacional-apelacion",
-  "fecha": "2026-12-16T09:03:58-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-comisiones-kneset-coalicion-eisenkot-oposicion",
-  "fecha": "2026-12-16T09:06:16-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-stf-escala-5x2-empieza-16-diciembre",
-  "fecha": "2026-12-16T09:08:35-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-ue-prorroga-sanciones-venezuela-31-enero-feijoo",
-  "fecha": "2026-12-16T15:07:02-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-corte-suprema-trump-carroll-83-millones",
-  "fecha": "2026-12-16T15:09:21-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "peru-congreso-amplia-legislatura-caso-heber-lopez",
-  "fecha": "2026-12-16T15:11:39-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-senado-comision-hacienda-elimina-ife-cesantes",
-  "fecha": "2026-12-16T15:13:56-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-proyectil-ejercito-mata-cascos-azules-onu-siria",
-  "fecha": "2026-12-16T15:16:14-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-bruselas-lleva-tjue-temporalidad-empleo-publico",
-  "fecha": "2026-12-16T21:00:57-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-ndaa-guerra-iran-congreso-racha-65-anos",
-  "fecha": "2026-12-16T21:03:16-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "israel-revierte-recorte-reconstruccion-norte-entorno-gaza",
-  "fecha": "2026-12-16T21:05:33-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "mexico-tribunal-electoral-confirma-reglas-plurinominales",
-  "fecha": "2026-12-16T21:07:52-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": [
-   "francia-senado-derecha-centro-dejan-hemiciclo-presupuesto",
-   "reino-unido-bbc-licencia-150-libras-todos-hogares",
-   "alemania-sajonia-anhalt-landtag-afd-bsw-cancelar-tv-publica",
-   "turquia-erdogan-s400-indonesia-contactos-f35",
-   "uruguay-orsi-acuerdo-hif-global-hidrogeno-paysandu"
-  ],
-  "fecha": "2026-12-16T21:09:43-03:00",
-  "tipo": "carrusel"
- },
- {
-  "nota": "espana-udef-sede-vox-fiscalia-europea-buxade-contratos",
-  "fecha": "2026-12-17T09:02:29-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "peru-fujimori-historia-terrorismo-colegios-2027",
-  "fecha": "2026-12-17T09:54:56-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "estados-unidos-trump-veto-ley-archivos-epstein",
-  "fecha": "2026-12-17T12:52:59-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "brasil-congreso-presupuesto-2027-record-enmiendas",
-  "fecha": "2026-12-17T14:59:07-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosad",
-  "fecha": "2026-12-17T15:01:37-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosad",
-  "fecha": "2026-12-17T15:01:44-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "chile-senado-sala-rechaza-ife-cesantes-vuelve-camara",
-  "fecha": "2026-12-17T15:54:02-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "peru-por-que-presidente-corea-del-sur-visita-lee-jae-myung",
-  "fecha": "2026-12-17T21:06:35-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-puigdemont-renuncia-escano-parlament-mas-calle",
-  "fecha": "2026-12-18T09:00:34-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "argentina-paquete-explosivo-sede-ypf-horacio-marin",
-  "fecha": "2026-12-18T09:53:55-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "peru-fujimori-moyano-ministra-desarrollo-inclusion-social",
-  "fecha": "2026-12-18T12:57:23-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "estados-unidos-senado-aprueba-ley-agricola-farm-bill",
-  "fecha": "2026-12-18T15:08:02-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "chile-kast-cuarto-cambio-gabinete-schalper-ramirez",
-  "fecha": "2026-12-18T15:54:21-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "brasil-boulos-erika-hilton-se-afilian-pt-acto-lula",
-  "fecha": "2026-12-18T21:05:49-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "argentina-paquete-explosivo-sede-ypf-horacio-marin",
-  "fecha": "2026-12-19T01:09:45-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-jueza-ilegal-detencion-migrantes-guantanamo",
-  "fecha": "2026-12-19T09:07:41-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-psoe-lideres-piden-armengol-liderar-partido",
-  "fecha": "2026-12-19T09:53:45-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "peru-vizcarra-justicia-confirma-condena-14-anos-carcel",
-  "fecha": "2026-12-19T12:52:30-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "chile-los-bronces-paralizada-alerta-sanitaria-nuevo-derrame",
-  "fecha": "2026-12-19T14:59:53-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-puigdemont-renuncia-escano-parlament-mas-calle",
-  "fecha": "2026-12-19T15:54:22-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "el-salvador-juicio-masivo-563-barrio-18-pide-cadena-perpetua",
-  "fecha": "2026-12-19T21:02:18-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-senado-paquete-salud-bipartidista-trump",
-  "fecha": "2026-12-20T09:06:18-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "peru-defensoria-respalda-demanda-lima-lopez-aliaga-alcaldia",
-  "fecha": "2026-12-20T09:52:37-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "israel-gabinete-aprueba-plan-exenciones-ultraortodoxos",
-  "fecha": "2026-12-20T12:55:26-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "chile-schalper-plantea-revisar-ley-40-horas",
-  "fecha": "2026-12-20T15:05:08-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-pp-vox-pacto-gobierno-remigracion-23-diciembre",
-  "fecha": "2026-12-20T15:26:04-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-lula-confirma-audo-faleiro-canciller-nuevo-gobierno",
-  "fecha": "2026-12-20T15:51:43-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "hungria-the-economist-pais-del-ano-2026-fin-era-orban",
-  "fecha": "2026-12-20T18:59:20-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "hungria-the-economist-pais-del-ano-2026-fin-era-orban",
-  "fecha": "2026-12-20T18:59:37-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "paraguay-informe-fuerza-aerea-pena-visito-ueno-antes-colapso",
-  "fecha": "2026-12-20T21:01:11-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "francia-el-milei-frances-david-lisnard",
-  "fecha": "2026-12-21T03:16:53-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "francia-el-milei-frances-david-lisnard",
-  "fecha": "2026-12-21T03:17:14-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "espana-gobierno-indulta-exfiscal-garcia-ortiz-inhabilitacion",
-  "fecha": "2026-12-21T09:01:19-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-vance-abucheado-americafest-turning-point",
-  "fecha": "2026-12-21T09:55:48-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "israel-eisenkot-sisi-primera-llamada-telefonica-gaza",
-  "fecha": "2026-12-21T12:57:26-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "chile-senado-aprueba-insistencia-reforma-retencion-migrantes",
-  "fecha": "2026-12-21T15:04:25-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "brasil-toffoli-avala-aplazar-reforma-tributaria-marzo",
-  "fecha": "2026-12-21T15:58:54-03:00",
-  "tipo": "historia"
- },
- {
-  "nota": "paraguay-diputados-sanciona-nano-pytyvo-ayuda-damnificados",
-  "fecha": "2026-12-21T20:58:10-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "espana-pnv-junts-apoyan-prorroga-impuesto-banca",
-  "fecha": "2026-12-22T09:06:13-03:00",
-  "tipo": "feed"
- },
- {
-  "nota": "estados-unidos-congreso-control-exportacion-chips-ia",
-  "fecha": "2026-12-22T09:54:33-03:00",
-  "tipo": "historia"
- }
+  {
+    "nota": "peru-senado-comision-defensa-reinfo",
+    "fecha": "2026-12-10T16:25:23-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-fed-sube-tasas-trump-warsh",
+    "fecha": "2026-12-10T16:25:47-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-senado-financiamiento-cierre-gobierno-iran",
+    "fecha": "2026-12-10T16:26:03-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-vox-recurso-voto-exterior-credenciales",
+    "fecha": "2026-12-10T16:26:18-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-vox-critica-pacto-ppe-socialistas-bruselas",
+    "fecha": "2026-12-10T16:26:35-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-trump-orden-pacto-nacional-delito-violento",
+    "fecha": "2026-12-10T21:06:23-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-judaismo-unido-torah-acuerdo-eisenkot",
+    "fecha": "2026-12-10T21:22:45-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-bennett-voto-en-contra-gabinete-seguridad-eisenkot",
+    "fecha": "2026-12-10T21:33:34-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "paraguay-senado-confirma-director-itaipu-zarate-ueno-bank",
+    "fecha": "2026-12-10T21:43:30-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "alemania-estados-rechazan-cooperar-primer-jefe-ultraderecha",
+    "fecha": "2026-12-10T21:54:21-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "espana-vox-critica-pacto-ppe-socialistas-bruselas",
+      "estados-unidos-fed-sube-tasas-trump-warsh",
+      "peru-senado-comision-defensa-reinfo",
+      "israel-judaismo-unido-torah-acuerdo-eisenkot",
+      "brasil-senado-pec-ajuste-fiscal-lula"
+    ],
+    "fecha": "2026-12-10T22:09:35-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "espana-ue-aplaza-presupuesto-enero-pedido-de-sanchez",
+    "fecha": "2026-12-10T22:42:05-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-andalucia-pp-acepta-vox-impuestos-verdes-ong",
+    "fecha": "2026-12-11T09:00:20-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-eurocamara-aplaza-acuerdo-gibraltar-pedido-pp-vox",
+    "fecha": "2026-12-11T09:03:05-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-camara-rebelion-republicana-defensa-espionaje",
+    "fecha": "2026-12-11T09:05:47-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-camara-poderes-guerra-iran-cuarta-resolucion",
+    "fecha": "2026-12-11T09:08:30-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-eisenkot-asume-primer-ministro-confianza-knesset-58-5",
+    "fecha": "2026-12-11T09:11:12-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-gobierno-pide-aplazar-voto-sanciones-delcy-rodriguez",
+    "fecha": "2026-12-11T14:59:56-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-tribunal-pentagono-castigo-senador-kelly",
+    "fecha": "2026-12-11T15:02:45-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "peru-diputados-censura-canciller-espa",
+    "fecha": "2026-12-11T15:05:32-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-conclave-oposicion-bachelet-boric-cut",
+    "fecha": "2026-12-11T15:08:20-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-traspaso-netanyahu-eisenkot-renuncia-embajador-eeuu",
+    "fecha": "2026-12-11T15:11:18-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-kast-nombra-rolando-vivienda-arenas-vocero-gabinete",
+    "fecha": "2026-12-11T19:20:50-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-netanyahu-oposicion-barkat-pide-renuncia-likud",
+    "fecha": "2026-12-11T19:22:04-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "reino-unido-suspende-visas-visita-eritreos-mahmood",
+    "fecha": "2026-12-11T19:23:23-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "arabia-saudita-hutis-torre-del-reino-riad-bombardeos-yemen",
+    "fecha": "2026-12-11T19:24:40-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "uruguay-parlamento-empata-65-censura-ministra-lustemberg",
+    "fecha": "2026-12-11T19:26:01-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-puigdemont-regresa-cataluna-amnistia-independencia",
+    "fecha": "2026-12-12T20:00:34-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-trump-firma-prorroga-gastos-evita-cierre",
+    "fecha": "2026-12-12T20:01:21-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-kast-plan-salida-voluntaria-migrantes-irregulares",
+    "fecha": "2026-12-12T20:02:07-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-netanyahu-protesta-kaplan-ayalon-detenidos",
+    "fecha": "2026-12-12T20:02:57-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-empresas-vuelven-financiar-campanas-supremo",
+    "fecha": "2026-12-12T20:03:45-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-jec-rechaza-recursos-vox-voto-exterior-cera",
+    "fecha": "2026-12-12T21:06:19-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-g20-miami-trump-cumbre-doral-xi-sudafrica",
+    "fecha": "2026-12-12T21:08:48-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-liberman-detencion-administrativa-colonos-katz",
+    "fecha": "2026-12-12T21:11:10-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "paraguay-oposicion-pacto-candidato-unico-2028",
+    "fecha": "2026-12-12T21:13:36-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "reino-unido-burnham-publica-54-actos-manchester-city",
+      "francia-campana-ultramar-macron-melenchon-le-pen",
+      "alemania-afd-sajonia-anhalt-tratados-tv-publica-voto",
+      "arabia-saudita-acuerdo-nuclear-trump-condicion-israel",
+      "uruguay-frente-amplio-agrupacion-gobierno-pereira"
+    ],
+    "fecha": "2026-12-12T21:14:55-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "espana-sanchez-feijoo-reunion-moncloa-traspaso-poderes",
+    "fecha": "2026-12-13T09:06:19-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-luisiana-balotaje-cierra-mapa-camara-260-175",
+    "fecha": "2026-12-13T09:08:43-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-eisenkot-comision-estatal-7-octubre-gabinete",
+    "fecha": "2026-12-13T09:11:06-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "el-salvador-elecciones-2027-bukele-tercer-mandato",
+    "fecha": "2026-12-13T09:21:26-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-puigdemont-regreso-impacto-politica-espana-cataluna",
+    "fecha": "2026-12-13T09:23:48-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-archivos-mitterrand-gonzalez-gal-guerra-sucia",
+    "fecha": "2026-12-13T14:59:31-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-tillis-pide-salida-lutnick-escandalo-nvidia",
+    "fecha": "2026-12-13T15:01:55-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "peru-ley-mape-cierre-reinfo-mineros-bloqueos",
+    "fecha": "2026-12-13T15:05:05-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre",
+    "fecha": "2026-12-13T15:07:27-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-shin-bet-red-contrabando-armas-siria-soldados",
+    "fecha": "2026-12-13T15:09:43-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-pp-vox-pacto-gobierno-remigracion-23-diciembre",
+    "fecha": "2026-12-13T20:59:22-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-democratas-filadelfia-convencion-2028",
+    "fecha": "2026-12-13T21:01:46-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-liberman-shkedi-ley-reclutamiento-60-dias",
+    "fecha": "2026-12-13T21:04:08-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-supremo-escala-5x2-aplazamiento-16-diciembre",
+    "fecha": "2026-12-13T21:06:30-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "cuba-crisis-politica-regimen-diaz-canel-poder",
+    "fecha": "2026-12-13T21:08:46-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "francia-ecologistas-aliados-melenchon-tondelier-se-retira",
+      "alemania-spd-schwesig-nominada-heil-bloqueado-copresidencia",
+      "reino-unido-lores-tope-donaciones-reform-sindicatos",
+      "iraq-bagdad-erbil-ejercito-frontera-acuerdo-petroleo",
+      "uruguay-censura-lustemberg-empate-asamblea-general"
+    ],
+    "fecha": "2026-12-13T21:11:07-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "espana-muere-maragall-alcalde-olimpico-presidente-estatut",
+    "fecha": "2026-12-14T09:01:50-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-casa-blanca-audiencia-lisa-cook-fed",
+    "fecha": "2026-12-14T09:04:27-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-gabinete-aprueba-comision-estatal-7-octubre",
+    "fecha": "2026-12-14T09:06:44-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "colombia-ley-rescate-economico-plenarias-ultima-semana",
+    "fecha": "2026-12-14T09:09:00-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-g20-doral-putin-video-brasil-declaracion",
+    "fecha": "2026-12-14T13:46:54-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-sanchez-feijoo-equipo-conjunto-traspaso-vox-moncloa",
+    "fecha": "2026-12-14T13:48:20-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-decretos-sanchez-22-dic-impuesto-banca-pnv",
+    "fecha": "2026-12-14T15:02:38-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-tregua-navidad-ucrania-putin-g20",
+    "fecha": "2026-12-14T15:04:58-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-corte-suprema-diez-mandamientos-escuelas",
+    "fecha": "2026-12-14T15:07:14-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-kast-aprobacion-minima-conclave-cerro-castillo",
+    "fecha": "2026-12-14T15:09:30-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-presupuesto-defensa-185-mil-millones-2027",
+    "fecha": "2026-12-14T15:11:46-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-indulto-exfiscal-garcia-ortiz-gobierno-en-funciones",
+    "fecha": "2026-12-14T21:05:04-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-g20-acuerdos-comerciales-vietnam-india",
+    "fecha": "2026-12-14T21:07:27-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-ue-kallas-lapid-sanciones-reinicio-relaciones",
+    "fecha": "2026-12-14T21:09:50-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "costa-rica-corte-rechaza-apartar-fiscal-general-fernandez",
+    "fecha": "2026-12-14T21:12:13-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "reino-unido-rusia-ciberataque-energia-fsb-sanciones",
+      "francia-cuatro-mociones-rechazadas-ingresos-presupuesto-2027",
+      "alemania-bsw-apoya-afd-cancelar-tratados-tv-publica",
+      "libano-hezbola-bloqueo-banco-central-explosivos",
+      "nicaragua-ortega-hospitalizado-grave-murillo-sucesion"
+    ],
+    "fecha": "2026-12-14T21:13:42-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "venezuela-delcy-rodriguez-indulto-mil-presos-politicos",
+    "fecha": "2026-12-14T23:49:32-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "venezuela-delcy-rodriguez-estados-unidos-sospechas-caida-mad",
+    "fecha": "2026-12-14T23:50:00-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "venezuela-maria-corina-machado-regreso-relacion-delcy-rodrig",
+    "fecha": "2026-12-14T23:50:28-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "venezuela-delcy-rodriguez-indulto-mil-presos-politicos",
+    "fecha": "2026-12-15T00:16:41-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-gobierno-aprueba-subida-pensiones-3-5-por-ciento-2027",
+    "fecha": "2026-12-15T09:06:40-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-california-corte-newsom-penas-de-muerte",
+    "fecha": "2026-12-15T09:09:03-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-super-pacs-gasto-externo-legislativas-2026",
+    "fecha": "2026-12-15T09:11:24-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-knesset-deroga-ley-fiscal-general-baharav-miara",
+    "fecha": "2026-12-15T09:13:47-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "guatemala-estado-de-sitio-escuintla-san-marcos-congreso",
+    "fecha": "2026-12-15T09:16:09-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-kitchen-condena-fernandez-diaz-12-anos",
+    "fecha": "2026-12-15T14:59:08-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-g20-ruta-trump-caucaso-asia-central",
+    "fecha": "2026-12-15T15:01:31-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional",
+    "fecha": "2026-12-15T15:03:48-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-eisenkot-congelar-arrestos-desertores-yeshiva",
+    "fecha": "2026-12-15T15:06:09-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-lula-desplante-trump-g20-doral",
+    "fecha": "2026-12-15T15:08:31-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-mesa-congreso-23-diciembre-pp-vox-psoe-reparto",
+    "fecha": "2026-12-15T21:01:00-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-g20-declaracion-doral-sin-brasil",
+    "fecha": "2026-12-15T21:03:19-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-protesta-derecha-jerusalen-casa-ministra-lazimi",
+    "fecha": "2026-12-15T21:05:38-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "el-salvador-bukele-prorroga-fuerza-armada-seguridad-2027",
+    "fecha": "2026-12-15T21:08:00-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "uruguay-senado-sanciona-ley-competitividad",
+    "fecha": "2026-12-15T21:10:16-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "paraguay-oposicion-firma-unidad-chapa-unica-2028",
+      "francia-fechas-presidencial-2027-consulta-1-de-mayo",
+      "reino-unido-burnham-derrota-estrategica-rusia-johnson",
+      "alemania-reforma-fiscal-aplazada-2027-cdu-spd",
+      "iran-jatami-reforma-velayat-faqih-prensa-dura-acusa"
+    ],
+    "fecha": "2026-12-15T21:12:09-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "espana-fiscalia-europea-inmunidad-buxade-vox-asistentes",
+    "fecha": "2026-12-16T09:01:39-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-arco-trump-seguridad-nacional-apelacion",
+    "fecha": "2026-12-16T09:03:58-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-comisiones-kneset-coalicion-eisenkot-oposicion",
+    "fecha": "2026-12-16T09:06:16-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-stf-escala-5x2-empieza-16-diciembre",
+    "fecha": "2026-12-16T09:08:35-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-ue-prorroga-sanciones-venezuela-31-enero-feijoo",
+    "fecha": "2026-12-16T15:07:02-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-corte-suprema-trump-carroll-83-millones",
+    "fecha": "2026-12-16T15:09:21-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "peru-congreso-amplia-legislatura-caso-heber-lopez",
+    "fecha": "2026-12-16T15:11:39-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-senado-comision-hacienda-elimina-ife-cesantes",
+    "fecha": "2026-12-16T15:13:56-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-proyectil-ejercito-mata-cascos-azules-onu-siria",
+    "fecha": "2026-12-16T15:16:14-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-bruselas-lleva-tjue-temporalidad-empleo-publico",
+    "fecha": "2026-12-16T21:00:57-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-ndaa-guerra-iran-congreso-racha-65-anos",
+    "fecha": "2026-12-16T21:03:16-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "israel-revierte-recorte-reconstruccion-norte-entorno-gaza",
+    "fecha": "2026-12-16T21:05:33-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "mexico-tribunal-electoral-confirma-reglas-plurinominales",
+    "fecha": "2026-12-16T21:07:52-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": [
+      "francia-senado-derecha-centro-dejan-hemiciclo-presupuesto",
+      "reino-unido-bbc-licencia-150-libras-todos-hogares",
+      "alemania-sajonia-anhalt-landtag-afd-bsw-cancelar-tv-publica",
+      "turquia-erdogan-s400-indonesia-contactos-f35",
+      "uruguay-orsi-acuerdo-hif-global-hidrogeno-paysandu"
+    ],
+    "fecha": "2026-12-16T21:09:43-03:00",
+    "tipo": "carrusel"
+  },
+  {
+    "nota": "espana-udef-sede-vox-fiscalia-europea-buxade-contratos",
+    "fecha": "2026-12-17T09:02:29-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "peru-fujimori-historia-terrorismo-colegios-2027",
+    "fecha": "2026-12-17T09:54:56-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "estados-unidos-trump-veto-ley-archivos-epstein",
+    "fecha": "2026-12-17T12:52:59-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "brasil-congreso-presupuesto-2027-record-enmiendas",
+    "fecha": "2026-12-17T14:59:07-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosad",
+    "fecha": "2026-12-17T15:01:37-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosad",
+    "fecha": "2026-12-17T15:01:44-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "chile-senado-sala-rechaza-ife-cesantes-vuelve-camara",
+    "fecha": "2026-12-17T15:54:02-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "peru-por-que-presidente-corea-del-sur-visita-lee-jae-myung",
+    "fecha": "2026-12-17T21:06:35-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-puigdemont-renuncia-escano-parlament-mas-calle",
+    "fecha": "2026-12-18T09:00:34-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "argentina-paquete-explosivo-sede-ypf-horacio-marin",
+    "fecha": "2026-12-18T09:53:55-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "peru-fujimori-moyano-ministra-desarrollo-inclusion-social",
+    "fecha": "2026-12-18T12:57:23-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "estados-unidos-senado-aprueba-ley-agricola-farm-bill",
+    "fecha": "2026-12-18T15:08:02-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "chile-kast-cuarto-cambio-gabinete-schalper-ramirez",
+    "fecha": "2026-12-18T15:54:21-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "brasil-boulos-erika-hilton-se-afilian-pt-acto-lula",
+    "fecha": "2026-12-18T21:05:49-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "argentina-paquete-explosivo-sede-ypf-horacio-marin",
+    "fecha": "2026-12-19T01:09:45-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-jueza-ilegal-detencion-migrantes-guantanamo",
+    "fecha": "2026-12-19T09:07:41-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-psoe-lideres-piden-armengol-liderar-partido",
+    "fecha": "2026-12-19T09:53:45-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "peru-vizcarra-justicia-confirma-condena-14-anos-carcel",
+    "fecha": "2026-12-19T12:52:30-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "chile-los-bronces-paralizada-alerta-sanitaria-nuevo-derrame",
+    "fecha": "2026-12-19T14:59:53-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-puigdemont-renuncia-escano-parlament-mas-calle",
+    "fecha": "2026-12-19T15:54:22-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "el-salvador-juicio-masivo-563-barrio-18-pide-cadena-perpetua",
+    "fecha": "2026-12-19T21:02:18-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-senado-paquete-salud-bipartidista-trump",
+    "fecha": "2026-12-20T09:06:18-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "peru-defensoria-respalda-demanda-lima-lopez-aliaga-alcaldia",
+    "fecha": "2026-12-20T09:52:37-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "israel-gabinete-aprueba-plan-exenciones-ultraortodoxos",
+    "fecha": "2026-12-20T12:55:26-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "chile-schalper-plantea-revisar-ley-40-horas",
+    "fecha": "2026-12-20T15:05:08-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-pp-vox-pacto-gobierno-remigracion-23-diciembre",
+    "fecha": "2026-12-20T15:26:04-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-lula-confirma-audo-faleiro-canciller-nuevo-gobierno",
+    "fecha": "2026-12-20T15:51:43-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "hungria-the-economist-pais-del-ano-2026-fin-era-orban",
+    "fecha": "2026-12-20T18:59:20-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "hungria-the-economist-pais-del-ano-2026-fin-era-orban",
+    "fecha": "2026-12-20T18:59:37-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "paraguay-informe-fuerza-aerea-pena-visito-ueno-antes-colapso",
+    "fecha": "2026-12-20T21:01:11-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "francia-el-milei-frances-david-lisnard",
+    "fecha": "2026-12-21T03:16:53-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "francia-el-milei-frances-david-lisnard",
+    "fecha": "2026-12-21T03:17:14-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "espana-gobierno-indulta-exfiscal-garcia-ortiz-inhabilitacion",
+    "fecha": "2026-12-21T09:01:19-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-vance-abucheado-americafest-turning-point",
+    "fecha": "2026-12-21T09:55:48-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "israel-eisenkot-sisi-primera-llamada-telefonica-gaza",
+    "fecha": "2026-12-21T12:57:26-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "chile-senado-aprueba-insistencia-reforma-retencion-migrantes",
+    "fecha": "2026-12-21T15:04:25-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "brasil-toffoli-avala-aplazar-reforma-tributaria-marzo",
+    "fecha": "2026-12-21T15:58:54-03:00",
+    "tipo": "historia"
+  },
+  {
+    "nota": "paraguay-diputados-sanciona-nano-pytyvo-ayuda-damnificados",
+    "fecha": "2026-12-21T20:58:10-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "espana-pnv-junts-apoyan-prorroga-impuesto-banca",
+    "fecha": "2026-12-22T09:06:13-03:00",
+    "tipo": "feed"
+  },
+  {
+    "nota": "estados-unidos-congreso-control-exportacion-chips-ia",
+    "fecha": "2026-12-22T09:54:33-03:00",
+    "tipo": "historia"
+  }
 ]
