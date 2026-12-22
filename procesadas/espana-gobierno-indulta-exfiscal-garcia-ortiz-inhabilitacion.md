@@ -40,9 +40,9 @@ Según la memoria a la que accedieron El País y elDiario.es, el Ejecutivo dice 
 
 Sobre la equidad, el Gobierno argumenta que las filtraciones de documentos judiciales o fiscales son frecuentes y rara vez se persiguen penalmente, lo que convierte la sentencia en «una respuesta judicial absolutamente infrecuente». La Sala de lo Penal del Supremo, en cambio, informó en contra en junio y sostuvo que «los hechos fueron graves». Como ese informe no fue favorable, la ley solo permitía un indulto parcial.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-gobierno-indulta-exfiscal-garcia-ortiz-inhabilitacion/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-gobierno-indulta-exfiscal-garcia-ortiz-inhabilitacion/02r.jpg)
 
-El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, durante su reunión sobre el traspaso de poderes en la Moncloa, el 14 de diciembre de 2026.
+Pedro Sánchez, presidente del Gobierno en funciones, de espaldas, saluda a Alberto Núñez Feijóo, líder del Partido Popular, al inicio de su reunión sobre el traspaso de poderes en la Moncloa, el 14 de diciembre de 2026.
 
 Foto: Pool Moncloa / Fernando Calvo y Borja Puig de la Bellacasa. Ministerio de la Presidencia, Gobierno de España, vía Wikimedia Commons (licencia de atribución de La Moncloa).
 

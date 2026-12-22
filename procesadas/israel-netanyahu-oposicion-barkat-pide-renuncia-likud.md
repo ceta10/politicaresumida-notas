@@ -4,11 +4,11 @@
 
 **En la sesión del Parlamento israelí que vota la confianza al gobierno de Gadi Eisenkot, el primer ministro saliente, Benjamin Netanyahu, del partido de derecha Likud, dijo que liderará la oposición. Su ministro de Economía, Nir Barkat, le pidió dejar el liderazgo del Likud. Resultado sin confirmar.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-netanyahu-oposicion-barkat-pide-renuncia-likud/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-netanyahu-oposicion-barkat-pide-renuncia-likud/01r.jpg)
 
-*Foto de archivo del 14 de noviembre de 2022: Gadi Eisenkot, exjefe del Ejército israelí y jefe del partido Yashar, que busca asumir como primer ministro.*
+*Gadi Eisenkot, exjefe del Ejército israelí y líder del partido Yashar, estrecha la mano del viceprimer ministro Yoram Cohen durante una reunión, en diciembre de 2026.*
 
-Foto: Ronen Horesh / Archivo de la Knéset / Wikimedia Commons (CC BY-SA 4.0).
+Foto: QuietQuail / Wikimedia Commons (CC0).
 
 La sesión especial de la Knéset, el Parlamento israelí, empezó este jueves 10 de diciembre a las 17:30 hora local. Su objetivo es votar la confianza al gobierno de Gadi Eisenkot, jefe de Yashar, partido de centroderecha según la BBC y con 27 de las 120 bancas. Hasta la última actualización verificable en los medios consultados, a las 19:54 hora de Israel, la votación nominal no había terminado. Los medios israelíes la esperaban para alrededor de las 21:00, y The Times of Israel advertía que podía extenderse hasta la noche. Por eso esta nota no informa el resultado: las cifras de votos que circulan son proyecciones. Lo que sí está confirmado es lo que pasó en el pleno y dentro del Likud.
 

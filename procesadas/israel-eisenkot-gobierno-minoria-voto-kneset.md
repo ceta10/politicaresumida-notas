@@ -38,11 +38,11 @@ La ley no exige 61 votos a favor. Como explica el Instituto Israelí de la Democ
 
 Eisenkot lo llamó “gobierno de emergencia”. Según Ynet, su bloque minoritario suma 47 votos: Yashar 27, Yesh Atid —otra vez independiente— 5, Los Demócratas 8 e Israel Beitenu 7, según The Times of Israel y Ynet. La prensa proyecta que le alcanzaría con el apoyo externo de Ra’am, partido islamista conservador, y la abstención de la Lista Conjunta, alianza árabe de socialistas y nacionalistas; The Times of Israel, en cambio, informa que ambos estarían dispuestos a votar a favor si hace falta. Con los siete de Judaísmo Unido de la Torá, que sigue negociando, llegaría a 54. Kahana recibió la carta el lunes, pero no constaba que hubiera notificado al pleno ni fijado la fecha. Si lo hace el lunes, The Times of Israel e Israel Hayom sitúan el tope el 14, y un explicativo de The Times of Israel, el domingo 13. No hay fecha oficial de jura: medios hebreos citados por The Times of Israel y The Guardian dicen que no será antes del jueves 10; Israel Hayom menciona también el domingo 13.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-gobierno-minoria-voto-kneset/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-eisenkot-gobierno-minoria-voto-kneset/02r.jpg)
 
-*Las 120 bancas del Parlamento israelí, con las posiciones anunciadas al 7 de diciembre.*
+*Gadi Eisenkot, en el centro, entonces ministro del gobierno de emergencia, junto al secretario de Estado de Estados Unidos, Antony Blinken, y el ministro Benny Gantz, en Tel Aviv, el 8 de febrero de 2024 (foto de archivo).*
 
-Crédito: Gráfico: Política Resumida
+Crédito: Departamento de Estado de Estados Unidos / Wikimedia Commons (dominio público).
 
 ## Gobiernos de rotación
 

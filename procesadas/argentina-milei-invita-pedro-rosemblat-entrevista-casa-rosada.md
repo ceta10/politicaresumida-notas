@@ -32,11 +32,11 @@ El intercambio empezó el miércoles 16, cuando Gelatina publicó en X un fragme
 
 En la charla con sus compañeros, Rosemblat dijo que, si tenía que ir a la Casa Rosada, «obviamente» iría, pero planteó que la entrevista fuera en vivo. También mencionaron que Guillermo Francos había estado en Gelatina. Francos fue jefe de Gabinete de Milei entre junio de 2024 y noviembre de 2025, y hoy es director titular de YPF, según la propia empresa. El 10 de diciembre, Bardeo.news recogió declaraciones suyas en el stream de Gelatina.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosada/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-milei-invita-pedro-rosemblat-entrevista-casa-rosada/02r.jpg)
 
-Javier Milei y el secretario del Tesoro de Estados Unidos, Scott Bessent, en una conferencia de prensa en la Casa Rosada, el 14 de abril de 2025.
+Scott Bessent, secretario del Tesoro de Estados Unidos, durante una conferencia de prensa en la Casa Blanca, el 28 de mayo de 2026 (foto de archivo).
 
-Foto: Casa Rosada (CC BY 2.5 AR)
+Foto: Casa Blanca / Wikimedia Commons (dominio público).
 
 **Quién es Pedro Rosemblat**
 

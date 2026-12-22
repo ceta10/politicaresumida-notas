@@ -4,11 +4,11 @@
 
 **Agentes de la UDEF, la unidad policial contra los delitos económicos, requirieron este jueves en Madrid documentación a Vox por un presunto fraude con fondos del Parlamento Europeo que afecta al eurodiputado Jorge Buxadé. Ocurrió el día en que el partido estaba citado por primera vez en La Moncloa.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-udef-sede-vox-fiscalia-europea-buxade-contratos/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-udef-sede-vox-fiscalia-europea-buxade-contratos/01r.jpg)
 
-Santiago Abascal, presidente de Vox, durante un debate electoral en noviembre de 2026 (archivo).
+Santiago Abascal, presidente de Vox, en el escenario de la sede nacional del partido durante la noche electoral del 29 de noviembre de 2026.
 
-Foto: Vox España / Wikimedia Commons (CC0)
+Foto: Vox España / Wikimedia Commons (CC0).
 
 ## EN 30 SEGUNDOS
 

@@ -34,11 +34,11 @@ Las «emendas parlamentares» son partidas del presupuesto cuyo destino indican 
 
 El texto aprobado reserva 57.400 millones de reales para las enmiendas individuales, de bancadas estatales y de comisiones, y otros 11.300 millones que quedan bajo gestión del Ejecutivo, aunque los indican los legisladores. En total, 68.700 millones, un récord, según G1, CNN Brasil y UOL. Estadão calcula el total en 68.900 millones. El proyecto del Gobierno reservaba 44.800 millones, según CNN Brasil y Estadão.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-congreso-presupuesto-2027-record-enmiendas/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/brasil-congreso-presupuesto-2027-record-enmiendas/02r.jpg)
 
-El presidente Lula da Silva entre el presidente del Senado, Davi Alcolumbre (izquierda), y el presidente de la Cámara de Diputados, Hugo Motta, en el Palacio de la Alvorada, el 26 de octubre de 2026.
+Foto de archivo del 26 de agosto de 2026: el presidente Lula da Silva, en el centro, junto a los presidentes del Senado, Davi Alcolumbre, y de la Cámara de Diputados, Hugo Motta, durante un desayuno en el Palacio de la Alvorada.
 
-Foto: Ricardo Stuckert / Presidencia de Brasil (CC BY-SA 4.0).
+Foto: Ricardo Stuckert / Lula Oficial / Wikimedia Commons (CC BY-SA 4.0).
 
 La paradoja es que la enmienda constitucional del ajuste fiscal, promulgada el 11 de diciembre, ordena un recorte del 10 % en esas partidas cuando sube la deuda pública en relación con el PIB. El texto no lo aplica: el recorte quedará a cargo del Ejecutivo durante la ejecución del presupuesto en 2027, según CNN Brasil, UOL y Estadão.
 

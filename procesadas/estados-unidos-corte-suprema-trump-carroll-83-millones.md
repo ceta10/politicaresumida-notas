@@ -37,9 +37,9 @@ Estos son los principales hitos:
 - **Abril de 2025:** ya en el segundo mandato de Trump, la entonces fiscal general **Pam Bondi** intenta volver a certificar que actuó como presidente. La Corte de Apelaciones del Segundo Circuito lo rechaza porque la ley exige hacerlo antes del juicio.
 - **Junio de 2026:** la Corte Suprema se niega a revisar la condena de 5 millones de Carroll II, que no involucraba actos cometidos durante la presidencia.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Supreme_Court_of_the_United_States_-_Roberts_Court_2022.jpg/1280px-Supreme_Court_of_the_United_States_-_Roberts_Court_2022.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-corte-suprema-trump-carroll-83-millones/02r.jpg)
 
-Los nueve integrantes de la Corte Suprema de Estados Unidos, en la foto oficial de 2022.
+Los nueve jueces de la Corte Suprema de Estados Unidos, en la foto oficial de la composición vigente entre octubre de 2020 y junio de 2022.
 
 Foto: Fred Schilling / Colección de la Corte Suprema de Estados Unidos (dominio público).
 

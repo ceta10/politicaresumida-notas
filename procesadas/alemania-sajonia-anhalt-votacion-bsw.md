@@ -48,11 +48,11 @@ La votación tuvo costo. Treinta afiliados anunciaron su salida en una declaraci
 
 Las reacciones fueron duras desde todos los costados. La jefa del grupo de los Verdes en el Bundestag, el Parlamento federal, Britta Haßelmann, afirmó que el BSW "se despidió definitivamente del espectro de los partidos democráticos". El dirigente de La Izquierda Dietmar Bartsch dijo al diario Rheinische Post que el final del BSW "como fuerza relevante" es previsible. Desde la propia AfD, Stephan Brandner, uno de los responsables de la organización de su grupo en el Bundestag, dijo al mismo diario que la decisión es "buena para la democracia parlamentaria", pero sostuvo que "el proyecto BSW ya está muerto" y dudó de que el partido cumpla lo resuelto.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-votacion-bsw/03.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/alemania-sajonia-anhalt-votacion-bsw/03r.jpg)
 
-*La sede regional de la radiotelevisión pública MDR en Magdeburgo, capital de Sajonia-Anhalt.*
+*Sahra Wagenknecht, fundadora del BSW, habla con un micrófono en la mano durante un acto por los diez años de Die Linke, en 2017 (archivo).*
 
-Foto: Torsten Maue / Wikimedia Commons (CC BY)
+Foto: Ferran Cornellà / Wikimedia Commons (CC BY-SA 4.0).
 
 **La primera prueba: la radiotelevisión pública**
 

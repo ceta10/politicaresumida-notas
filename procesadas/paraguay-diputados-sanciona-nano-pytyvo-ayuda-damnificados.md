@@ -36,11 +36,11 @@ Las dudas apuntan al ministro de Desarrollo Social, Miguel Tadeo Rojas, del Part
 
 El diputado independiente Raúl Benítez dijo que la ley podría convertirse en «una herramienta más» para que Rojas la capitalice política y partidariamente, según ABC Color. El liberal Federico «Fredy» Franco preguntó si el objetivo es «direccionar las compras de los alimentos hacia una sola empresa», según Última Hora. Son opiniones de legisladores, no hechos probados.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-diputados-sanciona-nano-pytyvo-ayuda-damnificados/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-diputados-sanciona-nano-pytyvo-ayuda-damnificados/02r.jpg)
 
-Pedro Alliana, actual presidente de Paraguay, cuando era vicepresidente, junto al secretario de Estado de Estados Unidos, Marco Rubio, en Washington, el 4 de agosto de 2025.
+Pedro Alliana, actual presidente de Paraguay, entonces presidente de la Cámara de Diputados, junto al embajador de Taiwán en Paraguay, Diego Chou, en mayo de 2018 (foto de archivo).
 
-Foto: Freddie Everett / Departamento de Estado de Estados Unidos (dominio público).
+Foto: Embajada de Taiwán en Paraguay, vía Wikimedia Commons (licencia de atribución).
 
 El liberal Adrián «Billy» Vaesken calculó que, con 30.000 millones de guaraníes, solo se cubriría a unas 100.000 personas, y que atender a los cerca de 150.000 damnificados estimados requeriría unos 450.000 millones, según Última Hora. La diputada Rocío Vallejo, del Partido Patria Querida, de centroderecha, propuso una rendición de cuentas periódica.
 

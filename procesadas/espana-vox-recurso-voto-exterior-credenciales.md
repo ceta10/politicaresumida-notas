@@ -32,11 +32,11 @@ En A Coruña, según la resolución que recoge El Constitucional, el PP fue la l
 
 La Junta Electoral Central es el organismo superior de la administración electoral. La componen ocho magistrados del Tribunal Supremo y cinco catedráticos propuestos por los partidos con representación en el Congreso. La ley electoral le da un plazo corto: tras oír a las partes durante un máximo de dos días, debe resolver al día siguiente, y las juntas proclaman después a los electos dentro del día siguiente. Fuentes del organismo citadas por EFE prevén resolver los recursos que lleguen entre el viernes 11 y el martes 15 de diciembre. Hasta la madrugada del jueves 10, según La Vanguardia y RTVE, la Junta no se había pronunciado y la reapertura de la oficina del Congreso estaba prevista para las 9:30.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-vox-recurso-voto-exterior-credenciales/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-vox-recurso-voto-exterior-credenciales/02r.jpg)
 
-*Foto de archivo del 30 de enero de 2026, en Zagreb: Alberto Núñez Feijóo, presidente del Partido Popular, en la reunión de líderes del Partido Popular Europeo.*
+*Foto de archivo del 31 de enero de 2026, en Zagreb: Alberto Núñez Feijóo, presidente del Partido Popular, sentado a una mesa durante la reunión de líderes del Partido Popular Europeo.*
 
-Foto: Partido Popular Europeo / Flickr (CC BY 4.0).
+Foto: Partido Popular Europeo / Wikimedia Commons (CC BY 4.0).
 
 Si Vox quiere seguir, le queda el recurso contencioso-electoral ante la Sala de lo Contencioso-Administrativo del Tribunal Supremo, que debe presentarse en los tres días siguientes a la proclamación. Aun si se probaran irregularidades en alguna mesa, la ley dispone que no hay nueva votación cuando su resultado no altera la atribución de escaños en la circunscripción.
 

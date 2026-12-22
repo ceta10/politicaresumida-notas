@@ -4,11 +4,11 @@
 
 **El Partido Nacional quiere que Carlos Negro rinda cuentas ante la Comisión Permanente del Parlamento por la suba de homicidios, después de un ataque a tiros en Joaquín Suárez (Canelones). El presidente Yamandú Orsi lo respalda, pero el 73 % desaprueba su gestión en seguridad, según una encuesta.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-oposicion-citara-negro-homicidios-joaquin-suarez/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/uruguay-oposicion-citara-negro-homicidios-joaquin-suarez/01r.jpg)
 
-El ministro del Interior de Uruguay, Carlos Negro, durante una comparecencia en el Parlamento el 9 de abril de 2026.
+El ministro del Interior de Uruguay, Carlos Negro, habla durante el lanzamiento del operativo Verano Azul, el 7 de diciembre de 2026.
 
-Foto: Departamento de Fotografía del Parlamento del Uruguay / Wikimedia Commons (CC BY 2.0).
+Foto: Juan Manuel Ramos / Intendencia de Montevideo, vía Wikimedia Commons (CC BY-SA 4.0).
 
 La seguridad volvió al centro de la política uruguaya. Dos adolescentes de 14 años murieron y otras cuatro personas resultaron heridas en un ataque a tiros en Joaquín Suárez, una ciudad de unos 10.000 habitantes del departamento de Canelones, al norte de Montevideo. Este lunes 14 de diciembre, el diputado Pablo Abdala, del Partido Nacional (centroderecha), anunció que convocará al ministro del Interior, Carlos Negro, ante la Comisión Permanente del Parlamento para que explique las cifras de homicidios y la estrategia del Gobierno. Los partidos de la Coalición Republicana, el bloque opositor, reclaman cambios de fondo al gobierno del presidente Yamandú Orsi, del Frente Amplio (FA), una coalición de izquierda.
 

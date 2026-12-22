@@ -38,11 +38,11 @@ La crítica más visible del día llegó desde Presidente Hayes, en el Chaco. Un
 
 Tras la difusión del video, el presidente del Congreso Nacional, el senador colorado Basilio «Bachi» Núñez, de Honor Colorado, la corriente interna del expresidente Horacio Cartes, fue al lugar, donde se refugian familias de Nanawa, Falcón y Nueva Asunción. Núñez dijo que el presidente le prometió «toda la infraestructura para la gente». Una joven damnificada le reclamó haberlos «dejado completamente solos».
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-inundaciones-34593-familias-criticas-albergues/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-inundaciones-34593-familias-criticas-albergues/02r.jpg)
 
-Soledad Núñez, intendenta de Asunción, durante el Foro Económico Mundial en Dalian, China, en 2019, cuando ya había dejado el Ministerio de Vivienda.
+Soledad Núñez, hoy intendenta de Asunción, cuando era ministra de Vivienda de Paraguay, durante la conferencia anual de la CAF organizada por el Inter-American Dialogue, en septiembre de 2016 (foto de archivo).
 
-Foto: Greg Beadle / Foro Económico Mundial (CC BY 2.0).
+Foto: Inter-American Dialogue / Wikimedia Commons (CC BY 2.0).
 
 La senadora Esperanza Martínez, médica y líder de la bancada del Partido Participación Ciudadana, de centroizquierda, advirtió que la emergencia puede derivar en una crisis sanitaria en los refugios. Pidió un plan sostenido de atención y reclamó baños, duchas y recolección de residuos en los albergues, según Última Hora y El Nacional. También cuestionó la falta de previsión ante El Niño, según El Nacional.
 

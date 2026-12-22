@@ -47,11 +47,11 @@ Lo que transformó un trámite anual en una pelea es la **guerra con Irán**. Es
 
 Los demócratas condicionan su apoyo a que la ley incluya límites a esas operaciones. El 9 de diciembre, el diputado **Adam Smith**, demócrata de Washington, y otros legisladores de su partido presentaron una enmienda para prohibir fondos para operaciones militares contra Irán sin autorización del Congreso, con excepciones defensivas. El Comité de Reglas, de mayoría republicana, la rechazó por 5 a 7, según el mismo portal.
 
-![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Hakeem_Jeffries_and_Chuck_Schumer_press_conference.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-ndaa-guerra-iran-congreso-racha-65-anos/02r.jpg)
 
-Hakeem Jeffries y Chuck Schumer, líderes demócratas en la Cámara de Representantes y en el Senado, frente a la Casa Blanca, el 29 de septiembre de 2025.
+El presidente Joe Biden recibe en el Despacho Oval a los líderes del Congreso, entre ellos Chuck Schumer (segundo desde la izquierda) y Hakeem Jeffries (derecha), el 16 de mayo de 2023 (foto de archivo).
 
-Foto: Oficina de Hakeem Jeffries (dominio público).
+Foto: Casa Blanca / Wikimedia Commons (dominio público).
 
 «La razón por la que la ley no avanza es que nos negamos a aportar un centavo más para la guerra imprudente y costosa que Donald Trump eligió en Irán», dijo el jefe de la minoría demócrata en la Cámara, **Hakeem Jeffries**, de Nueva York, según el diario The Hill.
 

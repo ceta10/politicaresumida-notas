@@ -36,11 +36,11 @@ Explicó que había mantenido el escaño para denunciar la «anomalía democrát
 
 Puigdemont presidió la Generalitat desde enero de 2016. El 1 de octubre de 2017 su Govern celebró un referéndum de independencia suspendido por los tribunales. El 27 de octubre, el Parlament aprobó la declaración de independencia y el Senado autorizó aplicar el artículo 155 de la Constitución, que permite al Gobierno central intervenir una comunidad autónoma. El presidente del Gobierno, Mariano Rajoy, del Partido Popular (PP, centroderecha), destituyó a Puigdemont, que se marchó a Bélgica para evitar ser detenido.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-puigdemont-renuncia-escano-parlament-mas-calle/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-puigdemont-renuncia-escano-parlament-mas-calle/02r.jpg)
 
-Salvador Illa, presidente de la Generalitat, en el Parlament durante el debate de política general, el 8 de octubre de 2024 (archivo).
+Salvador Illa, presidente de la Generalitat, entrega el Premi Internacional Catalunya a Reem Alhajajra y Yael Admi, el 15 de enero de 2026 (archivo).
 
-Foto: Govern de Catalunya, vía Wikimedia Commons (licencia de reutilización con atribución).
+Foto: Generalitat de Catalunya, vía Wikimedia Commons (CC0).
 
 La salida llegó por la política. En noviembre de 2023, Pedro Sánchez, entonces líder del Partido Socialista Obrero Español (PSOE, socialdemócrata), fue investido presidente con los votos de Junts, y a cambio se aprobó la ley de amnistía, en vigor desde el 11 de junio de 2024. El Tribunal Supremo mantuvo las órdenes de detención al excluir la malversación, pero el Tribunal Constitucional corrigió esa interpretación en octubre de 2026. El 23 de noviembre, el Supremo declaró extinguida la responsabilidad penal de Puigdemont, que volvió a Cataluña el sábado 12 de diciembre.
 

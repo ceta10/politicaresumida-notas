@@ -38,11 +38,11 @@ El ministro describió su vínculo con el ministro de Hacienda, Jorge Quiroz, ec
 
 Schalper volvió a evitar comprometerse con la meta de Hacienda de bajar el desempleo al 6,5 % al final del mandato. «No me quisiera casar con ningún número», sostuvo.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-schalper-plantea-revisar-ley-40-horas/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-schalper-plantea-revisar-ley-40-horas/02r.jpg)
 
-Jorge Quiroz, ministro de Hacienda de Chile, durante la ceremonia en la que asumió el cargo, el 11 de marzo de 2026 en Valparaíso.
+Jorge Quiroz, ministro de Hacienda de Chile, en un retrato oficial de 2026.
 
-Foto: Gobierno de Chile (CC BY 3.0 CL).
+Foto: Gobierno de Chile / Wikimedia Commons (CC BY 3.0 CL).
 
 **Cómo funciona la ley de 40 horas**
 

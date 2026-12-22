@@ -4,9 +4,9 @@
 
 **La Junta Electoral Central, el máximo órgano que vigila las elecciones en España, rechazó este sábado los 35 recursos de Vox, partido de extrema derecha, contra el voto de los residentes en el extranjero y ordenó proclamar a los diputados elegidos el 29 de noviembre.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-jec-rechaza-recursos-vox-voto-exterior-cera/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-jec-rechaza-recursos-vox-voto-exterior-cera/01r.jpg)
 
-De izquierda a derecha, Santiago Abascal (Vox), Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Ada Colau (Frente Amplio), antes del debate electoral de noviembre de 2026.
+Santiago Abascal (Vox), Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Ada Colau posan antes del debate electoral de la Academia de la Televisión, en noviembre de 2026.
 
 Foto: Vox España / Wikimedia Commons (CC0).
 

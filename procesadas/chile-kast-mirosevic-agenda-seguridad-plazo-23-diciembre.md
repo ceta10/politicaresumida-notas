@@ -4,11 +4,11 @@
 
 **El presidente José Antonio Kast prometió aprobar 30 leyes contra el crimen organizado antes del 23 de diciembre, pero solo cinco están despachadas. El Gobierno culpa al presidente de la Comisión de Constitución del Senado, quien lo niega. En juego está una promesa central de su mandato.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-kast-mirosevic-agenda-seguridad-plazo-23-diciembre/01r.jpg)
 
-El presidente José Antonio Kast, con la banda presidencial, en una imagen de marzo de 2026.
+El presidente de Chile, José Antonio Kast, habla durante la jornada de visitantes distinguidos del ejercicio Salitre 2026, en la base aérea de Cerro Moreno, en julio de 2026.
 
-Foto: Gobierno de Chile (CC BY 3.0 CL).
+Foto: Fuerza Aérea de Estados Unidos / Wikimedia Commons (dominio público).
 
 La disputa entre el Gobierno de Chile y el Senado por el ritmo de las leyes de seguridad sumó este domingo 13 de diciembre un nuevo cruce. El senador Vlado Mirosevic, del Partido Liberal (centro a centroizquierda), respondió en televisión que el presidente José Antonio Kast “faltó a la verdad” al responsabilizarlo por los retrasos. El mismo día, el ministro de Seguridad, Martín Arrau, del Partido Republicano (derecha), dijo en otro canal que en el Senado “no hay voluntad de avanzar”.
 

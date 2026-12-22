@@ -36,11 +36,11 @@ Esa instrucción llegó, al menos para uno. El rabino Yissachar Dov Rokeach, lí
 
 Sobre Porush hay versiones distintas. The Jerusalem Post informó en su última actualización, a las 5:22 de este jueves, hora de Israel, que todavía no había decidido. El Canal 14 y el sitio Hadashot 04, dos medios cercanos a la derecha, publicaron en la madrugada que sus rabinos también le ordenaron votar en contra. Hasta el cierre de esta nota, esa versión no había sido confirmada por otros medios.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-judaismo-unido-torah-acuerdo-eisenkot/03.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-judaismo-unido-torah-acuerdo-eisenkot/02r.jpg)
 
-*Foto de archivo de junio de 2026: Gadi Eisenkot, jefe del partido Yashar, que busca formar gobierno en Israel.*
+*Foto de archivo de 2015: Gadi Eisenkot, hoy líder del partido Yashar, en el centro, junto al presidente Reuven Rivlin y el jefe saliente del Estado Mayor, Benny Gantz, durante la ceremonia en que asumió como jefe del Ejército.*
 
-Foto: Yahav Trudler (Yahav Studio) / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Unidad del Portavoz del Ejército de Israel / Wikimedia Commons (CC BY-SA 3.0).
 
 Según Ynet, varios rabinos jasídicos dudan de que el esquema de servicio militar resista una revisión de la Corte Suprema.
 

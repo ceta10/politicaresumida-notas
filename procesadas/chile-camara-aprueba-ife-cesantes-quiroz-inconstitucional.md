@@ -4,10 +4,10 @@
 
 **Con 85 votos, la Cámara de Diputados de Chile incluyó dos ayudas mensuales para desempleados en la ley de reajuste de los funcionarios públicos, pese al rechazo del ministro de Hacienda. El Gobierno sostiene que solo el Presidente puede crear gasto y advierte que el conflicto puede demorar los pagos.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/chile-camara-aprueba-ife-cesantes-quiroz-inconstitucional/01r.jpg)
 
-El presidente José Antonio Kast, con la banda presidencial, el 12 de marzo de 2026.
-Foto: Gobierno de Chile (CC BY 3.0 CL).
+José Antonio Kast, con la banda presidencial, junto al presidente saliente Gabriel Boric y mandos militares durante el cambio de mando del 11 de marzo de 2026 en el Congreso, en Valparaíso.
+Foto: Gobierno de Chile / Wikimedia Commons (CC BY 3.0 CL).
 
 El Gobierno de Chile sufrió el lunes 14 de diciembre una derrota legislativa en plena discusión sobre cómo enfrentar el desempleo. La Cámara de Diputados aprobó, con votos de legisladores oficialistas, dos indicaciones (modificaciones propuestas durante la votación de un proyecto) que crean un Ingreso Familiar de Emergencia (IFE) para personas sin trabajo. El ministro de Hacienda, Jorge Quiroz, las calificó de «claramente inconstitucionales» y anunció que usará «todas las herramientas» para revertirlas, incluido un eventual recurso ante el Tribunal Constitucional, el órgano que controla que las leyes respeten la Carta Magna.
 

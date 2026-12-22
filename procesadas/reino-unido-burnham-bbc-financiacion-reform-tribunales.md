@@ -38,11 +38,11 @@ Este viernes, el líder de Reform UK, Nigel Farage, y los líderes de 22 consejo
 
 Reform UK es un partido de derecha populista, heredero del Partido del Brexit y rebautizado en 2021; algunos analistas lo ubican en la derecha radical, una clasificación discutida. Farage es diputado por Clacton.
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/reino-unido-burnham-bbc-financiacion-reform-tribunales/02.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/reino-unido-burnham-bbc-financiacion-reform-tribunales/02r.jpg)
 
-Nigel Farage, líder de Reform UK, en la Cámara de los Comunes en julio de 2024.
+Nigel Farage, líder de Reform UK, habla en un acto de campaña del partido en Trago Mills, en Devon, el 24 de junio de 2024 (foto de archivo).
 
-Foto: © House of Commons, vía Wikimedia Commons (CC BY 3.0)
+Foto: Owain Davies / Wikimedia Commons (CC BY-SA 4.0).
 
 Hay un matiz. Jonathan Gullis, líder de Newcastle-under-Lyme, de Reform, dijo a la BBC que daría la batalla judicial «con uñas y dientes», pero admitió que, si la perdía, «no pediría a los funcionarios que actúen ilegalmente». The Telegraph recordó que en febrero una campaña del propio diario y una revisión judicial de Reform obligaron al Gobierno de Starmer a abandonar su plan de postergar 30 elecciones locales; es la versión de ese diario.
 

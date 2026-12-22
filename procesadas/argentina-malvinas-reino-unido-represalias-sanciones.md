@@ -4,11 +4,11 @@
 
 **Londres redacta normas para prohibir a sus empresas acatar las sanciones argentinas y dejarlas cobrarse daños con bienes argentinos en suelo británico, según The Telegraph. Llega tras las denuncias penales del presidente Milei contra 32 directivos petroleros y antes de que Diputados intente aprobar la ley que endurece esas sanciones.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-malvinas-reino-unido-represalias-sanciones/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/argentina-malvinas-reino-unido-represalias-sanciones/01r.jpg)
 
-El primer ministro británico, Andy Burnham, al llegar a Downing Street el 20 de julio de 2026.
+El primer ministro británico, Andy Burnham, con Dan Marino y otros acompañantes, durante su visita a los Miami Dolphins en el Hard Rock Stadium de Miami, el 13 de diciembre de 2026.
 
-Foto: Simon Dawson / No 10 Downing Street (CC BY 4.0)
+Foto: Number 10 / Wikimedia Commons (Open Government Licence v3.0).
 
 El gobierno del Reino Unido trabaja en un paquete de represalias contra las sanciones que el gobierno de Javier Milei aplica a las empresas que buscan petróleo en aguas de las islas Malvinas. Lo reveló este viernes 11 de diciembre el diario británico The Telegraph, y lo recogieron, entre otros, la radio londinense LBC, la agencia turca Anadolu, Infobae y La Nación.
 

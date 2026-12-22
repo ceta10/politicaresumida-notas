@@ -38,9 +38,9 @@ La última amenaza fue una objeción de Rand Paul (senador por Kentucky, republi
 
 Votaron en contra 14 senadores: diez demócratas (el Partido Demócrata es de centroizquierda) y cuatro republicanos, según el registro oficial. Los demócratas fueron Michael Bennet, Richard Blumenthal, Cory Booker, Tammy Duckworth, Ruben Gallego, Tim Kaine, Mark Kelly, Ed Markey, Chris Van Hollen y Ron Wyden. Los republicanos fueron John Hoeven, Rand Paul, Eric Schmitt y el propio Scott. Chuck Schumer, líder de la minoría demócrata del Senado (por Nueva York), y la mayoría de su bancada votaron a favor.
 
-![](https://upload.wikimedia.org/wikipedia/commons/b/b7/Democratic_senators-elect_meet_with_Chuck_Schumer_in_November_2026.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-trump-firma-prorroga-gastos-evita-cierre/02r.jpg)
 
-Chuck Schumer, con senadores electos demócratas, en la orientación a legisladores nuevos, en noviembre de 2026.
+Chuck Schumer, jefe de la minoría demócrata en el Senado de Estados Unidos, en noviembre de 2026.
 
 Foto: Senado de EE. UU. (dominio público), vía Wikimedia Commons.
 

@@ -6,11 +6,11 @@
 
 El Senado de Paraguay otorgó el miércoles 9 de diciembre el acuerdo constitucional para que el ingeniero Hugo Zárate Chávez sea director general paraguayo de Itaipú Binacional, la central hidroeléctrica sobre el río Paraná que Paraguay comparte con Brasil. La votación fue de 28 a favor, 4 en contra y 2 abstenciones, con 34 de los 45 senadores presentes, según ABC Color y Última Hora. La propuesta la había enviado el presidente de la República, Pedro Alliana, del Partido Colorado (derecha conservadora), que gobierna desde el 6 de noviembre.
 
-![](https://upload.wikimedia.org/wikipedia/commons/f/f0/Secretary_Rubio_Meets_with_Paraguayan_Vice_President_%2855441608552%29.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-senado-confirma-director-itaipu-zarate-ueno-bank/01r.jpg)
 
-*Foto de archivo del 4 de agosto de 2026: Pedro Alliana, entonces vicepresidente y hoy presidente de Paraguay, junto al secretario de Estado de Estados Unidos, Marco Rubio.*
+*Pedro Alliana, actual presidente de Paraguay, cuando era vicepresidente, conversa con el vicepresidente de Taiwán, Lai Ching-te, durante un almuerzo en la asunción de Santiago Peña, en agosto de 2023 (foto de archivo).*
 
-Foto: Freddie Everett / Departamento de Estado de Estados Unidos / Wikimedia Commons (dominio público)
+Foto: Oficina Presidencial de Taiwán / Wikimedia Commons (CC BY 2.0).
 
 Con el mismo trámite quedaron confirmados otros tres directores paraguayos de la entidad: Luis Vellacich (técnico), Jaime Céspedes (administrativo) y Derlis Gauto (financiero). Hasta ahora ejercían de forma interina. Zárate había sido designado por decreto el 18 de noviembre, el mismo día en que Alliana apartó a su antecesor, Justo Zacarías Irún, también colorado.
 
