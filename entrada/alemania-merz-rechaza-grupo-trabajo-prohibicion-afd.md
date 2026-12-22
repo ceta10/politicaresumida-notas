@@ -28,7 +28,7 @@ La decisión enfrentó a Merz con cinco jefes de gobierno regionales de su propi
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/54/2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_%28Martin_Rulsch%29_151.jpg)
 
-El líder de la CSU y jefe de gobierno de Baviera, Markus Söder (centro izquierda), y el actual ministro del Interior, Alexander Dobrindt (centro derecha), durante la firma del pacto de coalición en Berlín, el 5 de mayo de 2025 (archivo).
+El líder de la CSU (centroderecha) y jefe de gobierno de Baviera, Markus Söder, junto al actual ministro del Interior, Alexander Dobrindt, sostienen el pacto de coalición en Berlín, el 5 de mayo de 2025 (archivo).
 
 Foto: Martin Rulsch / Wikimedia Commons (CC BY-SA 4.0)
 
