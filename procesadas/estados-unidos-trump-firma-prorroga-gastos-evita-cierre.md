@@ -40,9 +40,9 @@ Votaron en contra 14 senadores: diez demócratas (el Partido Demócrata es de ce
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/estados-unidos-trump-firma-prorroga-gastos-evita-cierre/02r.jpg)
 
-Chuck Schumer, jefe de la minoría demócrata en el Senado de Estados Unidos, en noviembre de 2026.
+Chuck Schumer, jefe de la minoría demócrata en el Senado de Estados Unidos, habla en la manifestación "Stop the SAVE Act" frente al Capitolio, en Washington, el 18 de marzo de 2026 (foto de archivo).
 
-Foto: Senado de EE. UU. (dominio público), vía Wikimedia Commons.
+Foto: G. Edward Johnson / Wikimedia Commons (CC BY 4.0).
 
 Duckworth, senadora por Illinois y veterana de la guerra de Irak, es la autora de la enmienda para prohibir el uso de fondos en operaciones ofensivas contra Irán, con excepciones para la defensa. El viernes pidió que se votara por consentimiento unánime y el republicano John Barrasso, senador por Wyoming y segundo en la conducción de su bancada, lo bloqueó, según MS NOW. Después ella votó en contra de la ley.
 

@@ -38,9 +38,9 @@ Otro factor del déficit fue la baja de 2,6 billones de guaraníes en el valor d
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/paraguay-ueno-informe-bcp-creditos-mal-clasificados/02.jpg)
 
-Pedro Alliana, actual presidente de Paraguay, cuando era vicepresidente, en agosto de 2023.
+Pedro Alliana, actual presidente de Paraguay, cuando era vicepresidente, durante la ceremonia de jura de Santiago Peña y de él mismo como vicepresidente en el Congreso, el 15 de agosto de 2023 (foto de archivo).
 
-Foto: Oficina de la Presidencia de Taiwán (CC BY 2.0).
+Foto: Lula Oficial / Wikimedia Commons (CC BY-SA 4.0).
 
 **Una crisis que derribó a un presidente**
 

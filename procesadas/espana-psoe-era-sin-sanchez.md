@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-psoe-era-sin-sanchez/foto1.jpg)
 
-*Francina Armengol, presidenta del Congreso y de la comisión provisional del PSOE, en una foto de archivo de julio de 2015.*
+*Francina Armengol, presidenta del Congreso y de la comisión provisional del PSOE, en su foto oficial de noviembre de 2015, cuando presidía el Gobierno de Baleares (archivo).*
 
-Foto: Govern de les Illes Balears / Wikimedia Commons (CC BY-SA 2.5)
+Foto: Govern de les Illes Balears / Wikimedia Commons (CC BY-SA 4.0).
 
 El Comité Federal del Partido Socialista Obrero Español (PSOE), su máximo órgano entre congresos, aprobó por unanimidad el sábado 5 de diciembre una comisión gestora de 22 personas, según El País y COPE. Es la dirección provisional tras la dimisión de Pedro Sánchez como secretario general el lunes 30 de noviembre, un día después de las elecciones. La gestora no resolvió lo esencial: cuándo se elegirá a su sucesor.
 
