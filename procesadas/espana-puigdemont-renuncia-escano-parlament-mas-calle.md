@@ -4,11 +4,11 @@
 
 **El expresidente de la Generalitat y líder de Junts, partido independentista de centroderecha, anunció desde el atril que deja su acta de diputado porque necesita «más calle que escaño». Salvador Illa, presidente catalán y socialista, le dio la bienvenida y dijo que no comparte su planteamiento.**
 
-![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-puigdemont-renuncia-escano-parlament-mas-calle/01.jpg)
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/espana-puigdemont-renuncia-escano-parlament-mas-calle/01r.jpg)
 
-Carles Puigdemont, entonces presidente de la Generalitat, vota en el Parlament la declaración de independencia, el 27 de octubre de 2017 (archivo).
+Carles Puigdemont, entonces presidente de la Generalitat, interviene en el Parlament el 10 de octubre de 2017 (archivo).
 
-Foto: Jordi Bedmar / Generalitat de Catalunya, vía Wikimedia Commons (licencia de reutilización con atribución).
+Foto: Generalitat de Catalunya, vía Wikimedia Commons (licencia de reutilización con atribución).
 
 ## EN 30 SEGUNDOS
 
