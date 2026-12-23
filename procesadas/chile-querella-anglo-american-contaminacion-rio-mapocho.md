@@ -1,6 +1,6 @@
 **CHILE · MEDIO AMBIENTE**
 
-**Chile se querella por la contaminación del Mapocho y el Gobierno no descarta racionar agua en Santiago**
+**El drama chileno por la contaminación**
 
 El Consejo de Defensa del Estado impulsó una acción penal contra dos gerentes de Anglo American por los derrames de metales tóxicos desde la mina Los Bronces al río Mapocho, mientras la Fiscalía creó un equipo especial y la autoridad ambiental presentó su tercera denuncia. El jefe global de la minera viajó a Santiago para pedir disculpas y el Ejecutivo advirtió que podrían registrarse restricciones de suministro en el verano.
 
