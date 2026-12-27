@@ -1,0 +1,5 @@
+No se pudo publicar corea-norte-kim-jong-un-inaugura-estacion-esqui-samjiyon.md.
+
+Motivo: HTTP Error 503: Backend.max_conn reached
+
+Corregí el archivo y volvé a subirlo a la carpeta entrada.
