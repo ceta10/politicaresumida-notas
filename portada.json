@@ -1,10 +1,10 @@
 {
  "fijas": {
-  "3": "espana-bildu-erc-bng-grupo-senado-naciones-soberania",
-  "4": "estados-unidos-aviones-cisterna-florida-cuba-congreso",
-  "5": "israel-folkman-invita-netanyahu-gobierno-eisenkot-unidad"
+  "3": "estados-unidos-aviones-cisterna-florida-cuba-congreso",
+  "4": "israel-folkman-invita-netanyahu-gobierno-eisenkot-unidad",
+  "5": "serbia-presidenciales-baja-participacion-sin-candidato-sns"
  },
- "apertura": "libano-israel-mata-jefe-militar-hezbola-dohat-al-hoss",
+ "apertura": "espana-bildu-erc-bng-grupo-senado-naciones-soberania",
  "relacionadasApertura": [],
- "diagrama": "emergencia"
+ "diagrama": "clasico"
 }
