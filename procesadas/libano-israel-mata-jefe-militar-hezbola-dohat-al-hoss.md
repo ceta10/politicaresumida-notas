@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/libano-israel-mata-jefe-militar-hezbola-dohat-al-hoss/01.jpg)
 
-El presidente del Líbano, Joseph Aoun (izquierda), saluda al presidente del Gobierno español, Pedro Sánchez, en la Asamblea General de la ONU, en septiembre de 2025 (archivo).
+Naim Qassem, secretario general de Hezbolá, en un atril con la bandera del Líbano, en Beirut, en 2009, cuando era el número dos del grupo (archivo).
 
-Foto: Pool Moncloa / Borja Puig de la Bellacasa, vía Wikimedia Commons (uso libre con atribución).
+Foto: Sebastian Baryli / Wikimedia Commons (CC BY 2.0)
 
 ## EN 30 SEGUNDOS
 
