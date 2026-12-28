@@ -1,10 +1,15 @@
 {
  "fijas": {
-  "3": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
-  "4": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
-  "5": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri"
+  "3": "estados-unidos-rubio-congreso-fractura-ataque-cuba",
+  "4": "cuba-diaz-canel-herido-consejo-defensa-ataque-habana",
+  "5": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+  "6": "estados-unidos-cuba-frente-legal-onu-poderes-guerra",
+  "7": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
+  "8": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "9": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri",
+  "10": "estados-unidos-ataque-militar-cuba-puerto-habana"
  },
- "apertura": "estados-unidos-ataque-militar-cuba-puerto-habana",
+ "apertura": "estados-unidos-f35-32-bombas-ataque-astillero-habana",
  "relacionadasApertura": [],
- "diagrama": "clasico"
+ "diagrama": "emergencia"
 }
