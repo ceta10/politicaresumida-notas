@@ -6,9 +6,9 @@ Seguidores de Benjamín Netanyahu, líder de la oposición, se manifestaron el s
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-protestas-derecha-tel-aviv-policias-heridos/01.jpg)
 
-Benjamín Netanyahu, líder de la oposición y presidente del Likud, en enero de 2024.
+Incidentes entre manifestantes de derecha y la Policía de Israel durante la protesta nocturna del sábado 26 de diciembre en Tel Aviv.
 
-Foto: Gobierno del Reino Unido / Wikimedia Commons (CC BY 2.0).
+Foto: tomada de redes sociales.
 
 ## EN 30 SEGUNDOS
 
