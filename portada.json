@@ -1,19 +1,21 @@
 {
  "fijas": {
-  "3": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "3": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
   "4": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
   "5": "serbia-saicic-gana-presidenciales-primera-vuelta",
-  "6": "estados-unidos-f35-32-bombas-ataque-astillero-habana",
-  "7": "estados-unidos-rubio-congreso-fractura-ataque-cuba",
-  "8": "cuba-diaz-canel-herido-consejo-defensa-ataque-habana",
-  "9": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
-  "10": "estados-unidos-cuba-frente-legal-onu-poderes-guerra",
-  "11": "estados-unidos-ataque-militar-cuba-puerto-habana",
-  "12": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
-  "13": "paraguay-tsje-fija-elecciones-2028-30-abril",
-  "14": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri"
+  "6": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
+  "7": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "8": "estados-unidos-f35-32-bombas-ataque-astillero-habana",
+  "9": "estados-unidos-rubio-congreso-fractura-ataque-cuba",
+  "10": "cuba-diaz-canel-herido-consejo-defensa-ataque-habana",
+  "11": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+  "12": "estados-unidos-cuba-frente-legal-onu-poderes-guerra",
+  "13": "estados-unidos-ataque-militar-cuba-puerto-habana",
+  "14": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
+  "15": "paraguay-tsje-fija-elecciones-2028-30-abril",
+  "16": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri"
  },
- "apertura": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
+ "apertura": "espana-abascal-comunica-rey-apoyo-investidura-feijoo",
  "relacionadasApertura": [],
  "diagrama": "clasico"
 }
