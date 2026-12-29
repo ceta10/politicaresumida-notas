@@ -1,15 +1,19 @@
 {
  "fijas": {
-  "3": "estados-unidos-rubio-congreso-fractura-ataque-cuba",
-  "4": "cuba-diaz-canel-herido-consejo-defensa-ataque-habana",
-  "5": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
-  "6": "estados-unidos-cuba-frente-legal-onu-poderes-guerra",
-  "7": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
-  "8": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
-  "9": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri",
-  "10": "estados-unidos-ataque-militar-cuba-puerto-habana"
+  "3": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "4": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
+  "5": "serbia-saicic-gana-presidenciales-primera-vuelta",
+  "6": "estados-unidos-f35-32-bombas-ataque-astillero-habana",
+  "7": "estados-unidos-rubio-congreso-fractura-ataque-cuba",
+  "8": "cuba-diaz-canel-herido-consejo-defensa-ataque-habana",
+  "9": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+  "10": "estados-unidos-cuba-frente-legal-onu-poderes-guerra",
+  "11": "estados-unidos-ataque-militar-cuba-puerto-habana",
+  "12": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
+  "13": "paraguay-tsje-fija-elecciones-2028-30-abril",
+  "14": "irak-kataib-hezbola-pausa-acciones-mediacion-amiri"
  },
- "apertura": "estados-unidos-f35-32-bombas-ataque-astillero-habana",
+ "apertura": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
  "relacionadasApertura": [],
- "diagrama": "emergencia"
+ "diagrama": "clasico"
 }
