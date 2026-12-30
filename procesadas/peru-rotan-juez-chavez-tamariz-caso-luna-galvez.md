@@ -2,7 +2,7 @@
 
 **Rotan al juez del caso contra José Luna Gálvez dos días antes del cierre del año judicial**
 
-**Wilfredo Ayala Valentín, presidente de la Corte Superior Nacional de Justicia Penal Especializada, cambió de juzgado a Jorge Chávez Tamariz, a cargo del caso contra José Luna Gálvez, fundador de Podemos Perú, partido de centroderecha. El relevo llega 48 horas antes del fin del año judicial.**
+**Wilfredo Ayala Valentín, presidente de la Corte Superior Nacional de Justicia Penal Especializada, rotó, según La República y La Lupa, a Jorge Chávez Tamariz, juez del caso contra José Luna Gálvez, fundador de Podemos Perú, partido de centroderecha. Faltaban 48 horas para terminar el año judicial.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/peru-rotan-juez-chavez-tamariz-caso-luna-galvez/01.jpg)
 
@@ -12,7 +12,7 @@ Foto: Congreso de la República del Perú, vía Wikimedia Commons (CC BY 2.0).
 
 ## EN 30 SEGUNDOS
 
-- El presidente de la corte, Wilfredo Ayala Valentín, rotó al juez Jorge Chávez Tamariz del Séptimo al Noveno Juzgado de Investigación Preparatoria Nacional.
+- El presidente de la corte, Wilfredo Ayala Valentín, rotó al juez Jorge Chávez Tamariz del Séptimo al Noveno Juzgado de Investigación Preparatoria Nacional, según La República y La Lupa.
 - Chávez Tamariz llevaba, entre otros expedientes, el caso Los Gánster de la Política, que tiene como principal implicado a José Luna Gálvez, fundador de Podemos Perú.
 - Lo reemplazará Abel Centeno Estrada. La medida se tomó 48 horas antes del fin del año judicial y del relevo en la presidencia de la corte.
 
