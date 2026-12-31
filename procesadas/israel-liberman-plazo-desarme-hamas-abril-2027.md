@@ -2,7 +2,7 @@
 
 **Liberman da hasta el 15 de abril para desarmar a Hamás antes de que Israel actúe por su cuenta**
 
-**El ministro de Defensa de Israel, Avigdor Liberman, dijo que respalda el intento de la Junta de Paz, el organismo internacional que supervisa el plan para Gaza, de desarmar a Hamás. Después de esa fecha, advirtió, su país se reserva el derecho de intervenir.**
+**El ministro de Defensa de Israel, Avigdor Liberman, respalda el intento de la Junta de Paz, el organismo internacional que supervisa el plan para Gaza, de desarmar a Hamás hasta el 15 de abril de 2027. Después de esa fecha, advirtió, su país se reserva el derecho de intervenir.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-liberman-plazo-desarme-hamas-abril-2027/01.jpg)
 
