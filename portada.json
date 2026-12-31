@@ -1,24 +1,23 @@
 {
  "fijas": {
-  "3": "estados-unidos-trump-veta-tres-leyes-bipartidistas",
-  "4": "israel-liberman-plazo-desarme-hamas-abril-2027",
-  "5": "brasil-lula-completa-gabinete-41-ministros-centro",
-  "6": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
-  "7": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
-  "8": "estados-unidos-trump-cena-escudo-americas-cuba",
-  "9": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
-  "10": "estados-unidos-onu-waltz-defiende-ataque-cuba",
-  "11": "serbia-saicic-gana-presidenciales-primera-vuelta",
-  "12": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
-  "13": "paraguay-tsje-fija-elecciones-2028-30-abril",
-  "14": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
-  "15": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
-  "16": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
-  "17": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
+  "3": "espana-feijoo-ronda-contactos-7-enero-excluye-bildu",
+  "4": "estados-unidos-trump-veta-tres-leyes-bipartidistas",
+  "5": "israel-liberman-plazo-desarme-hamas-abril-2027",
+  "6": "brasil-lula-completa-gabinete-41-ministros-centro",
+  "7": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
+  "8": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
+  "9": "estados-unidos-trump-cena-escudo-americas-cuba",
+  "10": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
+  "11": "estados-unidos-onu-waltz-defiende-ataque-cuba",
+  "12": "serbia-saicic-gana-presidenciales-primera-vuelta",
+  "13": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
+  "14": "paraguay-tsje-fija-elecciones-2028-30-abril",
+  "15": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "16": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
+  "17": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+  "18": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
  },
- "apertura": "espana-feijoo-ronda-contactos-7-enero-excluye-bildu",
- "relacionadasApertura": [
-  "espana-congreso-fija-investidura-feijoo-12-y-13-enero"
- ],
- "diagrama": "clasico"
+ "apertura": "mundo-noticias-que-marcaron-2026",
+ "relacionadasApertura": [],
+ "diagrama": "emergencia"
 }
