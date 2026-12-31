@@ -1,22 +1,24 @@
 {
  "fijas": {
-  "3": "estados-unidos-juez-truth-social-acceso-anticipado",
-  "4": "peru-rotan-juez-chavez-tamariz-caso-luna-galvez",
-  "5": "chile-no-firma-declaracion-escudo-americas-cuba",
-  "6": "israel-equipo-constitucional-constitucion-forer-kahana",
-  "7": "italia-senado-aprueba-definitivamente-presupuesto-2027",
-  "8": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
-  "9": "estados-unidos-trump-cena-escudo-americas-cuba",
-  "10": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
-  "11": "espana-abascal-comunica-rey-apoyo-investidura-feijoo",
-  "12": "estados-unidos-onu-waltz-defiende-ataque-cuba",
-  "13": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
-  "14": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
-  "15": "serbia-saicic-gana-presidenciales-primera-vuelta",
-  "16": "espana-upn-confirma-rey-apoyo-investidura-feijoo",
-  "17": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas"
+  "3": "estados-unidos-trump-veta-tres-leyes-bipartidistas",
+  "4": "israel-liberman-plazo-desarme-hamas-abril-2027",
+  "5": "brasil-lula-completa-gabinete-41-ministros-centro",
+  "6": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
+  "7": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
+  "8": "estados-unidos-trump-cena-escudo-americas-cuba",
+  "9": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
+  "10": "estados-unidos-onu-waltz-defiende-ataque-cuba",
+  "11": "serbia-saicic-gana-presidenciales-primera-vuelta",
+  "12": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
+  "13": "paraguay-tsje-fija-elecciones-2028-30-abril",
+  "14": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+  "15": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
+  "16": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+  "17": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
  },
- "apertura": "espana-congreso-fija-investidura-feijoo-12-y-13-enero",
- "relacionadasApertura": [],
+ "apertura": "espana-feijoo-ronda-contactos-7-enero-excluye-bildu",
+ "relacionadasApertura": [
+  "espana-congreso-fija-investidura-feijoo-12-y-13-enero"
+ ],
  "diagrama": "clasico"
 }
