@@ -1,9 +1,9 @@
 {
  "fijas": {
-  "3": "espana-feijoo-ronda-contactos-7-enero-excluye-bildu",
-  "4": "estados-unidos-trump-veta-tres-leyes-bipartidistas",
-  "5": "israel-liberman-plazo-desarme-hamas-abril-2027",
-  "6": "brasil-lula-completa-gabinete-41-ministros-centro",
+  "3": "estados-unidos-trump-veta-tres-leyes-bipartidistas",
+  "4": "israel-liberman-plazo-desarme-hamas-abril-2027",
+  "5": "brasil-lula-completa-gabinete-41-ministros-centro",
+  "6": "mundo-noticias-que-marcaron-2026",
   "7": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
   "8": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
   "9": "estados-unidos-trump-cena-escudo-americas-cuba",
@@ -17,7 +17,9 @@
   "17": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
   "18": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
  },
- "apertura": "mundo-noticias-que-marcaron-2026",
- "relacionadasApertura": [],
- "diagrama": "emergencia"
+ "apertura": "espana-feijoo-ronda-contactos-7-enero-excluye-bildu",
+ "relacionadasApertura": [
+  "espana-congreso-fija-investidura-feijoo-12-y-13-enero"
+ ],
+ "diagrama": "clasico"
 }
