@@ -1,8 +1,13 @@
 name: Actualizar tablero
+# Regenera datos/tablero.json. Corre con cada push a main (salvo datos/ y tablero/),
+# cada 6 horas, a mano, y cuando termina «Publicar notas» (sus pushes no disparan workflows solos).
 on:
   push:
     branches: [main]
     paths-ignore: ['datos/**', 'tablero/**']
+  workflow_run:
+    workflows: ['Publicar notas']
+    types: [completed]
   workflow_dispatch:
   schedule:
     - cron: '17 */6 * * *'
@@ -17,15 +22,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
-      - name: Generar datos del tablero
-        run: python3 herramientas/generar_tablero.py
-      - name: Guardar si cambió
+      - name: Generar y guardar si cambió
         run: |
           git config user.name "tablero-bot"
           git config user.email "tablero-bot@users.noreply.github.com"
-          git add datos/tablero.json
-          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
-          git commit -m "Tablero: actualizar datos"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 5; done
+          # Como tablero.json es generado, no se rebasea: en cada intento se parte de la
+          # última versión del servidor y se vuelve a generar desde cero.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 herramientas/generar_tablero.py
+            git add datos/tablero.json
+            if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+            git commit -q -m "Tablero: actualizar datos"
+            if git push -q origin HEAD:main; then echo "Tablero actualizado (intento $i)."; exit 0; fi
+            echo "Intento $i: main cambió mientras generaba. Reintento."
+            sleep $((i * 10))
+          done
+          echo "::error::No se pudo guardar el tablero después de 5 intentos."
           exit 1
