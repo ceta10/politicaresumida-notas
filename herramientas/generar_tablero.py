@@ -11,6 +11,12 @@ Fuentes de datos:
 """
 import json, os, re, subprocess, unicodedata
 
+# Dentro del workflow «Publicar notas» no se toca el tablero: lo regenera aparte el workflow
+# «Actualizar tablero» después de cada push. Así la publicación no choca con el tablero (1/1/2027).
+if os.environ.get('GITHUB_WORKFLOW') == 'Publicar notas':
+    print('Publicar notas: el tablero se actualiza en su propio workflow.')
+    raise SystemExit(0)
+
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(R, 'estado', 'agentes.json'), encoding='utf-8'))
 
