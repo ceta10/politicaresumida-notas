@@ -2,6 +2,8 @@ name: Publicar notas
 # Publica solo: cada vez que la redacción sube algo a entrada/, convierte las notas y las publica.
 # Espera unos minutos antes, para que lleguen también las fotos si se suben por separado.
 # Las notas en entrada/en-espera/ no se publican. También se puede correr a mano desde Actions.
+# El tablero (datos/tablero.json) NO se toca acá: lo regenera el workflow «Actualizar tablero»,
+# que corre solo cuando este termina.
 on:
   push:
     branches: [main]
@@ -38,11 +40,53 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
           git commit -q -m "Publicar notas de entrada/"
-          python3 herramientas/generar_tablero.py || true
-          git add -A
-          git diff --cached --quiet || git commit -q -m "Tablero: actualizar datos"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done
+
+          # Trae main del servidor y reaplica el commit de publicación encima.
+          # Si choca solo en datos/tablero.json (archivo generado), se queda con la versión del servidor.
+          # Si choca en cualquier otro archivo (una nota, propias.json, etc.), corta con error.
+          rebasear() {
+            git fetch -q origin main || return 1
+            if git rebase -q origin/main; then return 0; fi
+            for paso in 1 2 3 4 5 6 7 8 9 10; do
+              if [ ! -d .git/rebase-merge ] && [ ! -d .git/rebase-apply ]; then return 0; fi
+              choques=$(git diff --name-only --diff-filter=U)
+              otros=$(printf '%s\n' "$choques" | grep -v -x 'datos/tablero.json' | grep -v '^$' || true)
+              if [ -n "$otros" ]; then
+                echo "::error::Conflicto al publicar en estos archivos (no se resuelven solos):"
+                printf '%s\n' "$otros"
+                git rebase --abort
+                return 2
+              fi
+              if [ -n "$choques" ]; then
+                echo "Conflicto en datos/tablero.json: me quedo con la versión del servidor."
+                git checkout --ours -- datos/tablero.json
+                git add datos/tablero.json
+              fi
+              if ! GIT_EDITOR=true git rebase --continue >/dev/null 2>&1; then
+                if [ -z "$(git diff --name-only --diff-filter=U)" ]; then
+                  GIT_EDITOR=true git rebase --skip >/dev/null 2>&1 || true
+                fi
+              fi
+            done
+            echo "::error::El rebase no terminó."
+            git rebase --abort || true
+            return 1
+          }
+
+          for i in 1 2 3 4 5; do
+            if git push -q origin HEAD:main; then
+              echo "Notas publicadas (intento $i)."
+              exit 0
+            fi
+            echo "Intento $i: el servidor tiene cambios nuevos. Los traigo y reintento."
+            r=0
+            rebasear || r=$?
+            if [ $r -eq 2 ]; then exit 1; fi
+            sleep $((i * 10))
+          done
+          echo "::error::No se pudieron publicar las notas después de 5 intentos. Siguen en entrada/: relanzá el workflow desde Actions."
+          exit 1
       - name: Avisar si hubo errores
-        if: steps.conv.outcome == 'failure'
+        if: always() && steps.conv.outcome == 'failure'
         run: |
           echo "Algún Word no se pudo publicar. Mirá la carpeta errores/ del repositorio." && exit 1
