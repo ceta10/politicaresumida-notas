@@ -22,7 +22,7 @@ Lo informó Esmaeil Baghaei, portavoz de la Cancillería del Gobierno del presid
 
 **Cuándo y para qué**
 
-Irán no dio una fecha oficial. El periodista Barak Ravid, de Axios, informó, citando a dos funcionarios árabes, que los cinco cancilleres viajarían el domingo 3 de enero para reunirse con altos cargos iraníes. Al Jazeera también ubicó el encuentro ese día. La asistencia de los cinco todavía no fue confirmada por sus gobiernos.
+Irán no dio una fecha oficial. El periodista Barak Ravid, de Axios, informó, citando a dos funcionarios árabes, que los cinco cancilleres viajarían el domingo 3 de enero para reunirse con altos cargos iraníes. La asistencia de los cinco todavía no fue confirmada por sus gobiernos.
 
 Según Ravid, el propósito es destrabar las negociaciones entre Washington y Teherán, hoy estancadas.
 
