@@ -36,7 +36,7 @@ El plan también trae subas de impuestos. Según Ynet, incluye eliminar la exenc
 
 Avisar Ben-Horin, nacida en 1976, fue directora general del Ministerio de Comunicaciones. Llegó a la Knéset en las elecciones del 27 de octubre en la lista Juntos, de Naftali Bennett, ex primer ministro y referente de la derecha. En diciembre se sumó a Yashar con otros cinco diputados, después de que Bennett se negara a respaldar un Gobierno apoyado por partidos árabes. Es la primera mujer al frente de Finanzas en Israel.
 
-Yashar es el partido de Eisenkot, exjefe del Estado Mayor del Ejército. The Times of Israel lo describe como centrista y la BBC, como de centroderecha. La prensa israelí cuestionó posibles conflictos de interés de la ministra por la consultora de comunicación de su marido.
+Yashar es el partido de Eisenkot, exjefe del Estado Mayor del Ejército. The Times of Israel lo describe como centrista y la BBC, como de centroderecha.
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-plan-economico-2027-2028-reserva-educacion/02.jpg)
 
