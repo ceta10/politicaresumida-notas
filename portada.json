@@ -1,24 +1,27 @@
 {
- "fijas": {
-  "3": "espana-presupuestos-2023-cuarta-prorroga-feijoo",
-  "4": "estados-unidos-nuevo-congreso-mayoria-democrata-2027",
-  "5": "israel-plan-economico-2027-2028-reserva-educacion",
-  "6": "brasil-fux-propone-eliminar-salas-supremo-seis-votos",
-  "7": "mundo-noticias-que-marcaron-2026",
-  "8": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
-  "9": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
-  "10": "estados-unidos-trump-cena-escudo-americas-cuba",
-  "11": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
-  "12": "estados-unidos-onu-waltz-defiende-ataque-cuba",
-  "13": "serbia-saicic-gana-presidenciales-primera-vuelta",
-  "14": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
-  "15": "paraguay-tsje-fija-elecciones-2028-30-abril",
-  "16": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
-  "17": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
-  "18": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
-  "19": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
- },
- "apertura": "iran-eeuu-israel-nuevo-ataque-1-enero-2027",
- "relacionadasApertura": [],
- "diagrama": "emergencia"
+  "fijas": {
+    "3": "espana-presupuestos-2023-cuarta-prorroga-feijoo",
+    "4": "estados-unidos-nuevo-congreso-mayoria-democrata-2027",
+    "5": "israel-plan-economico-2027-2028-reserva-educacion",
+    "6": "brasil-fux-propone-eliminar-salas-supremo-seis-votos",
+    "7": "mundo-noticias-que-marcaron-2026",
+    "8": "brasil-lula-cambia-presidencia-banco-do-brasil-rossano",
+    "9": "belgica-vooruit-rechaza-propuesta-de-wever-relanzar-arizona",
+    "10": "estados-unidos-trump-cena-escudo-americas-cuba",
+    "11": "israel-eisenkot-prepara-primera-visita-emiratos-abu-dabi",
+    "12": "estados-unidos-onu-waltz-defiende-ataque-cuba",
+    "13": "serbia-saicic-gana-presidenciales-primera-vuelta",
+    "14": "brasil-fachin-propone-limitar-decisiones-individuales-stf",
+    "15": "paraguay-tsje-fija-elecciones-2028-30-abril",
+    "16": "israel-lapid-embajadas-reglas-contactos-grupos-extremistas",
+    "17": "irak-recomendacion-federal-control-aeropuertos-kurdistan",
+    "18": "cuba-reacciones-america-latina-europa-mundo-ataque-eeuu",
+    "19": "estados-unidos-rubio-congreso-fractura-ataque-cuba"
+  },
+  "apertura": "iran-eeuu-israel-nuevo-ataque-1-enero-2027",
+  "relacionadasApertura": [
+    "israel-objetivos-operacion-iran-frente-interno",
+    "estados-unidos-trump-justifica-ataque-iran-congreso"
+  ],
+  "diagrama": "emergencia"
 }
