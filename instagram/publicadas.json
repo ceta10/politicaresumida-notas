@@ -1189,5 +1189,10 @@
     "nota": "peru-emergencia-1296-distritos-lluvias-el-nino",
     "fecha": "2027-01-01T15:55:49-03:00",
     "tipo": "historia"
+  },
+  {
+    "nota": "chile-kast-mensaje-ano-nuevo-crecimiento-empleo-2027",
+    "fecha": "2027-01-01T21:02:59-03:00",
+    "tipo": "feed"
   }
 ]
