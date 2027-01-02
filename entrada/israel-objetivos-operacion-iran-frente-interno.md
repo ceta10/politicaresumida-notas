@@ -6,9 +6,9 @@
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/israel-objetivos-operacion-iran-frente-interno/01.jpg)
 
-Gadi Eisenkot, primer ministro de Israel y líder del partido Yashar, en un acto de su partido en 2026.
+Un avión de combate despega de noche durante la operación contra Irán, en una imagen difundida en redes sociales.
 
-Foto: JesusGY / Wikimedia Commons (CC0)
+Foto: imagen difundida en X (no verificada de forma independiente).
 
 ## EN 30 SEGUNDOS
 
