@@ -2,7 +2,7 @@
 
 **Mojtaba Jamenei fue blanco de los ataques en Mashhad y no se sabe qué pasó con el líder supremo**
 
-**Fuentes citadas por AP y medios israelíes señalaron al líder supremo de Irán, Mojtaba Jamenei, entre los objetivos de la nueva ofensiva de Estados Unidos e Israel. El canciller iraní, Abbas Araghchi, confirmó la muerte de Saeed Jalili, representante del líder en el Consejo Supremo de Seguridad Nacional.**
+**El Ejército de Israel confirmó que intentó matar al líder supremo de Irán, Mojtaba Jamenei, en Mashhad, pero todavía no sabe cuál fue el resultado. El canciller iraní, Abbas Araghchi, confirmó la muerte de Saeed Jalili, representante del líder en el Consejo Supremo de Seguridad Nacional.**
 
 ![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-mojtaba-jamenei-cupula-regimen-blanco-ataques/01.jpg)
 
@@ -12,13 +12,13 @@ Foto: khamenei.ir / Wikimedia Commons (CC BY 4.0).
 
 ## EN 30 SEGUNDOS
 
-- Según cuatro fuentes citadas por AP y fuentes israelíes citadas por The Jerusalem Post, Mojtaba Jamenei fue uno de los blancos de los ataques en Mashhad. Su situación no se conocía y los medios iraníes no habían informado sobre él.
+- El portavoz del Ejército israelí, Effie Defrin, confirmó el sábado 2 de enero que Israel apuntó a Mojtaba Jamenei en Mashhad. No se informó si el líder supremo sobrevivió.
 - El canciller iraní, Abbas Araghchi, confirmó en la televisión estatal la muerte de Saeed Jalili; medios locales informaron la de Ali Bagheri Kani, vicesecretario del Consejo Supremo de Seguridad Nacional.
 - Si faltara el líder, el artículo 111 de la Constitución prevé un consejo interino y encarga a la Asamblea de Expertos elegir al sucesor «lo antes posible».
 
-La nueva ofensiva de Estados Unidos e Israel contra Irán, lanzada el viernes 1 de enero, tuvo entre sus blancos a la cúpula iraní. Según cuatro personas familiarizadas con la operación citadas por AP, Israel apuntó contra el líder supremo, Mojtaba Jamenei, y otros altos dirigentes; no se sabía qué había pasado con él y los medios iraníes no habían informado al respecto.
+La nueva ofensiva de Estados Unidos e Israel contra Irán, lanzada el viernes 1 de enero, tuvo entre sus blancos a la cúpula iraní. El sábado 2, el portavoz del Ejército israelí, el general de brigada Effie Defrin, confirmó en una conferencia de prensa que las fuerzas israelíes habían realizado un ataque contra el líder supremo, Mojtaba Jamenei, en Mashhad, según The Times of Israel. Defrin afirmó que Jamenei representaba «una amenaza existencial» para Israel y dijo que seguían los resultados del ataque y que informarían más adelante.
 
-Fuentes israelíes confirmaron a The Jerusalem Post que los ataques en Mashhad buscaban al líder supremo. El presidente estadounidense, Donald Trump, del Partido Republicano, dijo al New York Times que había una probabilidad de «50-50, quizá 70-30» de que Jamenei hubiera muerto, según The Guardian. En una entrevista con Fox News, Trump dijo que la operación «va a durar mucho tiempo, lo que haga falta», según Iran International y TRT World. Hasta el cierre de esta nota, Irán no había confirmado oficialmente la situación del líder.
+Antes, fuentes citadas por AP y por The Jerusalem Post habían informado que Israel apuntaba al líder supremo. El presidente estadounidense, Donald Trump, del Partido Republicano, dijo al New York Times que había una probabilidad de «50-50, quizá 70-30» de que Jamenei hubiera muerto, según The Guardian. En una entrevista con Fox News, Trump dijo que la operación «va a durar mucho tiempo, lo que haga falta», según Iran International y TRT World. Hasta el cierre de esta nota, Irán no había confirmado oficialmente la situación del líder.
 
 **Quiénes son los dirigentes señalados**
 
