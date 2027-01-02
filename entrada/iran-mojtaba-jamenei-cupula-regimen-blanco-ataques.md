@@ -1,0 +1,53 @@
+**IRÁN · CÚPULA DEL RÉGIMEN**
+
+**Mojtaba Jamenei fue blanco de los ataques en Mashhad y no se sabe qué pasó con el líder supremo**
+
+**Fuentes citadas por AP y medios israelíes señalaron al líder supremo de Irán, Mojtaba Jamenei, entre los objetivos de la nueva ofensiva de Estados Unidos e Israel. Los medios estatales iraníes informaron la muerte de Saeed Jalili, representante del líder en el Consejo Supremo de Seguridad Nacional.**
+
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-mojtaba-jamenei-cupula-regimen-blanco-ataques/01.jpg)
+
+Mojtaba Jamenei, líder supremo de Irán, en un retrato difundido por el sitio oficial khamenei.ir.
+
+Foto: khamenei.ir / Wikimedia Commons (CC BY 4.0).
+
+## EN 30 SEGUNDOS
+
+- Según cuatro fuentes citadas por AP y fuentes israelíes citadas por The Jerusalem Post, Mojtaba Jamenei fue uno de los blancos de los ataques en Mashhad. Su situación no se conocía y los medios iraníes no habían informado sobre él.
+- Los medios estatales iraníes informaron la muerte de Saeed Jalili, y medios locales, la de Ali Bagheri Kani, vicesecretario del Consejo Supremo de Seguridad Nacional.
+- Si faltara el líder, el artículo 111 de la Constitución prevé un consejo interino y encarga a la Asamblea de Expertos elegir al sucesor «lo antes posible».
+
+La nueva ofensiva de Estados Unidos e Israel contra Irán, lanzada el viernes 1 de enero por la noche, tuvo entre sus blancos a la cúpula del régimen. Según cuatro personas familiarizadas con la operación citadas por AP, Israel apuntó contra el líder supremo, Mojtaba Jamenei, y otros altos dirigentes; no se sabía qué había pasado con él y los medios iraníes no habían informado sobre él.
+
+Fuentes israelíes confirmaron a The Jerusalem Post que los ataques en Mashhad buscaban al líder supremo. El presidente estadounidense, Donald Trump, del Partido Republicano, dijo al New York Times que había una probabilidad de «50-50, quizá 70-30» de que Jamenei hubiera muerto, según The Guardian. Hasta el cierre de esta nota no había confirmación oficial iraní.
+
+**Quiénes son los dirigentes señalados**
+
+Mojtaba Jamenei, clérigo chií de 57 años, es el tercer líder supremo de Irán. Sucedió a su padre, Alí Jamenei, muerto el 28 de febrero de 2026, primer día de la guerra, y la Asamblea de Expertos lo eligió el 8 de marzo. Según Reuters, citado por The Straits Times, fue herido en ese ataque y desde entonces no apareció en público. Nunca ocupó un cargo formal de gobierno y se lo asocia con la línea dura.
+
+Saeed Jalili era el representante del líder en el Consejo Supremo de Seguridad Nacional, que trata las principales decisiones de seguridad y nucleares. Fue secretario de ese consejo y jefe negociador nuclear entre 2007 y 2013, y en 2024 perdió la segunda vuelta presidencial ante Masud Pezeshkian. Es principalista, de la corriente conservadora.
+
+La televisión estatal Press TV y la agencia semioficial Tasnim informaron la muerte de Jalili, y la BBC en persa también la dio por ocurrida. Según el medio iraní Raja News, también murió Ali Bagheri Kani, vicesecretario de ese consejo y exnegociador nuclear.
+
+**Los blancos en Teherán**
+
+Según un alto funcionario iraní citado por Reuters, los ataques alcanzaron siete u ocho lugares de Teherán y apuntaron contra figuras del sistema, publicó The Guardian. Según The New York Times, citado por The Times of Israel, fueron atacadas las casas del presidente del Parlamento, Mohammad Bagher Ghalibaf, principalista y excomandante de la Guardia Revolucionaria; del primer vicepresidente, Mohammad Reza Aref, y de los ministros de Justicia y del Interior. No estaba claro si alguno resultó afectado.
+
+![](https://raw.githubusercontent.com/ceta10/politicaresumida-notas/main/entrada/img/iran-mojtaba-jamenei-cupula-regimen-blanco-ataques/02.jpg)
+
+Saeed Jalili, representante del líder supremo en el Consejo Supremo de Seguridad Nacional, en 2019.
+
+Foto: Rajanews / Wikimedia Commons (CC BY 4.0).
+
+**Qué prevé la Constitución si falta el líder**
+
+Según el artículo 111 de la Constitución, si el líder muere, renuncia o es destituido, la Asamblea de Expertos debe designar al sucesor «lo antes posible».
+
+Mientras tanto, sus funciones quedan a cargo de un consejo interino formado por el presidente, el jefe del Poder Judicial y un jurista islámico del Consejo de Guardianes elegido por el Consejo de Discernimiento. Para decisiones sobre las Fuerzas Armadas o la guerra, necesita el acuerdo de tres cuartas partes del Consejo de Discernimiento. También asume esas funciones si el líder queda incapacitado.
+
+La Asamblea de Expertos, que elige y puede destituir al líder, tiene 88 clérigos elegidos por voto popular cada ocho años entre candidatos habilitados por el Consejo de Guardianes. La última elección fue el 1 de marzo de 2024. La preside desde el 21 de mayo de 2024 el ayatolá Mohammad Alí Movahedi Kermani, principalista, según la BBC en persa.
+
+**El antecedente de marzo de 2026**
+
+El mecanismo ya se aplicó este año. Tras la muerte de Alí Jamenei, Irán formó el 1 de marzo un consejo interino con el presidente, Masud Pezeshkian, del campo reformista; el jefe del Poder Judicial, Gholam Hossein Mohseni Ejei, clérigo conservador, y el ayatolá Alireza Arafi, del Consejo de Guardianes, según Al Jazeera. Una semana después, la Asamblea eligió a Mojtaba Jamenei. En 1989, al día siguiente de la muerte del fundador de la República Islámica, Ruholá Jomeini, la Asamblea eligió a Alí Jamenei por dos tercios, según The Washington Post.
+
+Si se confirmara la muerte de Mojtaba Jamenei, ese procedimiento volvería a aplicarse. Por ahora, su situación sigue sin confirmación oficial.
